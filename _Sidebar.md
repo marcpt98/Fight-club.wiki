@@ -1,7 +1,7 @@
 # Welcome page
 [Game title and description with a screenshot](Game-title-and-description-with-a-screenshot)
 
-[Browser benefits](Browser-benefits)
+[The students involved (names and github accounts) and their responsibilities](The-students-involved-(names-and-github-accounts)-and-their-responsibilities)
 
 [Examples](Examples)
 
