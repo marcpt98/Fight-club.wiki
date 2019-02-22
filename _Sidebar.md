@@ -1,5 +1,7 @@
 # Welcome page
-[Quick start](Quick-start)
+[Game title and a short description with a screenshot.
+](Game title and a short description with a screenshot.
+)
 
 [Browser benefits](Browser-benefits)
 
