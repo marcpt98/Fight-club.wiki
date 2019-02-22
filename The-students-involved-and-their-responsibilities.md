@@ -1,6 +1,6 @@
 Names and github acounts and their responsibilities:
 
-Pol Camacho Banal 
+Pol Camacho Banal https://github.com/polcamacho
 
 Macià Dalmau Roig https://github.com/maciadalmau
 
