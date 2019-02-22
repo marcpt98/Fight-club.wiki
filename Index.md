@@ -1,4 +1,4 @@
-# Overview
+# Welcome page
 [Quick start](Quick-start)
 
 [Browser benefits](Browser-benefits)
@@ -7,14 +7,14 @@
 
 [Features](Features)
 
-# Test Design
+# General analysis
 [Interfaces](Interfaces)
 
 [XML specification](XML-specification)
 
 [Test_create tool](Test_create-tool)
 
-# Running a test
+# Design
 [Local test](Local-test)
 
 [Remote test](Remote-test)
@@ -23,7 +23,17 @@
 
 [Sample rate](Sample-rate)
 
-# Other
+# UI
+[Analysis and diagnostics](Analysis-and-diagnostics)
+
+[Troubleshooting](Troubleshooting)
+
+# Audio
+[Analysis and diagnostics](Analysis-and-diagnostics)
+
+[Troubleshooting](Troubleshooting)
+
+# Art
 [Analysis and diagnostics](Analysis-and-diagnostics)
 
 [Troubleshooting](Troubleshooting)
