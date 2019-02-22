@@ -42,3 +42,5 @@
 [Mood analysis](Mood-analysis)
 
 [Sprites](Sprites)
+
+[Level art](Level-art)
