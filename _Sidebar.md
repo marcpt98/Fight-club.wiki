@@ -25,7 +25,7 @@
 [Sample rate](Sample-rate)
 
 # UI
-[Analysis and diagnostics](Analysis-and-diagnostics)
+[Workflow of menus](Workflow-of-menus)
 
 [Troubleshooting](Troubleshooting)
 
