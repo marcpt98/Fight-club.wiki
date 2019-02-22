@@ -1,9 +1,9 @@
 Names and github acounts and their responsibilities:
 
-Pol Camacho Banal
+Pol Camacho Banal 
 
-Macià Dalmau Roig
+Macià Dalmau Roig https://github.com/maciadalmau
 
-Pol de la Torre Soler
+Pol de la Torre Soler https://github.com/polf780
 
-Marc Palma Turon
+Marc Palma Turon https://github.com/marcpt98
