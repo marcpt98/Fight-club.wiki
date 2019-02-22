@@ -1,2 +1,3 @@
 # sidebar
 # directory
+Game title
