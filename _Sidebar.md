@@ -29,7 +29,7 @@
 
 [HUD Analysis](HUD-Analysis)
 
-[Spritesheet of all the UI elements](Spritesheet-of-all-the-UI-elements:)
+[Spritesheet of all the UI elements](Spritesheet-of-all-the-UI-elements)
 
 # Audio
 [Analysis and diagnostics](Analysis-and-diagnostics)
