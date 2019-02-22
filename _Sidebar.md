@@ -1,9 +1,9 @@
 # Welcome page
 [Game title and description with a screenshot](Game-title-and-description-with-a-screenshot)
 
-[The students involved (names and github accounts) and their responsibilities](The-students-involved-(names-and-github-accounts)-and-their-responsibilities)
+[The students involved and their responsibilities](The-students-involved-and-their-responsibilities)
 
-[Examples](Examples)
+[Index of sections](Index-of-sections)
 
 [Features](Features)
 
