@@ -22,6 +22,8 @@
 
 [Gameplay](Gameplay)
 
+[Sample rate](Sample-rate)
+
 # UI
 [Workflow of menus](Workflow-of-menus)
 
@@ -30,11 +32,13 @@
 [Spritesheet of all the UI elements](Spritesheet-of-all-the-UI-elements)
 
 # Audio
-[Analysis and diagnostics](Analysis-and-diagnostics)
+[Music](Music)
 
-[Troubleshooting](Troubleshooting)
+[FX](FX)
+
+[Individual links to all the files ](Individual-links-to-all-the-files)
 
 # Art
-[Analysis and diagnostics](Analysis-and-diagnostics)
+[Mood analysis](Mood-analysis)
 
-[Troubleshooting](Troubleshooting)
+[Sprites](Sprites)
