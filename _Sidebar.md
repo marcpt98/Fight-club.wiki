@@ -8,11 +8,12 @@
 [Team photo](Team-photo)
 
 # General analysis
-[Interfaces](Interfaces)
+[Genre, similar games, market positioning.
+](Genre-similar-games-market-positioning)
 
-[XML specification](XML-specification)
+[Technical profile](Technical-profile)
 
-[Test_create tool](Test_create-tool)
+[History of the game](History-of-the-game)
 
 # Design
 [Local test](Local-test)
