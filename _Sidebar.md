@@ -1,5 +1,5 @@
 # Welcome page
-Game title and a short description with a screenshot
+[Game title and description with a screenshot] (Game-title-and-description-with-a-screenshot)
 
 [Browser benefits](Browser-benefits)
 
