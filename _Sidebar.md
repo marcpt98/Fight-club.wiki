@@ -5,7 +5,7 @@
 
 [Index of sections](Index-of-sections)
 
-[Features](Features)
+[Team photo](Team-photo)
 
 # General analysis
 [Interfaces](Interfaces)
