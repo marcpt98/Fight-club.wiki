@@ -22,8 +22,6 @@
 
 [Gameplay](Gameplay)
 
-[Sample rate](Sample-rate)
-
 # UI
 [Workflow of menus](Workflow-of-menus)
 
