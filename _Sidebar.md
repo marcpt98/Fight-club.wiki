@@ -16,11 +16,11 @@
 [History of the game](History-of-the-game)
 
 # Design
-[Local test](Local-test)
+[Narrative structure](Narrative-structure)
 
-[Remote test](Remote-test)
+[Analysis of each level](Analysis-of-each-level)
 
-[Pooling tests](Pooling-tests)
+[Gameplay](Gameplay)
 
 [Sample rate](Sample-rate)
 
