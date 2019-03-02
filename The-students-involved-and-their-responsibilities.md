@@ -1,4 +1,4 @@
-**Names and github acounts and their responsibilities:**
+**Names and github accounts and their responsibilities:**
 
 Pol Camacho Banal https://github.com/polcamacho
 
