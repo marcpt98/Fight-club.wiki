@@ -13,7 +13,7 @@
 6. [External Links](External-Links)
 
 
-# Genre
+# [[Genre](Genre)]([Genre](Genre))
 # Similar games
 # Marketing positioning
 # Technical profile
