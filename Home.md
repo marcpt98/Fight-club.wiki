@@ -1,4 +1,4 @@
-Welcome to the Fight-club wiki!
+Welcome to the Fight Club wiki!
 
 # Art of fighting
 
