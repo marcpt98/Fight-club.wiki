@@ -33,6 +33,6 @@ Marc Palma Turón
 * [marcpt98](https://github.com/marcpt98)
 
 
-# Sections Index
+# Index of Sections
 
 
