@@ -11,3 +11,18 @@ Many consider the difficulty on this arcade favorite to be unrealistically high.
 
 # Team Members
 
+Pol Camacho Banal
+
+
+* https://github.com/polcamacho
+Macià Dalmau Roig
+
+
+* [maciadalmau](https://github.com/maciadalmau)
+Pol de la Torre Solé
+
+* 
+Marc Palma Turón
+
+* [marcpt98](https://github.com/marcpt98)
+
