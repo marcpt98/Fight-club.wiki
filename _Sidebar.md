@@ -1,44 +1,5 @@
-# Welcome page
-[Game title and description with a screenshot](Game-title-and-description-with-a-screenshot)
 
-[The students involved and their responsibilities](The-students-involved-and-their-responsibilities)
+1.[Home](Home)
 
-[Index of sections](Index-of-sections)
+2.[General analysis](General analysis)
 
-[Team photo](Team-photo)
-
-# General analysis
-[Genre, similar games, market positioning.
-](Genre-similar-games-market-positioning)
-
-[Technical profile](Technical-profile)
-
-[History of the game](History-of-the-game)
-
-# Design
-[Narrative structure](Narrative-structure)
-
-[Analysis of each level](Analysis-of-each-level)
-
-[Gameplay](Gameplay)
-
-# UI
-[Workflow of menus](Workflow-of-menus)
-
-[HUD Analysis](HUD-Analysis)
-
-[Spritesheet of all the UI elements](Spritesheet-of-all-the-UI-elements)
-
-# Audio
-[Music](Music)
-
-[FX](FX)
-
-[Individual links to all the files ](Individual-links-to-all-the-files)
-
-# Art
-[Mood analysis](Mood-analysis)
-
-[Sprites](Sprites)
-
-[Level art](Level-art)
