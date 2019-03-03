@@ -1,6 +1,6 @@
 # Page Content
 
-1. [[Genre](Genre)](# Genre)
+1. [[Genre](Genre)]
 
 2. [Similar games](Similar-games)
 
