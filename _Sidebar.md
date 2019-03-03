@@ -1,6 +1,5 @@
 
 1. [Home](Home)
 
-
-2. [General analysis](General analysis)
+1. [General analysis](General analysis)
 
