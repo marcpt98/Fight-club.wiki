@@ -8,3 +8,6 @@ Art of fighting is a fighting video game created by SNK Corporation released for
 Many consider the difficulty on this arcade favorite to be unrealistically high. With a very limited number of players and oponents, this game doesn't offer much replay value.
 
 ![](https://i.ytimg.com/vi/QUnbLqb3Hac/maxresdefault.jpg)
+
+# Team Members
+
