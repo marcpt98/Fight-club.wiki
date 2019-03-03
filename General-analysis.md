@@ -9,3 +9,5 @@
 4. [Technical profile](Technical-profile)
 
 5. [History of the game](History-of-the-game)
+
+6. [External Links](External-Links)
