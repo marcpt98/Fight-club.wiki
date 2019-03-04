@@ -14,6 +14,6 @@ Framerate:https://wiki.neogeodev.org/index.php?title=Framerate
 
 Audio library: https://vgmrips.net/packs/pack/art-of-fighting-ryuko-no-ken-neo-geo
 
-https://www.culturaneogeo.com/reviews/aofrev
+https://www.culturaneogeo.com/reviews/aof
 
 All game levels: https://www.youtube.com/watch?v=_QL8-tk5sO4
