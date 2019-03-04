@@ -2,7 +2,7 @@
 
 ## Game art mood
 
-The videogame Art of fighting correspod to the martial art games cathegory. His art is inspired on games like Street Fighter II. 
+The videogame Art of fighting correspod to the martial art games cathegory. His art is inspired on games like Street Fighter II, whose success inspired SNK workers to create the first videogame of the Art of Fighting saga.
 
 ![City map](https://www.culturaneogeo.com/reviews/aof/map.jpg) 
 ![restaurant fight](https://www.culturaneogeo.com/reviews/aof/art_of_fighting_02.jpg)
