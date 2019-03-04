@@ -12,5 +12,7 @@ The first thing we see when we enter the game is the NEO-GEO logo and his model.
 
 ![captura de pantalla 12](https://user-images.githubusercontent.com/47743853/53755367-abdf0300-3eb6-11e9-8963-4eabb434ac15.png)
 
+![captura de pantalla 13](https://user-images.githubusercontent.com/47743853/53755488-ec3e8100-3eb6-11e9-8cc4-e987df880659.png)
+
 # HUD Analysis
 # Spritesheet of all the UI elements
