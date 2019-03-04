@@ -25,7 +25,7 @@ Macià Dalmau Roig
 
 Pol de la Torre Solé
 
-* 
+* [polf780](https://github.com/polf780)
 
 
 Marc Palma Turón
