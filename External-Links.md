@@ -10,6 +10,7 @@ https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#pa
 
 Neogeo:
 https://wiki.neogeodev.org/index.php?title=Main_Page
+Framerate:https://wiki.neogeodev.org/index.php?title=Framerate
 
 Audio library:
 
