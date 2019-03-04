@@ -1,4 +1,3 @@
-# Page Content
 
 # Genre
 # Similar games
