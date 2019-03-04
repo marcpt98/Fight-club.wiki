@@ -7,3 +7,6 @@ https://www.spriters-resource.com/genesis_32x_scd/artoffighting/sheet/32309/
 https://www.giantbomb.com/art-of-fighting/3030-2760/
 
 https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up
+
+Neogeo:
+https://wiki.neogeodev.org/index.php?title=Main_Page
