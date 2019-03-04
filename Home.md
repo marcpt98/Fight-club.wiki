@@ -1,5 +1,6 @@
 Welcome to the Fight Club wiki!
 
+# Team Photo
 # Art of fighting
 
 Art of fighting is a fighting video game created by SNK Corporation released for Neo Geo in 1992, followed by two sequels: Art of Fighting 2 in 1994 and Art of Fighting 3 in 1996.
@@ -10,24 +11,32 @@ Many consider the difficulty on this arcade favorite to be unrealistically high.
 
 # Team Members
 
-Pol Camacho Banal
+Pol Camacho Banal. 
+
+Responsible of Art and UI and 1 character sprite.
 
 
 * [polcamacho](https://github.com/polcamacho)
 
 
-Macià Dalmau Roig
+Macià Dalmau Roig. 
+
+Responsible of Welcome page, Audio, UI and 1 character sprite. 
 
 
 * [maciadalmau](https://github.com/maciadalmau)
 
 
-Pol de la Torre Solé
+Pol de la Torre Solé. 
+
+Responsible of General Analysis, Design and 1 character sprite.
 
 * [polf780](https://github.com/polf780)
 
 
-Marc Palma Turón
+Marc Palma Turón. 
+
+Responsible of Design and 1 character sprite.
 
 * [marcpt98](https://github.com/marcpt98)
 
@@ -46,4 +55,3 @@ Marc Palma Turón
 
 6. [Art](Art)
 
-# Team Photo
