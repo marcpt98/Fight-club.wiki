@@ -4,9 +4,13 @@
 
 The first thing we see when we enter the game is the NEO-GEO logo and his model. 
 
-![Art of Fighting Intro](https://i.ytimg.com/vi/mcbDZlF-XjA/maxresdefault.jpg)
+![captura de pantalla 1](https://user-images.githubusercontent.com/47743853/53755087-f3b15a80-3eb5-11e9-8ca5-517de9bfdc1e.png)
 
-![captura](https://user-images.githubusercontent.com/47743853/53754602-bac4b600-3eb4-11e9-969b-dc9a6d14decd.JPG)
+![captura de pantalla 10](https://user-images.githubusercontent.com/47743853/53755197-35420580-3eb6-11e9-82e2-be4a7ce7b71c.png)
+
+![captura de pantalla 11](https://user-images.githubusercontent.com/47743853/53755288-763a1a00-3eb6-11e9-96c0-d2236ccff38d.png)
+
+![captura de pantalla 12](https://user-images.githubusercontent.com/47743853/53755367-abdf0300-3eb6-11e9-8963-4eabb434ac15.png)
 
 # HUD Analysis
 # Spritesheet of all the UI elements
