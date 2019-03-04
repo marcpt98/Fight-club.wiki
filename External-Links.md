@@ -9,7 +9,7 @@ https://www.giantbomb.com/art-of-fighting/3030-2760/
 https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up
 
 ### Neogeo:
-https://wiki.neogeodev.org/index.php?title=Main_Page
+Neogeo wiki: https://wiki.neogeodev.org/index.php?title=Main_Page
 Framerate:https://wiki.neogeodev.org/index.php?title=Framerate
 
 Audio library:
