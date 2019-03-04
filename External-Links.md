@@ -10,3 +10,7 @@ https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#pa
 
 Neogeo:
 https://wiki.neogeodev.org/index.php?title=Main_Page
+
+Audio library:
+
+https://vgmrips.net/packs/pack/art-of-fighting-ryuko-no-ken-neo-geo
