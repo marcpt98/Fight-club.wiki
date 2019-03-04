@@ -4,7 +4,7 @@
 
 The first game of this genre was Heavyweight Champ in 1976 but it was not until Karate Champ popularized one-on-one martial arts games in arcades in 1984.
 
-![Foto guay](https://www.google.com/search?q=art+of+fighting&safe=active&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiPjJ6EkOngAhUxy4UKHRSfAnkQ_AUIDigB&biw=1920&bih=969#imgrc=tAYfG6nHVVxWhM:)
+![Foto guay](https://areajugones.sport.es/wp-content/uploads/2017/09/Art-of-Fighting-810x400.jpg)
 
 # Marketing positioning.
 # Technical profile
