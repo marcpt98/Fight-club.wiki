@@ -2,7 +2,7 @@
 
 ## Star and Main Menu
 
-![Arcade - Art of Fighting Intro (HD)](https://youtu.be/nZe4jv7wGt0?t=5)
+The first thing we see when we enter the game is the NEO-GEO logo and his model. 
 
 # HUD Analysis
 # Spritesheet of all the UI elements
