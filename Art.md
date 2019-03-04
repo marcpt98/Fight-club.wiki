@@ -1,6 +1,6 @@
 # Mood analysis
 
-##Game art mood
+## Game art mood
 
 The videogame Art of fighting correspod to the martial art games cathegory. 
 
