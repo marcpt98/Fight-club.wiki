@@ -1,6 +1,5 @@
 Welcome to the Fight Club wiki!
 
-# Team Photo
 # Art of fighting
 
 Art of fighting is a fighting video game created by SNK Corporation released for Neo Geo in 1992, followed by two sequels: Art of Fighting 2 in 1994 and Art of Fighting 3 in 1996.
@@ -54,4 +53,7 @@ Responsible of Design and 1 character sprite.
 5. [Audio](Audio)
 
 6. [Art](Art)
+
+# Team photo
+
 
