@@ -10,7 +10,7 @@ Then it starts a video where they show us a picture with the three main characte
 
 ![captura de pantalla 10](https://user-images.githubusercontent.com/47743853/53755197-35420580-3eb6-11e9-82e2-be4a7ce7b71c.png)
 
-After a transition effect, a gameplay video shows up and we can find out the history of the game.  
+After a transition effect, a gameplay video shows up and we can find out the history of the game through speech balloon. 
 
 ![captura de pantalla 11](https://user-images.githubusercontent.com/47743853/53755288-763a1a00-3eb6-11e9-96c0-d2236ccff38d.png)
 
