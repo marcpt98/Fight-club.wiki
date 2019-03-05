@@ -6,7 +6,7 @@ The first thing we see when we enter the game is the NEO-GEO star up, where his 
 
 ![captura de pantalla 1](https://user-images.githubusercontent.com/47743853/53755087-f3b15a80-3eb5-11e9-8ca5-517de9bfdc1e.png)
 
-Then it starts a video where they show us a picture with the three main characters of the game. Meanwhile the insert coin and credit text come out on the screen.
+Then it starts a video where they show us a picture with the three main characters of the game. Suddenly the picture is broken. Meanwhile the insert coin and credit text come out on the screen.
 
 ![captura de pantalla 10](https://user-images.githubusercontent.com/47743853/53755197-35420580-3eb6-11e9-82e2-be4a7ce7b71c.png)
 
