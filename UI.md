@@ -2,10 +2,11 @@
 
 ## Star and Main Menu
 
-The first thing we see when we enter the game is the NEO-GEO logo and his model. 
+The first thing we see when we enter the game is the NEO-GEO star up, where the logo of NEO-GEO and his model appears. 
 
 ![captura de pantalla 1](https://user-images.githubusercontent.com/47743853/53755087-f3b15a80-3eb5-11e9-8ca5-517de9bfdc1e.png)
 
+Then 
 ![captura de pantalla 10](https://user-images.githubusercontent.com/47743853/53755197-35420580-3eb6-11e9-82e2-be4a7ce7b71c.png)
 
 ![captura de pantalla 11](https://user-images.githubusercontent.com/47743853/53755288-763a1a00-3eb6-11e9-96c0-d2236ccff38d.png)
