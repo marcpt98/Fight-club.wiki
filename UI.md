@@ -6,7 +6,7 @@ The first thing we see when we enter the game is the NEO-GEO star up, where his 
 
 ![captura de pantalla 1](https://user-images.githubusercontent.com/47743853/53755087-f3b15a80-3eb5-11e9-8ca5-517de9bfdc1e.png)
 
-Then 
+Then it starts a video where they show us a picture with three characters of the game.
 ![captura de pantalla 10](https://user-images.githubusercontent.com/47743853/53755197-35420580-3eb6-11e9-82e2-be4a7ce7b71c.png)
 
 ![captura de pantalla 11](https://user-images.githubusercontent.com/47743853/53755288-763a1a00-3eb6-11e9-96c0-d2236ccff38d.png)
