@@ -2,7 +2,7 @@
 
 ## Star and Main Menu
 
-The first thing we see when we enter the game is the NEO-GEO star up, where the logo of NEO-GEO and his model appears. 
+The first thing we see when we enter the game is the NEO-GEO star up, where the logo of NEO-GEO and his model appears. Below the animation there's the SNK logo.
 
 ![captura de pantalla 1](https://user-images.githubusercontent.com/47743853/53755087-f3b15a80-3eb5-11e9-8ca5-517de9bfdc1e.png)
 
