@@ -1,5 +1,5 @@
 # Page content
-[Gameplay](#Gameplay)
+⋅⋅* [Gameplay](#Gameplay)
 
 
 # Narrative Structure
