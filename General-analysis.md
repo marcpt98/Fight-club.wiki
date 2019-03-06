@@ -18,7 +18,7 @@
 
 The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wiki/Heavyweight_Champ) in 1976 but it was not until [Karate Champ](https://es.wikipedia.org/wiki/Karate_Champ) popularized one-on-one martial arts games in arcades in 1984.
 
-#Similar games
+# Similar games
 
 ![Foto guay](https://areajugones.sport.es/wp-content/uploads/2017/09/Art-of-Fighting-810x400.jpg)
 
