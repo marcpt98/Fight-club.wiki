@@ -2,6 +2,8 @@
 * [Genre](#Genre)
   * [hey](#hola-a)
 
+* [Similar games](#Similar-games)
+
 * [Marketing positioning](#Marketing-positioning)
   * [hola a](#hola-a)
 
