@@ -7,7 +7,8 @@ List of each music track with a screenshot of the area where it plays.
 | Intro Neo Geo  | Nego Geo Logo  |<img src="https://user-images.githubusercontent.com/47743853/53876311-cde79b00-4006-11e9-9d0c-a05002bc60b7.png" width="300">|
 | Intro Game | Ryukoh-no Theme  |<img src="https://user-images.githubusercontent.com/47743853/53877676-1785b500-400a-11e9-9a48-a4220858069d.png" width="300">|
 | Tutorial| Dono ko-ga hoshii, Ano ko-ga hoshii  |<img src="https://user-images.githubusercontent.com/47743853/53878075-36d11200-400b-11e9-9664-4732150f889e.png" width="300">|
-| First fight against Todo| Youkoso Todo-no Kan-e  |<img src="https://user-images.githubusercontent.com/47743853/53878390-09389880-400c-11e9-9a3a-88aba4458b72.png" width="300">|
+| Conversation with Todo| Youkoso Todo-no Kan-e  |<img src="https://user-images.githubusercontent.com/47743853/53878390-09389880-400c-11e9-9a3a-88aba4458b72.png" width="300">|
+| First fight against Todo| Art of fight  |<img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="300">|
 
 # FX
 # Individual links 
