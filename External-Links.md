@@ -17,3 +17,6 @@ Audio library: https://vgmrips.net/packs/pack/art-of-fighting-ryuko-no-ken-neo-g
 https://www.culturaneogeo.com/reviews/aof
 
 All game levels: https://www.youtube.com/watch?v=_QL8-tk5sO4
+
+Marketing positioning: 
+https://blog.es.playstation.com/2017/08/29/cmo-naci-art-of-fighting-el-clsico-juego-de-lucha-de-snk/
