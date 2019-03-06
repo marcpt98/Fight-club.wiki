@@ -2,8 +2,11 @@
 * [Genre](#Genre)
   * [hola a](#hola-a)
 * [Marketing positioning](#Marketing-positioning)
+  * [hola a](#hola-a)
 * [Technical profile](#Technical-profile)
+  * [hola a](#hola-a)
 * [History of the game](#History-of-the-game)
+  * [hola a](#hola-a)
 * [External Links](#External-Links)
 
 
