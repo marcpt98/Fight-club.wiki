@@ -8,7 +8,7 @@
   * [Scene 5: Down Town](#Scene-5:-Down-Town)
   * [Scene 6: The Guardian](#Scene-6:-The-Guardian)
   * [Scene 7: The Factory](#Scene-7:-The-Factory)
-  * [Scene 8: The karate GYM](#Scene-8:-The-Karate-GYM)
+  * [Scene 8: The karate GYM](#Scene-8-The-Karate-GYM)
   * [Bonus area](#Bonus-area)
     * [Initiate super death blow](#Initiate-super-death-blow)
     * [Bottle cut](#Bottle-cut)
@@ -27,7 +27,7 @@
 ## Scene 5: Down Town
 ## Scene 6: The Guardian
 ## Scene 7: The Factory
-## Scene 8: The karate GYM
+## Scene 8 The karate GYM
 ## Bonus area
 ### Initiate super death blow
 ### Bottle cut
