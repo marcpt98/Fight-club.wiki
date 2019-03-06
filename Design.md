@@ -15,6 +15,8 @@
     * [Ice pillar smash](#Ice-pillar-smash)
 * [Gameplay](#Gameplay)
   * [Controls](#Controls)
+    *[Keyboard](#Keyboard)
+    *[Gamepad](#Gamepad)
 
 
 # Narrative structure
@@ -34,3 +36,5 @@
 
 # Gameplay
 ## Controls
+### Keyboard
+### Gamepad
