@@ -14,6 +14,7 @@
     * [Bottle cut](#Bottle-cut)
     * [Ice pillar smash](#Ice-pillar-smash)
 * [Gameplay](#Gameplay)
+  *[Mechanics](#Mechanics)
   * [Controls](#Controls)
     * [Keyboard](#Keyboard)
     * [Gamepad](#Gamepad)
@@ -35,6 +36,7 @@
 ### Ice pillar smash
 
 # Gameplay
+## Mechanics
 ## Controls
 ### Keyboard
 ### Gamepad
