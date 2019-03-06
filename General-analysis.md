@@ -21,7 +21,11 @@ The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wi
 # Marketing positioning.
 The main objective of SNK was providing the most inovative fighting videogame, and they did, Art of fighting had lots of innovative systems never seen before and stablished concepts that later became essential for the genre.
 
-![Foto barrasenergia](https://static.getjar.com/ss/6d/879395_5.jpg)
 Art of fighting was the first game to implement the "Fighting spirit" also known as the Energy Bar:
+![Foto barrasenergia](https://static.getjar.com/ss/6d/879395_5.jpg)
+
+Thanks to art of fighting it became customary for each character to have their own story, and icluded
+
+
 # Technical profile
 # History of the game
