@@ -13,9 +13,8 @@
     * [Initiate super death blow](#Initiate-super-death-blow)
     * [Bottle cut](#Bottle-cut)
     * [Ice pillar smash](#Ice-pillar-smash)
-
-
 * [Gameplay](#Gameplay)
+  * [Controls](#Controls)
 
 
 # Narrative structure
