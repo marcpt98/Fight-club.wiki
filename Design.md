@@ -15,6 +15,8 @@
     * [Ice pillar smash](#Ice-pillar-smash)
 * [Gameplay](#Gameplay)
   * [Mechanics](#Mechanics)
+    * [Life bar and energy bar](#Life-bar-and-energy-bar)
+    * [Energy bar](#Energy bar)
   * [Controls](#Controls)
     * [Keyboard](#Keyboard)
     * [Gamepad](#Gamepad)
@@ -37,6 +39,7 @@
 
 # Gameplay
 ## Mechanics
+### Life bar and energy bar
 ## Controls
 ### Keyboard
 ### Gamepad
