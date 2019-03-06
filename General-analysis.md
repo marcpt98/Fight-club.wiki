@@ -12,19 +12,19 @@
   * [hola a](#hola-a)
 
 # Genre
- [Art of fighting](https://en.wikipedia.org/wiki/Art_of_Fighting) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this implies that the player controls an on-screen character and has to struggle with multiple and differents contenders through various levels, each one of them with their own attacks and personalities, there is the possibility where the opponent can be either an AI(Artificial Intelligence) or can be controlled by another player.
+ [Art of Fighting](https://en.wikipedia.org/wiki/Art_of_Fighting) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this implies that the player controls an on-screen character and has to struggle with multiple and differents contenders through various levels, each one of them with their own attacks and personalities, there is the possibility where the opponent can be either an AI(Artificial Intelligence) or can be controlled by another player.
 
 The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wiki/Heavyweight_Champ) in 1976 but it was not until [Karate Champ](https://es.wikipedia.org/wiki/Karate_Champ) popularized one-on-one martial arts games in arcades in 1984.
 
 ![Foto guay](https://areajugones.sport.es/wp-content/uploads/2017/09/Art-of-Fighting-810x400.jpg)
 
 # Marketing positioning.
-The main objective of SNK was providing the most inovative fighting videogame, and they did, Art of fighting had lots of innovative systems never seen before and stablished concepts that later became essential for the genre.
+The main objective of SNK was providing the most inovative fighting videogame, and they did, Art of Fighting had lots of innovative systems never seen before and stablished concepts that later became essential for the genre.
 
-Art of fighting was the first game to implement the "Fighting spirit" also known as the Energy Bar:
+Art of Fighting was the first game to implement the "Fighting spirit" also known as the Energy Bar:
 ![Foto barrasenergia](https://static.getjar.com/ss/6d/879395_5.jpg)
 
-Thanks to art of fighting it became customary for each character to have their own story, and icluded
+Thanks to Art of Fighting it became customary for each character to have their own story, and icluded
 
 
 # Technical profile
