@@ -24,7 +24,7 @@ The main objective of SNK was providing the most inovative fighting videogame, a
 Art of Fighting was the first game to implement the "Fighting spirit" also known as the Energy Bar:
 ![Foto barrasenergia](https://static.getjar.com/ss/6d/879395_5.jpg)
 
-Thanks to Art of Fighting it became customary for each character to have their own story, and also was one of the first to iclude the provocations, graphic climbing and damage by battles in the game in this way, damaged characters loose clothing or appear damaged
+Thanks to Art of Fighting it became customary for each character to have their own story, and also was one of the first to iclude the provocations, graphic climbing and damage by battles in the game in this way, damaged characters loose clothing or appear damaged.
 
 
 # Technical profile
