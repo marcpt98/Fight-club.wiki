@@ -20,4 +20,17 @@
 
 # Narrative structure
 # Analysis of each level
+## Scene 1: Karuta
+## Scene 2: Mac's bar
+## Scene 3: China Town
+## Scene 4: L'Amor
+## Scene 5: Down Town
+## Scene 6: The Guardian
+## Scene 7: The Factory
+## Scene 8: The karate GYM
+## Bonus area
+### Initiate super death blow
+### Bottle cut
+### Ice pillar smash
+
 # Gameplay
