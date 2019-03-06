@@ -33,3 +33,4 @@
 ### Ice pillar smash
 
 # Gameplay
+## Controls
