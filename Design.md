@@ -1,4 +1,4 @@
-#Page content
+# Page content
 [Gameplay](#Gameplay)
 
 
