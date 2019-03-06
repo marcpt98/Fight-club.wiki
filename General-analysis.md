@@ -1,6 +1,6 @@
 # Page content
 * [Genre](#Genre)
- * [hola a](#hola-a)
+  * [hola a](#hola-a)
 * [Marketing positioning](#Marketing-positioning)
 * [Technical profile](#Technical-profile)
 * [History of the game](#History-of-the-game)
