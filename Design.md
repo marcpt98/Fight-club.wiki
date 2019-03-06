@@ -17,6 +17,8 @@
   * [Mechanics](#Mechanics)
     * [Life bar and energy bar](#Life-bar-and-energy-bar)
     * [Time and score](#Time-and-score)
+    * [Difficulty](#Difficulty)
+    * [Combos](#Combos)
   * [Controls](#Controls)
     * [Keyboard](#Keyboard)
     * [Gamepad](#Gamepad)
@@ -41,6 +43,8 @@
 ## Mechanics
 ### Life bar and energy bar
 ### Time and score
+### Difficulty
+### Combos
 ## Controls
 ### Keyboard
 ### Gamepad
