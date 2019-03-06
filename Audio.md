@@ -10,6 +10,7 @@ List of each music track with a screenshot of the area where it plays.
 | Conversation with Todo| Youkoso Todo-no Kan-e  |<img src="https://user-images.githubusercontent.com/47743853/53878390-09389880-400c-11e9-9a3a-88aba4458b72.png" width="300">|
 | First fight against Todo| Art of fight  |<img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="300">|
 | Todo confess| Nihon-e Kaeritai  |<img src="https://user-images.githubusercontent.com/47743853/53879256-4867e900-400e-11e9-8f93-4f203579811f.png" width="300">|
-
+| Ryo goes for Jack| Yuri-chan mattoiteya  |<img src="https://user-images.githubusercontent.com/47743853/53879704-65e98280-400f-11e9-96f0-f21fb5a99e1f.png" width="300">|
+| Ryo fight Jack at Mac's Bar | Yuri-chan mattoiteya  |<img src="https://user-images.githubusercontent.com/47743853/53879256-4867e900-400e-11e9-8f93-4f203579811f.png" width="300">|
 # FX
 # Individual links 
