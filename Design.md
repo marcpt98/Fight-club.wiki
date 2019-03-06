@@ -1,7 +1,7 @@
 # Page content
 * [Narrative structure](#Narrative-structure)
 * [Analysis of each level](#Analysis-of-each-level)
-  *[Scene 1: Karuta](Scene-1:-Karuta)
+   *[Scene 1: Karuta](Scene-1:-Karuta)
   *[Scene 2: Mac's bar](Scene-2:-Mac's-bar)
   *[Scene 3: China Town](Scene-3:-China-Town)
   *[Scene 4: L'Amor](Scene-4:-L'Amor)
