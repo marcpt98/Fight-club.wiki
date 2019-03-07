@@ -23,4 +23,6 @@ As it is shown, both city map and fight scenes graphics are based in a random mo
 # Sprites
 # Level art
 
-Everey each <img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="500">
+Each level is based on a city place where Ryo has to fight against their enemies. 
+
+<img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="500">
