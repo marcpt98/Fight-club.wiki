@@ -25,7 +25,7 @@ List of each music track with a screenshot of the area where it plays.
 | Ryo fight Jack at Mac's Bar | Mamemamemaame  |<img src="https://user-images.githubusercontent.com/47743853/53879776-97fae480-400f-11e9-90b5-f91f36ddca4b.png" width="300">|
 | Jack confess | Furyou-nimo mentsu-ga arunda  |<img src="https://user-images.githubusercontent.com/47743853/53880052-499a1580-4010-11e9-83a8-e0ee7c94add0.png" width="300">|
 | Ryo fight Lee at China Town  | Chuugoku Ryoujin  |<img src="https://user-images.githubusercontent.com/47743853/53972536-416cd380-40ff-11e9-801d-37f8e4937f88.png" width="300">|
-| Ryo fight Lee at China Town  | Chuugoku Ryoujin  |<img src="https://user-images.githubusercontent.com/47743853/53972536-416cd380-40ff-11e9-801d-37f8e4937f88.png" width="300">|
+| Lee confess  | Yappari  |<img src="https://user-images.githubusercontent.com/47743853/53973202-9ceb9100-4100-11e9-8bf4-828c5b668a1c.png" width="300">|
 
 # FX
 
