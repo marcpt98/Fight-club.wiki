@@ -29,7 +29,9 @@ List of each music track with a screenshot of the area where it plays.
 | Ryo fight King at L'amor  | Michaiya |<img src="https://user-images.githubusercontent.com/47743853/53973560-4894e100-4101-11e9-8a70-98228544ec67.png" width="300">|
 | King confess  | Futsu-ni mamoritai |<img src="https://user-images.githubusercontent.com/47743853/53973802-b6410d00-4101-11e9-97f1-5646d2602611.png" width="300">|
 | Bonus Area  | Bonus Game |<img src="https://user-images.githubusercontent.com/47743853/53974063-2c457400-4102-11e9-90c3-c764527fb065.png" width="300">|
-| Ryo fight Micky at Downtown  | Youkoso Downtown-e |<img src="https://user-images.githubusercontent.com/47743853/53974432-dae9b480-4102-11e9-9605-5231bccda3af.png" width="300">|
+| Ryo find Micky at Downtown  | Youkoso Downtown-e |<img src="https://user-images.githubusercontent.com/47743853/53974432-dae9b480-4102-11e9-9605-5231bccda3af.png" width="300">|
+| Ryo fight Micky at Downtown  | Gottsuuee Kanji |<img src="https://user-images.githubusercontent.com/47743853/53974865-d96cbc00-4103-11e9-8760-292bd518f9be.png" width="300">|
+| Micky confess  | Gottsuu Yokatta |<img src="https://user-images.githubusercontent.com/47743853/53974432-dae9b480-4102-11e9-9605-5231bccda3af.png" width="300">|
 
 # FX
 
