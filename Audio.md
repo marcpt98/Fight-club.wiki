@@ -27,6 +27,7 @@ List of each music track with a screenshot of the area where it plays.
 | Ryo fight Lee at China Town  | Chuugoku Ryoujin  |<img src="https://user-images.githubusercontent.com/47743853/53972536-416cd380-40ff-11e9-801d-37f8e4937f88.png" width="300">|
 | Lee confess  | Yappari  |<img src="https://user-images.githubusercontent.com/47743853/53973202-9ceb9100-4100-11e9-8bf4-828c5b668a1c.png" width="300">|
 | Ryo fight King at L'amor  | Michaiya |<img src="https://user-images.githubusercontent.com/47743853/53973560-4894e100-4101-11e9-8a70-98228544ec67.png" width="300">|
+| King confess  | Futsu-ni mamoritai |<img src="https://user-images.githubusercontent.com/47743853/53973802-b6410d00-4101-11e9-97f1-5646d2602611.png" width="300">|
 
 # FX
 
