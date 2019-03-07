@@ -32,6 +32,7 @@ List of each music track with a screenshot of the area where it plays.
 | Ryo find Micky at Downtown  | Youkoso Downtown-e |<img src="https://user-images.githubusercontent.com/47743853/53974432-dae9b480-4102-11e9-9605-5231bccda3af.png" width="300">|
 | Ryo fight Micky at Downtown  | Gottsuuee Kanji |<img src="https://user-images.githubusercontent.com/47743853/53974865-d96cbc00-4103-11e9-8760-292bd518f9be.png" width="300">|
 | Micky is defeated  | Gottsuu Yokatta |<img src="https://user-images.githubusercontent.com/47743853/53974977-22247500-4104-11e9-9da9-1922dabf7439.png" width="300">|
+| Ryo fight John at the Guardian  | Koukuu Bokaan! |<img src="https://user-images.githubusercontent.com/47743853/53974977-22247500-4104-11e9-9da9-1922dabf7439.png" width="300">|
 
 # FX
 
