@@ -19,7 +19,7 @@ The videogame Art of fighting correspod to the martial art games cathegory. His 
 
 As it is shown, both city map and fight scenes graphics are based in a random modern city from the  late 70s, whose name is Southtown in the game. What makes Art Of Fighting different from other martial art games is the hight detail level of the characters and the background (which contains also spectator animations), a fact that provoque more realistic sense when the palyer is in-game. Another aspect to remark from the art mood is the appearance of the characters during the fight. If they are hitted, some blood stains or bruises can appear in their bodies, apart from ripped shirts or broken glasses (in case of playing with Micky Rogers). It is only a detail but it gives power and confidence to the player, who feels that he can win the combat.
 
-![Blood and bruises](https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png)
+![Blood and bruises]<img src="https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png" width="500">
 
 # Sprites
 # Level art
