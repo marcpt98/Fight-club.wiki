@@ -18,11 +18,11 @@ The videogame Art of fighting correspod to the martial art games cathegory. His 
 ![City map](https://www.culturaneogeo.com/reviews/aof/map.jpg) 
 ![restaurant fight](https://www.culturaneogeo.com/reviews/aof/art_of_fighting_02.jpg)
 
-As it is shown, both city map and fight scenes graphics are based in a random modern city from the 90s, whose name is Southtown in the game. 
+As it is shown, both city map and fight scenes graphics are based in a random modern city from the  late 70s, whose name is Southtown in the game. What makes Art Of Fighting different from other martial art games is the hight detail level of the characters and the background (which contains also spectator animations), a fact that provoque more realistic sense when the palyer is in-game. Another aspect to remark from the art mood is the appearance of the characters during the fight. If they are hitted, some blood stains or bruises can appear in their bodies, apart from ripped shirts or broken glasses (in case of playing with Micky Rogers). It is only a detail but it gives power and confidence to the player, who feels that he can win the combat.
 
 # Sprites
 # Level art
 
-Each level is based on a city place where Ryo has to fight against their enemies. 
+Each level is based on a Southtown place where Ryo has to fight against his enemies. 
 
 <img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="500">
