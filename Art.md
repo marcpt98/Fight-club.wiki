@@ -22,3 +22,5 @@ As it is shown, both city map and fight scenes graphics are based in a random mo
 
 # Sprites
 # Level art
+
+Everey each 
