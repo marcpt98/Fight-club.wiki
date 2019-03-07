@@ -26,4 +26,7 @@ List of each music track with a screenshot of the area where it plays.
 | Jack confess | Furyou-nimo mentsu-ga arunda  |<img src="https://user-images.githubusercontent.com/47743853/53880052-499a1580-4010-11e9-83a8-e0ee7c94add0.png" width="300">|
 
 # FX
+
+List of effects that the game use and the events that fire them.
+
 # Individual links
