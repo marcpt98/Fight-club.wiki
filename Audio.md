@@ -34,7 +34,7 @@ List of each music track with a screenshot of the area where it plays.
 | Micky is defeated  | Gottsuu Yokatta |<img src="https://user-images.githubusercontent.com/47743853/53974977-22247500-4104-11e9-9da9-1922dabf7439.png" width="300">|
 | Ryo fight John at the Guardian  | Koukuu Bokaan |<img src="https://user-images.githubusercontent.com/47743853/53975798-f904e400-4105-11e9-83f6-cd27a59213ae.png" width="300">|
 | John is defeated  | Koukuu Dokkaa  |<img src="https://user-images.githubusercontent.com/47743853/53976260-f656be80-4106-11e9-9dd8-86ae6972d153.png" width="300">|
-| Ryo fight Mr.Big  | Koukuu Dokkaa  |<img src="https://user-images.githubusercontent.com/47743853/53976912-408c6f80-4108-11e9-8548-81117e3d4d88.png" width="300">|
+| Ryo fight Mr.Big at Factory  | Koba-no Blue Moon   |<img src="https://user-images.githubusercontent.com/47743853/53976912-408c6f80-4108-11e9-8548-81117e3d4d88.png" width="300">|
 
 # FX
 
