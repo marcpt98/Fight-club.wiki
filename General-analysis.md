@@ -21,6 +21,14 @@ The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wi
 ![Foto guay](https://areajugones.sport.es/wp-content/uploads/2017/09/Art-of-Fighting-810x400.jpg)
 
 # Similar games
+[Street fighter](https://es.wikipedia.org/wiki/Street_Fighter) 
+
+
+
+
+
+
+
 # Marketing positioning.
 The main objective of [SNK](https://es.wikipedia.org/wiki/SNK) was providing the most inovative fighting videogame, and they did, Art of Fighting had lots of innovative systems never seen before and stablished concepts that later became essential for the genre.
 
