@@ -36,6 +36,7 @@ List of each music track with a screenshot of the area where it plays.
 | John is defeated  | Koukuu Dokkaa  |<img src="https://user-images.githubusercontent.com/47743853/53976260-f656be80-4106-11e9-9dd8-86ae6972d153.png" width="300">|
 | Ryo fight Mr.Big at Factory  | Koba-no Blue Moon   |<img src="https://user-images.githubusercontent.com/47743853/53976912-408c6f80-4108-11e9-8548-81117e3d4d88.png" width="300">|
 | Mr.Big is defeated | Tatakatteke-ga nashi |<img src="https://user-images.githubusercontent.com/47743853/53977428-4cc4fc80-4109-11e9-8349-d7bfbc7f37de.png" width="300">|
+| Ryo thinking | Atochotto |<img src="https://user-images.githubusercontent.com/47743853/54148501-8d3bb780-4434-11e9-9413-7b8c9407e225.png" width="300">|
 
 # FX
 
