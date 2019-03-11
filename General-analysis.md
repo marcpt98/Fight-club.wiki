@@ -21,7 +21,7 @@ The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wi
 ![Foto guay](https://areajugones.sport.es/wp-content/uploads/2017/09/Art-of-Fighting-810x400.jpg)
 
 # Similar games
-[Street fighter](https://es.wikipedia.org/wiki/Street_Fighter) is one of the most successfull art fighting vide ogame series on the Industry
+[Street fighter](https://es.wikipedia.org/wiki/Street_Fighter) is one of the most successfull art fighting video game series on the Industry
 
 
 
