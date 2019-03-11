@@ -22,8 +22,7 @@ The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wi
 
 # Similar games
 * [Street fighter](https://es.wikipedia.org/wiki/Street_Fighter) is one of the most successfull art fighting video game series on the Industry
-* [Fatal Fury]
-
+* [Fatal Fury](https://es.wikipedia.org/wiki/Fatal_Fury_(serie))
 
 
 
