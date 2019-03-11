@@ -29,6 +29,6 @@ Art of Fighting was the first game to implement the "Fighting spirit" also known
 
 Thanks to Art of Fighting it became customary for each character to have their own story, and also was one of the first to iclude the provocations, graphic climbing and damage by battles in the game in this way, damaged characters loose clothing or appear damaged.
 
-![Foto damaged character](https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png)
+<img src="https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png" width="500">
 # Technical profile
 # History of the game
