@@ -44,7 +44,7 @@ Thanks to Art of Fighting it became customary for each character to have their o
 
 # Technical profile
 Art of figting was originally made to be released and played on the [Neogeo](https://es.wikipedia.org/wiki/Neo-Geo).
-The Neogeo was made to be a cartridge-based arcade system board, in other words, a computer system created to run different video arcade games with a removable memory card ,also commonly known as a video game console,released on April 26 of 1990 by the same company that created Art of Fighting,SNK.
+The Neogeo was made to be a cartridge-based arcade system board, in other words, a computer system created to run different video arcade games with a removable memory card,  also commonly known as a video game console, released on April 26 of 1990 by the same company that created Art of Fighting, SNK.
 
 
 
