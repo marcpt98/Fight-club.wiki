@@ -38,7 +38,7 @@ List of each music track with a screenshot of the area where it plays.
 | Mr.Big is defeated | Tatakatteke-ga nashi |<img src="https://user-images.githubusercontent.com/47743853/53977428-4cc4fc80-4109-11e9-8349-d7bfbc7f37de.png" width="300">|
 | Ryo thinking | Atochotto |<img src="https://user-images.githubusercontent.com/47743853/54148501-8d3bb780-4434-11e9-9413-7b8c9407e225.png" width="300">|
 | Ryo fight unmasked guy at Karate Gym | The Tengu Show |<img src="https://user-images.githubusercontent.com/47743853/54154028-443e3000-4441-11e9-94df-2e4eda3c48df.png" width="300">|
-| Ryo find Yuri  |Sono hito-wa watashitachi-no |<img src="https://user-images.githubusercontent.com/47743853/54154596-87e56980-4442-11e9-9123-e3b3be880e31.png" width="300">|
+| Credits  |Sono hito-wa watashitachi-no |<img src="https://user-images.githubusercontent.com/47743853/54154596-87e56980-4442-11e9-9123-e3b3be880e31.png" width="300">|
 
 
 # FX
