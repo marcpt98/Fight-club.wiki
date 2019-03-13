@@ -47,7 +47,7 @@ List of effects that the game use and the events that fire them.
 
 | Character  | SFX's |
 | -----------| ------| 
-|Ryo|[Presentation](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_Presentation.wav) [Enemy](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_Enemy.wav)| 
+|Ryo|[Presentation](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_Presentation.wav), [Enemy](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_Enemy.wav), [Aosokoken](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_aosokoken.wav), [Charge](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_charge.wav)| 
 |Robert Garcia|Presentation|
 |Todoh|Presentation|
 |Jack Turner|Presentation|
