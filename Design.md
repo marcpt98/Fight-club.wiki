@@ -33,11 +33,12 @@ Before the first fight, the game makes you see a short cinematic about which but
   
 ![Tutorial](https://user-images.githubusercontent.com/47535763/54310248-366be480-45d2-11e9-97cb-bf6a3201526f.png)
 
-You face against Todoh, a martial arts teacher. The first fight is made in order to the player learn and apply all the things seen in the tutorial as Todoh isn't a hard enemy. When you defeat him, he tells you to go to Mac's bar, the second stage.
+You face against Todoh, a martial arts teacher. The first fight is made in order to the player learn and apply all the things seen in the tutorial as Todoh isn't a hard enemy (compared to the next ones). When you defeat him, he tells you to go to Mac's bar, the second stage.
 
 ![Stage 1](https://user-images.githubusercontent.com/47535763/54310199-1d633380-45d2-11e9-9de9-f361d1eca42c.png)
 
 ## Scene 2: Mac's bar
+This scene is where the game starts to become a challenge. This time you have to fight against Jack, a man stronger and bigger. He might seem slow but he has other attributes like the strenght and his combos. He normally uses the same three movements: an air kick, a normal kick and a strong punch (if you are near him he may grab you). In this scene, if you want to complete it easier, you have to use some of your combos like the Ko Ou Ken (explained in the [Combos](#Combos) section).
 ![Stage 2](https://user-images.githubusercontent.com/47535763/54309689-f48e6e80-45d0-11e9-91b2-26ebfc85df4c.png)
 
 ## Scene 3: China Town
