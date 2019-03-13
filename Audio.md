@@ -47,17 +47,17 @@ List of effects that the game use and the events that fire them.
 
 | Character  | SFX's |
 | -----------| ------| 
-|Ryo|||
-|Robert Garcia|||
-|Todoh|||
-|Jack Turner|||
-|Lee Pai Long|||
-|King|||
-|Mickey|||
-|John|||
-|Mr.Big|||
-|Robert Garcia|||
-|Mr.Karate|||
+|Ryo|| 
+|Robert Garcia||
+|Todoh||
+|Jack Turner||
+|Lee Pai Long||
+|King||
+|Mickey||
+|John||
+|Mr.Big||
+|Robert Garcia||
+|Mr.Karate|![Mr Karate](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjM5Yz26P_gAhUqxoUKHXY9DsUQjRx6BAgBEAU&url=https%3A%2F%2Fkof.fandom.com%2Fes%2Fwiki%2FMr._Karate&psig=AOvVaw0hmsHzm0KZxOAKMZPeKUhF&ust=1552590621429589)|
 
 
 # Individual links
