@@ -24,6 +24,7 @@ The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wi
 * [Street fighter](https://es.wikipedia.org/wiki/Street_Fighter) is one of the most successfull fighting video game series on the Industry, created originaly by the videogame company [Capcom](http://www.capcom-europe.com/),
 
 * [Fatal Fury](https://es.wikipedia.org/wiki/Fatal_Fury_(serie))
+* [Mortal Kombat](https://es.wikipedia.org/wiki/Mortal_Kombat_(serie))
 
 
 
