@@ -46,6 +46,8 @@ This scene is where the game starts to become a challenge. This time you have to
 
 
 ## Scene 3: Chinatown
+In Chinatown you'll fight against Lee, a martial arts master. Unlike Jack, he's very fast and agile and uses combos that allow him to move very fast and make strong attacks. The key to win him, is trying to wait until he attack, avoid it, and then attack him multiple times. He'll try to dizzy you by moving to your left and to your right with his jumps so you need to corner him.
+
 ![Stage 3](https://user-images.githubusercontent.com/47535763/54309697-f8ba8c00-45d0-11e9-989c-41a5e68ad657.png)
 
 ## Scene 4: L'Amor
