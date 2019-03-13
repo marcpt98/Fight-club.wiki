@@ -44,10 +44,10 @@ Thanks to Art of Fighting it became customary for each character to have their o
 
 # Technical profile
 
-Now we will talk about the Neogeo MVS (Multi Video System)the arcade version, and the Neogeo AES (Advanced Entertainment System) the home console version, both were released in 1990 as the first two products using the name Neo Geo: 
+Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, and the Neogeo AES (Advanced Entertainment System) the home console version, both were released in 1990 as the first two products using the name Neo Geo: 
 
-The Neogeo MVS 
-The [Neogeo](https://es.wikipedia.org/wiki/Neo-Geo) was made to be a cartridge-based arcade system board, in other words, a computer system created to run different video arcade games with a removable memory card,  also commonly known as a video game console, released on April 26 of 1990 by the same company that created Art of Fighting, SNK.
+
+
 
 
 
