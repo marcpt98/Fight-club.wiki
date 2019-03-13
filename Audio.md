@@ -45,4 +45,8 @@ List of each music track with a screenshot of the area where it plays.
 
 List of effects that the game use and the events that fire them.
 
+| Character  | SFX's |
+| -----------| ------| 
+
+
 # Individual links
