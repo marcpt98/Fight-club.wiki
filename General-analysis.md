@@ -61,6 +61,7 @@ Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, a
 |Frame rate|||
 |Refresh rate|||
 
+As we can see there are
 
 
 # History of the game
