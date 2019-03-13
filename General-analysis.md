@@ -1,17 +1,14 @@
 # Page content
 * [Genre](#Genre)
-  * [hey](#hola-a)
 
 * [Similar games](#Similar-games)
 
 * [Marketing positioning](#Marketing-positioning)
-  * [hola a](#hola-a)
-
+  
 * [Technical profile](#Technical-profile)
-  * [hola a](#hola-a)
 
 * [History of the game](#History-of-the-game)
-  * [hola a](#hola-a)
+
 
 # Genre
  [Art of Fighting](https://en.wikipedia.org/wiki/Art_of_Fighting) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this implies that the player controls an on-screen character and has to struggle with multiple and differents contenders through various levels, each one of them with their own attacks and personalities, there is the possibility where the opponent can be either an AI(Artificial Intelligence) or can be controlled by another player.
