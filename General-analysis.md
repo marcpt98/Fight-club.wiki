@@ -2,6 +2,9 @@
 * [Genre](#Genre)
 
 * [Similar games](#Similar-games)
+  * [Street Fighter](#Street-Fighter)
+  * [Fatal Fury](#Fatal-Fury)
+  * [Mortal Kombat](#Mortal-Kombat)
 
 * [Marketing positioning](#Marketing-positioning)
   
@@ -18,15 +21,17 @@ The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wi
 ![Foto guay](https://areajugones.sport.es/wp-content/uploads/2017/09/Art-of-Fighting-810x400.jpg)
 
 # Similar games
-* [Street fighter](https://es.wikipedia.org/wiki/Street_Fighter) is one of the most successfull fighting video game series on the Industry, created originaly by the videogame company [Capcom](http://www.capcom-europe.com/) in 1987, it was very popular the first Street Fighter but the one that made it to a bigger audience it was [street fighter 2](https://es.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior)
+## [Street Fighter](#Street-Fighter)
+[Street Fighter](https://es.wikipedia.org/wiki/Street_Fighter) is one of the most successfull fighting video game series on the Industry, created originaly by the videogame company [Capcom](http://www.capcom-europe.com/) in 1987, it was very popular the first Street Fighter but the one that made it to a bigger audience it was [street fighter 2](https://es.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior)
 
 ![Street fighter](http://centraldeheroes.com/wp-content/imagenes/2018/08/street-fighter-1-central-de-heroes.jpg) 
 
-* [Fatal Fury](https://es.wikipedia.org/wiki/Fatal_Fury_(serie)) is a fighting game made by SNK for the NeoGeo system, Fatal Fury and Art of Fighting are set in the same imaginary universe but Art of Fighting took place a few years previos to the first Fatal Fury history.
+## [Fatal Fury](#Fatal-Fury)
+[Fatal Fury](https://es.wikipedia.org/wiki/Fatal_Fury_(serie)) is a fighting game made by SNK for the NeoGeo system, Fatal Fury and Art of Fighting are set in the same imaginary universe but Art of Fighting took place a few years previos to the first Fatal Fury history.
 ![Fatal fury](https://i.ytimg.com/vi/yMTtkYxCm6g/maxresdefault.jpg)
 
-
-* [Mortal Kombat](https://es.wikipedia.org/wiki/Mortal_Kombat_(serie)) was made by Midway Games in 1992, it's a fighting game, after more than 20 sequels and spin-offs Mortal Kombat has become one of the most successful fighting franchises in the history of video games.
+## [Mortal Kombat](#Mortal-Kombat)
+[Mortal Kombat](https://es.wikipedia.org/wiki/Mortal_Kombat_(serie)) was made by Midway Games in 1992, it's a fighting game, after more than 20 sequels and spin-offs Mortal Kombat has become one of the most successful fighting franchises in the history of video games.
 ![Mortal kombat](https://images.gog.com/afa3762f2882f50d6d9fac5127e7714db86084b9a5b98ed9e57c4ab42c50d907_product_card_v2_mobile_slider_639.jpg) 
 
 
