@@ -3,7 +3,7 @@
 * [Analysis of each level](#Analysis-of-each-level)
   * [Scene 1: Karuta](#Scene-1-Karuta)
   * [Scene 2: Mac's bar](#Scene-2-Macs-bar)
-  * [Scene 3: China Town](#Scene-3-China-Town)
+  * [Scene 3: Chinatown](#Scene-3-Chinatown)
   * [Scene 4: L'Amor](#Scene-4-LAmor)
   * [Scene 5: Down Town](#Scene-5-Down-Town)
   * [Scene 6: The Guardian](#Scene-6-The-Guardian)
@@ -38,10 +38,10 @@ You face against Todoh, a martial arts teacher. The first fight is made in order
 ![Stage 1](https://user-images.githubusercontent.com/47535763/54310199-1d633380-45d2-11e9-9de9-f361d1eca42c.png)
 
 ## Scene 2: Mac's bar
-This scene is where the game starts to become a challenge. This time you have to fight against Jack, a man stronger and bigger. He might seem slow but he has other attributes like the strenght and his combos. He normally uses the same three movements: an air kick, a normal kick and a strong punch (if you are near him he may grab you). In this scene, if you want to complete it easier, you have to use some of your combos like the Ko Ou Ken (explained in the [Combos](#Combos) section).
+This scene is where the game starts to become a challenge. This time you have to fight against Jack, a man stronger and bigger. He might seem slow but he has other attributes like his strenght. He normally uses the same three movements: an air kick, a normal kick and a strong punch (if you are near him he may grab you). You have to fight carefully because one of his strong attacks takes away a lot of life. In this scene, if you want to complete it easier, you have to use some of your combos like the Ko Ou Ken (explained in the [Combos](#Combos) section). After you defeat him he makes you go to 
 ![Stage 2](https://user-images.githubusercontent.com/47535763/54309689-f48e6e80-45d0-11e9-91b2-26ebfc85df4c.png)
 
-## Scene 3: China Town
+## Scene 3: Chinatown
 ![Stage 3](https://user-images.githubusercontent.com/47535763/54309697-f8ba8c00-45d0-11e9-989c-41a5e68ad657.png)
 
 ## Scene 4: L'Amor
