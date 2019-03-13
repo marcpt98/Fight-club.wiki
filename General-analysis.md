@@ -66,5 +66,7 @@ Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, a
 |Frame rate|59.18 FPS|59.59 FPS|
 |Refresh rate|59.94 Hz|59.94 Hz|
 
-As we can see the few diferences betwen the MVS and the AES,just in the frame rate and also in the MVS there were multiple slots, until 6 slots variations.
+As we can see there are few diferences betwen the MVS and the AES, just in the frame rate and also in the MVS there were multiple slots, until 6 slots variations.
+
+Poner imagenes de la neogeo mvs y aes y poner algo mas de info
 # History of the game
