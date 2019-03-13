@@ -47,17 +47,17 @@ List of effects that the game use and the events that fire them.
 
 | Character  | SFX's |
 | -----------| ------| 
-|Ryo|| 
-|Robert Garcia||
-|Todoh||
-|Jack Turner||
-|Lee Pai Long||
-|King||
-|Mickey||
-|John||
-|Mr.Big||
-|Robert Garcia||
-|Mr.Karate||
+|Ryo|[Presentation](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_Presentation.wav)| 
+|Robert Garcia|Presentation|
+|Todoh|Presentation|
+|Jack Turner|Presentation|
+|Lee Pai Long|Presentation|
+|King|Presentation|
+|Mickey|Presentation|
+|John|Presentation|
+|Mr.Big|Presentation|
+|Robert Garcia|Presentation|
+|Mr.Karate|Presentation|
 
 
 # Individual links
