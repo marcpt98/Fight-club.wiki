@@ -29,8 +29,11 @@
 ## Scene 1: Karuta
 <img src="https://user-images.githubusercontent.com/47535763/54155673-f0cde100-4444-11e9-81ca-14f70217fd30.png" width="800">
 
-## Scene 2: Mac's bar
 <img src="https://user-images.githubusercontent.com/47535763/54309402-5d291b80-45d0-11e9-8134-32ba17dc8e82.png"width="800">
+
+
+## Scene 2: Mac's bar
+
 
 ## Scene 3: China Town
 ## Scene 4: L'Amor
