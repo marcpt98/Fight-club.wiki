@@ -28,6 +28,7 @@
 # Analysis of each level
 The game is structured in eight scenes and three bonus games, each scene have an enemy that you must defeat in order to go to the next one. Between scenes, there are three times in the whole game that the character have to play a bonus game.
 
+
 ## Scene 1: Karuta
 Before the first fight, the game makes you see a short cinematic about which buttons you'll have to use in the game. It shows how to punch, kick, jump, grab the enemy and how to defend yoursef. After this, the game starts.
   
@@ -37,9 +38,12 @@ You face against Todoh, a martial arts teacher. The first fight is made in order
 
 ![Stage 1](https://user-images.githubusercontent.com/47535763/54310199-1d633380-45d2-11e9-9de9-f361d1eca42c.png)
 
+
 ## Scene 2: Mac's bar
-This scene is where the game starts to become a challenge. This time you have to fight against Jack, a man stronger and bigger. He might seem slow but he has other attributes like his strenght. He normally uses the same three movements: an air kick, a normal kick and a strong punch (if you are near him he may grab you). You have to fight carefully because one of his strong attacks takes away a lot of life. In this scene, if you want to complete it easier, you have to use some of your combos like the Ko Ou Ken (explained in the [Combos](#Combos) section). After you defeat him he makes you go to 
+This scene is where the game starts to become a challenge. This time you have to fight against Jack, a man stronger and bigger. He might seem slow but he has other attributes like his strenght. He normally uses the same three movements: an air kick, a normal kick and a strong punch (if you are near him he may grab you). You have to fight carefully because one of his strong attacks takes away a lot of life. In this scene, if you want to complete it easier, you have to use some of your combos like the Ko Ou Ken (explained in the [Combos](#Combos) section). After you defeat him he makes you go to Chinatown.
+
 ![Stage 2](https://user-images.githubusercontent.com/47535763/54309689-f48e6e80-45d0-11e9-91b2-26ebfc85df4c.png)
+
 
 ## Scene 3: Chinatown
 ![Stage 3](https://user-images.githubusercontent.com/47535763/54309697-f8ba8c00-45d0-11e9-989c-41a5e68ad657.png)
