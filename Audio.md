@@ -47,6 +47,8 @@ List of effects that the game use and the events that fire them.
 
 | Character  | SFX's |
 | -----------| ------| 
+|<img src="https://raw.githubusercontent.com/Hevne/sfx/master/Ryoaof2.gif" alt="">||
+
 
 
 # Individual links
