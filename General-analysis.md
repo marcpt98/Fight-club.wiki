@@ -25,7 +25,7 @@ The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wi
 
 ![Street fighter](http://centraldeheroes.com/wp-content/imagenes/2018/08/street-fighter-1-central-de-heroes.jpg) 
 
-* [Fatal Fury](https://es.wikipedia.org/wiki/Fatal_Fury_(serie)) and Art of Fighting are set in the same fictional universe but Art of Fighting took place several years prior to the first Fatal Fury.
+* [Fatal Fury](https://es.wikipedia.org/wiki/Fatal_Fury_(serie))is a fighting game made by SNK for the NeoGeo system,Fatal Fury and Art of Fighting are set in the same fictional universe but Art of Fighting took place several years prior to the first Fatal Fury.
 * [Mortal Kombat](https://es.wikipedia.org/wiki/Mortal_Kombat_(serie))
 
 
