@@ -59,14 +59,12 @@ Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, a
 |GPU|24-bit|24-bit|
 |RAM|64 KB|64 KB|
 |Video RAM|84 KB |84 KB |
-|Memory|||
-|Audio|||
-|Graphics|||
-|Resolution|||
-|Frame rate|||
-|Refresh rate|||
+|Memory|214 KB|214 KB|
+|Audio|Yamaha YM2610|Yamaha YM2610|
+|Graphics|4096 on-screen colors|4096 on-screen colors|
+|Resolution|320×224|320×224|
+|Frame rate|59.18 FPS|59.59 FPS|
+|Refresh rate|59.94 Hz|59.94 Hz|
 
-As we can see the only diference that we can see betwen the MVS and the AES
-
-
+As we can see the few diferences betwen the MVS and the AES,just in the frame rate and also in the MVS there were multiple slots, until 6 slots variations.
 # History of the game
