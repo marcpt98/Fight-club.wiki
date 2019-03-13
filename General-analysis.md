@@ -48,7 +48,7 @@ Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, a
 
 
 
-| Neogeo Techical profile |
+| Neogeo Techical profile |  |  |
 | ------------- | -------------------------------------- | ------------- |
 
 
