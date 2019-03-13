@@ -57,7 +57,7 @@ List of effects that the game use and the events that fire them.
 |John||
 |Mr.Big||
 |Robert Garcia||
-|Mr.Karate|![Mr Karate](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjM5Yz26P_gAhUqxoUKHXY9DsUQjRx6BAgBEAU&url=https%3A%2F%2Fkof.fandom.com%2Fes%2Fwiki%2FMr._Karate&psig=AOvVaw0hmsHzm0KZxOAKMZPeKUhF&ust=1552590621429589)|
+|Mr.Karate|!<img src="https://vignette.wikia.nocookie.net/kof/images/7/73/Mrkarateaof.gif/revision/latest?cb=20150709034734&path-prefix=es" alt="">|
 
 
 # Individual links
