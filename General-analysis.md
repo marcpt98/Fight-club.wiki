@@ -46,7 +46,7 @@ Thanks to Art of Fighting it became customary for each character to have their o
 
 Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, and the Neogeo AES (Advanced Entertainment System) the home console version, both were released in 1990 as the first two products using the name Neo Geo: 
 
-
+|Neogeo Techical profile|woowwow|
 
 
 
