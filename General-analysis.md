@@ -50,7 +50,16 @@ Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, a
 
 | Neogeo Techical profile | MVS | AES |
 | ------------- | -------------------------------------- | ------------- |
-
+|CPU|||
+|GPU|||
+|RAM|||
+|Video RAM|||
+|Memory|||
+|Audio|||
+|Graphics|||
+|Resolution|||
+|Frame rate|||
+|Refresh rate|||
 
 
 
