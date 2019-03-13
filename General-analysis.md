@@ -50,7 +50,7 @@ Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, a
 
 | Neogeo Techical profile | MVS | AES |
 | ------------- | -------------------------------------- | ------------- |
-|CPU|||
+|CPU|Motorola 68000|Motorola 68000|
 |GPU|||
 |RAM|||
 |Video RAM|||
