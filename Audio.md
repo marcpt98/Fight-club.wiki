@@ -15,7 +15,7 @@ List of each music track with a screenshot of the area where it plays.
 
 | Stage| Music | Image of when it starts|
 | ------------- | -------------------------------------- | ------------- |
-| Neo Geo start up  | [Neo Geo Logo](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Attacks/Attack%201.wav)  |<img src="https://user-images.githubusercontent.com/47743853/53876311-cde79b00-4006-11e9-9d0c-a05002bc60b7.png" width="300">|
+| Neo Geo start up  | [Neo Geo Logo](https://raw.githubusercontent.com/marcpt98/Fight-club/master/Music/002xNeo-Geo%20Logo.ogg)  |<img src="https://user-images.githubusercontent.com/47743853/53876311-cde79b00-4006-11e9-9d0c-a05002bc60b7.png" width="300">|
 | Intro Game/Title | Ryukoh-no Theme  |<img src="https://user-images.githubusercontent.com/47743853/53877676-1785b500-400a-11e9-9a48-a4220858069d.png" width="300">|
 | Tutorial| Dono ko-ga hoshii, Ano ko-ga hoshii  |<img src="https://user-images.githubusercontent.com/47743853/53878075-36d11200-400b-11e9-9664-4732150f889e.png" width="300">|
 | Conversation with Todo| Youkoso Todo-no Kan-e  |<img src="https://user-images.githubusercontent.com/47743853/53878390-09389880-400c-11e9-9a3a-88aba4458b72.png" width="300">|
