@@ -43,4 +43,12 @@ Thanks to Art of Fighting it became customary for each character to have their o
 <img src="https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png" width="500">
 
 # Technical profile
+Art of figting was originally made to be played on the Neogeo [Neogeo](https://es.wikipedia.org/wiki/Neo-Geo)
+
+
+
+
+
+
+
 # History of the game
