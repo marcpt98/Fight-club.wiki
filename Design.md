@@ -27,9 +27,9 @@
 # Narrative structure
 # Analysis of each level
 ## Scene 1: Karuta
-<img src="https://user-images.githubusercontent.com/47535763/54155673-f0cde100-4444-11e9-81ca-14f70217fd30.png" width="800">
-![Stage 1](https://user-images.githubusercontent.com/47535763/54309653-d9236380-45d0-11e9-88f2-199b21cb0093.png)
+![Tutorial](https://user-images.githubusercontent.com/47535763/54310248-366be480-45d2-11e9-97cb-bf6a3201526f.png)
 
+![Stage 1](https://user-images.githubusercontent.com/47535763/54310199-1d633380-45d2-11e9-9de9-f361d1eca42c.png)
 
 ## Scene 2: Mac's bar
 ![Stage 2](https://user-images.githubusercontent.com/47535763/54309689-f48e6e80-45d0-11e9-91b2-26ebfc85df4c.png)
