@@ -44,7 +44,7 @@ Thanks to Art of Fighting it became customary for each character to have their o
 
 # Technical profile
 Art of figting was originally made to be released and played on the [Neogeo](https://es.wikipedia.org/wiki/Neo-Geo).
-
+SNK after creating the console Neogeo 
 
 
 
