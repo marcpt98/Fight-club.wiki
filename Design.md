@@ -26,8 +26,14 @@
 
 # Narrative structure
 # Analysis of each level
+The game is structured in eight scenes and three bonus games, each scene have an enemy that you must defeat in order to go to the next one. Between scenes, there are three times in the whole game that the character have to play a bonus game.
+
 ## Scene 1: Karuta
+Before the first fight, the game makes you see a short cinematic about which buttons you'll have to use in the game. It shows how to punch, kick, jump, grab the enemy and how to defend yoursef. After this, the game starts.
+  
 ![Tutorial](https://user-images.githubusercontent.com/47535763/54310248-366be480-45d2-11e9-97cb-bf6a3201526f.png)
+
+You face against Todoh, a martial arts teacher. The first fight is made in order to the player learn and apply all the things seen in the tutorial as Todoh isn't a hard enemy. When you defeat him, he tells you to go to Mac's bar, the second stage.
 
 ![Stage 1](https://user-images.githubusercontent.com/47535763/54310199-1d633380-45d2-11e9-9de9-f361d1eca42c.png)
 
