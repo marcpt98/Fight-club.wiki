@@ -21,7 +21,7 @@ The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wi
 ![Foto guay](https://areajugones.sport.es/wp-content/uploads/2017/09/Art-of-Fighting-810x400.jpg)
 
 # Similar games
-* [Street fighter](https://es.wikipedia.org/wiki/Street_Fighter) is one of the most successfull fighting video game series on the Industry, created originaly by the videogame company [Capcom](http://www.capcom-europe.com/) in 1987, it was very popular but the one that made it to a bigger audience it was [street fighter 2](https://es.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior)
+* [Street fighter](https://es.wikipedia.org/wiki/Street_Fighter) is one of the most successfull fighting video game series on the Industry, created originaly by the videogame company [Capcom](http://www.capcom-europe.com/) in 1987, it was very popular the first Street Fighter but the one that made it to a bigger audience it was [street fighter 2](https://es.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior)
 
 ![Street fighter](http://centraldeheroes.com/wp-content/imagenes/2018/08/street-fighter-1-central-de-heroes.jpg) 
 
