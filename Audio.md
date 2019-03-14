@@ -45,10 +45,19 @@ List of each music track with a screenshot of the area where it plays.
 
 List of effects that the game use and the events that fire them.
 
-# Scenes SFX's List
+## Scenes SFX's List
 
+<img src="https://user-images.githubusercontent.com/47743853/54382590-99bc4c00-4690-11e9-8ec1-5376542b58ef.png" width="400">
 
-# Characters SFX's List
+[Mac's Bar](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_2_Macs_Bar.wav)
+[China Town](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_3_ChinaTown.wav)
+[L'Amor](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_4_LAmor.wav)
+[Down Town](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_5_DownTown.wav)
+[The Guardian](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_6_TheGuardian.wav)
+[The Factory](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_7_TheFactory.wav)
+[The Karate Gym](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_8_TheKarateGYM.wav)
+
+## Characters SFX's List
 | Character  | SFX's |
 | -----------| ------| 
 |<img src="https://vignette.wikia.nocookie.net/snk/images/0/01/Ryoaof2.gif/revision/latest?cb=20100411130547" width="200">|[Presentation](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_Presentation.wav), [Enemy](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_Enemy.wav), [Aosokoken](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_aosokoken.wav), [Charge](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_charge.wav), [Die](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_die.wav), [Kick](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_kick.wav), [Kick 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_kick2.wav), [Kienshipukak](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_kienshipukak.wav), [Kooken](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_kooken.wav), [Lose](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_lose.wav), [Punch](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_punch.wav), [Tandesken](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_tandesken.wav), [Scream](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_ugh.wav), [Scream](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_uoh.wav), [Win](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_win.wav), [Win 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_win2.wav) | 
