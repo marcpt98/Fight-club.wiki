@@ -6,7 +6,7 @@
   * [Scenes SFX List](#Scenes-SFX-List)
   * [Game SFX List](#Game-SFX-List)
   * [Characters SFX List](#Characters-SFX-List)
-  * [Punches, Kicks, Combos, Skills and other game SFX](#Punches-Kicks-Combos-Skills-and-other-game-SFX)
+  * [Generic SFX](#Generic-SFX)
 
 * [Individual links](#Individual-links)
 
@@ -87,7 +87,9 @@ List of effects that the game use and the events that fire them.
 |![King](https://vignette.wikia.nocookie.net/snk/images/b/b1/Kingaof.gif/revision/latest?cb=20100331023651)|[Introduction](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_presentation1.wav), [Enemy Introduction](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_presentation2.wav), [Hability](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_haduken.wav), [Damaged](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_hurt.wav), [Damaged 2](https://github.com/marcpt98/Fight-club/blob/master/SFX/king/king_hurt2.wav), [Protect](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_protect.wav), [Punch](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_punch.wav), [Spirit Charge](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_recharge.wav), [Spirit Charge 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_recharge2.wav), [Spirit Charge 3](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_recharge3.wav), [Win](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/king/king_win.wav) |
 |![Mr.Karate](https://vignette.wikia.nocookie.net/kof/images/7/73/Mrkarateaof.gif/revision/latest?cb=20150709034734&path-prefix=es)|[Introduction](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/mr%20karate/mrkarate_presentation.wav), [Damaged](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/mr%20karate/mrkarate_bighitted.wav), [Damaged 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/mr%20karate/mrkarate_hurt.wav), [Damaged 3](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/mr%20karate/mrkarate_hurt2.wav), [Combo](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/mr%20karate/mrkarate_hadukenandcombo.wav), [Lose](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/mr%20karate/mrkarate_lose.wav), [Punch](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/mr%20karate/mrkarate_punch.wav), [Punch 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/mr%20karate/mrkarate_punch2.wav), [Scream](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/mr%20karate/mrkarate_uuh.wav)|
 
-## Punches, Kicks, Combos, Skills and other game SFX  
+## Generic SFX  
+
+Punches, Kicks, Combos, Skills and other game SFX:
 
 * [Attack 1](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Attacks/Attack%201.wav)
 * [Attack 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Attacks/Attack%202.wav)
