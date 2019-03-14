@@ -24,7 +24,7 @@ As it is shown, both city map and fight scenes graphics are based in a random mo
 
 # Sprites
 # Level art
-##Stage 1
+## Stage 1
 
 Each level is based on a Southtown place where Ryo has to fight against his enemies. The first stop is Karuta, a martial art school founded by Ryuhaku Todoh, who will be the first Ryo's rival.
 
@@ -34,7 +34,7 @@ This level has very vived colours (or very saturated), which means that level di
 
 <img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="500">
 
-##Stage 2
+## Stage 2
 
 When Todoh is defeated and a car cinematic is shown, Ryo goes to the next place where his sister can be: Mac's bar, where Jack, the second enemie, is waiting for. 
 
