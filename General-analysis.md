@@ -67,7 +67,7 @@ Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, a
 |Frame rate|59.18 FPS|59.59 FPS|
 |Refresh rate|59.94 Hz|59.94 Hz|
 
-As we can see there are few diferences betwen the MVS and the AES ther is just the frame rate diference between AES and MVS models.
+As we can see there are few diferences betwen the MVS and the AES, there is just the frame rate diference between both models and nothing else.
 ![Neogeo AES](http://24sevenpro.com/wp-content/uploads/2017/02/Neo-Geo-MVS-SNK.png)
 
 The Neogeo MVS was one of the most powerfull consoles on the market more even than some computers, it was much superior than the other present-day home consoles at that time Neogeo's graphics and sound were mostly remarkable
