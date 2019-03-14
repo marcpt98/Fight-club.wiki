@@ -66,11 +66,12 @@ This time you fight against John, a former Martial arts instructor for the US Na
 ![Stage 6](https://user-images.githubusercontent.com/47535763/54309716-ff490380-45d0-11e9-817e-c83f4becb70f.png)
 
 ## Scene 7: The Factory
-Mr. Big is the most difficult character to beat in the whole game. Although he can't jump or kick, he has very fast and strong attack very difficult to avoid. He also knows when to avoid, block and attack you in order to deal the maximum amount of damage with the least damage taken. He uses a lot his "superman" combo, where he jumps across the screen and deals a lot of damage if he hits you. His most powerful movement is the ability to roll. With this ability, he can avoid a lot of your attacks like your powerful air kick and place behind you to take away almost the half of your life if you don't react quickly. He also have an attack that he rolls towards you and he perform a strong punch. If you want to win him, you have to apply all the aspects that you've been learning through the game, you have to predict his movements and perform strong but short attacks to don't take damage. If you are good enough, you can try to combo hitting him multiple times and not letting him attack you.
+Mr. Big is the most difficult character to beat in the whole game. Although he can't jump or kick, he has very fast and strong attack very difficult to avoid. He also knows when to avoid, block and attack you in order to deal the maximum amount of damage with the least damage taken. He uses a lot his "superman" combo, where he jumps across the screen and deals a lot of damage if he hits you. His most powerful movement is the ability to roll. With this ability, he can avoid a lot of your attacks like your powerful air kick and place behind you to take away almost the half of your life if you don't react quickly. He also have an attack that he rolls towards you and he perform a strong punch. If you want to win him, you have to apply all the aspects that you've been learning through the game, you have to predict his movements and perform strong but short attacks to don't take damage. If you are good enough, you can try to combo hitting him multiple times and not letting him attack you. After your victory, he'll tell you to go to the karate gym.
 
 ![Stage 7](https://user-images.githubusercontent.com/47535763/54309721-0243f400-45d1-11e9-9547-d8f91d817ae9.png)
 
 ## Scene 8: The karate GYM
+
 ![Stage 8](https://user-images.githubusercontent.com/47535763/54309726-053ee480-45d1-11e9-8ed4-22cd4ad130e9.png)
 
 ## Bonus area
