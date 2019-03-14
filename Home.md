@@ -9,35 +9,35 @@ Many consider the difficulty on this arcade favorite to be unrealistically high.
 ![](https://i.ytimg.com/vi/QUnbLqb3Hac/maxresdefault.jpg)
 
 # Team Members
-
+<br/>
 Pol Camacho Banal. 
 
 Responsible of Art and UI and 1 character sprite.
 
 
-* [polcamacho](https://github.com/polcamacho)<br/>
+* [polcamacho](https://github.com/polcamacho)
 
-
+<br/>
 Macià Dalmau Roig. 
 
 Responsible of Welcome page, Audio, UI and 1 character sprite. 
 
 
-* [maciadalmau](https://github.com/maciadalmau)<br/>
+* [maciadalmau](https://github.com/maciadalmau)
 
-
+<br/>
 Pol de la Torre Solé. 
 
 Responsible of General Analysis, Design and 1 character sprite.
 
-* [polf780](https://github.com/polf780)<br/>
+* [polf780](https://github.com/polf780)
 
-
+<br/>
 Marc Palma Turón. 
 
 Responsible of Design and 1 character sprite.
 
-* [marcpt98](https://github.com/marcpt98)<br/>
+* [marcpt98](https://github.com/marcpt98)
 
 
 # Index of Sections
