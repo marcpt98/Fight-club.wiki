@@ -74,6 +74,8 @@ The Neogeo MVS was one of the most powerfull consoles on the market more even th
 
 
 ![Neogeo AES INSIDE](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Neogeoguts.JPG/1280px-Neogeoguts.JPG)
+
+Here we can see the main difference between the Neogeo AES and the MVS
 ![Neogeo AES](https://todoapps.org/wp-content/uploads/2017/10/neogeo.jpg)
 
 The Neogeo AES was released on 1990 but esentially it was made to be rented by commercial establishments like bars, hotels or others locales. It was not until 1991 that some players were inclined to buy a 650$ US console, then SNK decided to expand sales and marketing into the console market on 1991.  
