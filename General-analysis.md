@@ -69,5 +69,7 @@ Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, a
 
 As we can see there are few diferences betwen the MVS and the AES, just in the frame rate and also in the MVS there were multiple slots, until 6 slots variations.
 ![Neogeo](https://todoapps.org/wp-content/uploads/2017/10/neogeo.jpg)
-Poner imagenes de la neogeo mvs y aes y poner algo mas de info
+
+The Neogeo AES was released on 1990 but esentially it was made to be rented by commercial establishments like bars,hotels or others locales.It was not until 1991 that some players were inclined to buy a 650$ US console.  
+
 # History of the game
