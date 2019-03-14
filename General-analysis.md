@@ -71,6 +71,8 @@ As we can see there are few diferences betwen the MVS and the AES, just in the f
 ![Neogeo AES](http://24sevenpro.com/wp-content/uploads/2017/02/Neo-Geo-MVS-SNK.png)
 
 The Neogeo MVS was one of the most powerfull consoles on the market more even than some computers, it was much superior than the other present-day home consoles at that time Neogeo's graphics and sound were mostly remarkable
+
+
 ![Neogeo AES INSIDE](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Neogeoguts.JPG/1280px-Neogeoguts.JPG)
 ![Neogeo AES](https://todoapps.org/wp-content/uploads/2017/10/neogeo.jpg)
 
