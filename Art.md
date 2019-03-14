@@ -9,6 +9,7 @@
   * [Stage 1](#Stage-1)
   * [Stage 2](#Stage-2)
   * [Stage 3](#Stage-3)
+  * [Stage 4](#Stage-4)
 
 # Mood analysis
 
@@ -55,3 +56,5 @@ You can have a look of the map by clicking [here](https://vignette.wikia.nocooki
 In this case the most important thing to stand out is the background, which has vivid colors as with Todoh, but with one particularity. In this case, the scene is very decorated, with many neon luminous posters and significant chinese objects, like the gong, to transport the player into a real chinese neighbourhood.
 
 <img src="http://pixelmaniacos.com/wp-content/uploads/2017/12/artoffighting_2.png" width="500">
+
+## Stage 4
