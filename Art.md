@@ -36,10 +36,15 @@ This level has very vived colours (or very saturated), which means that level di
 
 ## Stage 2
 
-When Todoh is defeated and a car cinematic is shown, Ryo goes to the next place where his sister can be: Mac's bar, where Jack, the second enemie, is waiting for. 
+When Todoh is defeated and a car kinematics is shown, Ryo goes to the next place where his sister can be: Mac's bar, where Jack Turner, the second enemie and member of mr big's syndicate, is waiting for. 
 
 You can have a look of the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/13/Mac%27s_Bar.gif/revision/latest/scale-to-width-down/640?cb=20180214231608)
 
 In this part of the story it is noticed that the action is more focused on dark environments and less satured colours. This fact creates a sense of mystery and alertness in player's mind.
 
 <img src="http://brutalgamer.com/wp-content/uploads/2011/03/138.jpg" width="500">
+
+##Stage 3
+
+Jack reveals Ryo the next place to look for Yuri: Chinatown. But before this, a bonus game can be played and, if it is passed successfully, the player obtains a combat advantage for the next fight. 
+When the challenge is finished and another car kinematics is shown, Ryo has to defeat Lee Pai Long, a master of chinese medicine and Chinese martial arts.
