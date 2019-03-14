@@ -49,6 +49,9 @@ List of effects that the game use and the events that fire them.
 
 <img src="https://user-images.githubusercontent.com/47743853/54382590-99bc4c00-4690-11e9-8ec1-5376542b58ef.png" width="400">
 
+
+
+
 * [Mac's Bar](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_2_Macs_Bar.wav)
 * [China Town](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_3_ChinaTown.wav)
 * [L'Amor](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Scenes/Scene_4_LAmor.wav)
