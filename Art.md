@@ -6,7 +6,7 @@
   * [hola a](#hola-a)
 
 * [Level art](#Level-art)
-  * [Stage 1](#Stage-1)
+  * [Stage 1](##Stage-1)
   * [Stage 2](#Stage-2)
 
 # Mood analysis
