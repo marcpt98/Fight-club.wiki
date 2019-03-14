@@ -29,6 +29,4 @@ Each level is based on a Southtown place where Ryo has to fight against his enem
 
 You can have a look of the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/19/Karuta.gif/revision/latest?cb=20180214231017)
 
-("https://vignette.wikia.nocookie.net/snk/images/1/19/Karuta.gif/revision/latest?cb=20180214231017")
-
 <img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="500">
