@@ -76,6 +76,9 @@ Mr. Karate is the final enemy and the toughest of all. He's like a better versio
 ![Stage 8](https://user-images.githubusercontent.com/47535763/54309726-053ee480-45d1-11e9-8ed4-22cd4ad130e9.png)
 
 ## Bonus area
+The bonus area is a part of the game
+player have the change to improve one of his skills: the strength, the spirit or learn a better version of Ko Ou Ken. In order to have this improvement, you have to execute the requeriments of the game perfectly or you won't have that improvement (explained with more detail in each game).
+
 ![Bonus Game](https://user-images.githubusercontent.com/47535763/54309733-07a13e80-45d1-11e9-86e0-2665e4710abe.png)
 
 ### Initiate super death blow
