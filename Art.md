@@ -48,3 +48,5 @@ In this part of the story it is noticed that the action is more focused on dark 
 
 Jack reveals Ryo the next place to look for Yuri: Chinatown. But before this, a bonus game can be played and, if it is passed successfully, the player obtains a combat advantage for the next fight. 
 When the challenge is finished and another car kinematics is shown, Ryo has to defeat Lee Pai Long, a master of chinese medicine and Chinese martial arts.
+
+<img src="http://pixelmaniacos.com/wp-content/uploads/2017/12/artoffighting_2.png" width="500">
