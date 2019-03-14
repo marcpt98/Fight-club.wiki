@@ -51,9 +51,13 @@ In Chinatown you'll fight against Lee, a martial arts master. Unlike Jack, he's 
 ![Stage 3](https://user-images.githubusercontent.com/47535763/54309697-f8ba8c00-45d0-11e9-989c-41a5e68ad657.png)
 
 ## Scene 4: L'Amor
+In the restaurant L'Amor, King is your opponent. This scene is one of the most difficult as King is a very fast opponent but also strong. He uses a lot his Energy Projectile (explained in the [Combos](#Combos) section) and a knee kick that deals a lot of damage. She also seems to predict your movements because when you try to do an air kick or a punch, she does it miliseconds before and hits you first. If you try to keep a distance, she'll use the Energy Projectile or the knee kick in order to approach to you and if you try to fight face to face, she'll predict your movements and deal you a lot of damage. The only way to win is "spamming" the Ko Ou Ken and use the Haoh Shokoh Ken if you have enough spirit. When she's charging his spirit, you have to do it too. If she is in front of you, you must play very carefully attacking her fast and trying to retreat for use another Ko Ou Ken. If you are skilled enough, you can defeat her by using the air kick and while he is getting up, use it again until you defeat her or take her enough life to finish with some punches. After you defeat her, you go to Down Town.
+
 ![Stage 4](https://user-images.githubusercontent.com/47535763/54309704-fb1ce600-45d0-11e9-82f9-8d4a2a2fce30.png)
 
 ## Scene 5: Down Town
+In this scene you have to fight against Micky, an ex-professional boxer. Having defeated King, this enemy should be very easy for you. He can't kick and neither he uses his jump to move around you. He's slow and have short range attacks so you can defeat him using Ko Ou Ken or doing air kicks. However, if you stay near him he can do some strong punches and deal you a lot of damage so you also have to be careful. When you defeat him, he'll take you to the port.
+
 ![Stage 5](https://user-images.githubusercontent.com/47535763/54309710-fd7f4000-45d0-11e9-9a60-15ff73d8a068.png)
 
 ## Scene 6: The Guardian
