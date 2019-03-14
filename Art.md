@@ -27,7 +27,7 @@ As it is shown, both city map and fight scenes graphics are based in a random mo
 
 Each level is based on a Southtown place where Ryo has to fight against his enemies. The first stop is Karuta, a martial art school founded by Ryuhaku Todoh, who will be the first Ryo's rival.
 
-You can have a look of the map by clicking [here]("https://vignette.wikia.nocookie.net/snk/images/1/19/Karuta.gif/revision/latest?cb=20180214231017")
+You can have a look of the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/19/Karuta.gif/revision/latest?cb=20180214231017)
 
 ("https://vignette.wikia.nocookie.net/snk/images/1/19/Karuta.gif/revision/latest?cb=20180214231017")
 
