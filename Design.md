@@ -40,13 +40,13 @@ You face against Todoh, a martial arts teacher. The first fight is made in order
 
 
 ## Scene 2: Mac's bar
-This scene is where the game starts to become a challenge. This time you have to fight against Jack, a man stronger and bigger. He might seem slow but he has other attributes like his strenght. He normally uses the same three movements: an air kick, a normal kick and a strong punch (if you are near him he may grab you). You have to fight carefully because one of his strong attacks takes away a lot of life. In this scene, if you want to complete it easier, you have to use some of your combos like the Ko Ou Ken (explained in the [Combos](#Combos) section). After you defeat him he makes you go to Chinatown.
+This scene is where the game starts to become a challenge. This time you have to fight against Jack, a man stronger and bigger. He might seem slow but he has other attributes like his strenght. He normally uses "dash" attacks that allow him to move faster towards you like a flying kick. He also know how to combo, if you are paralyzed due to the damage that he had made to you, he may grab you to inflict more damage. You have to fight carefully because one of his strong attacks takes away a lot of life. In this scene, if you want to complete it easier, you have to avoid his attacks jumping around him and retreating when he uses his flying kick. You can also use some of your combos like the Ko Ou Ken (explained in the [Combos](#Combos) section). After you defeat him he makes you go to Chinatown.
 
 ![Stage 2](https://user-images.githubusercontent.com/47535763/54309689-f48e6e80-45d0-11e9-91b2-26ebfc85df4c.png)
 
 
 ## Scene 3: Chinatown
-In Chinatown you'll fight against Lee, a martial arts master. Unlike Jack, he's very fast and agile and uses combos that allow him to move very fast and make strong attacks. The key to win him, is trying to wait until he attack, avoid it, and then attack him multiple times. He'll try to dizzy you by moving to your left and to your right with his jumps so you need to corner him.
+In Chinatown you'll fight against Lee, a martial arts master. Unlike Jack, he's very fast and agile and uses combos that allow him to move very fast around the screen. His technique is to use his attacks and jumps in order to in front of your face all the time and kick and punch you all the time. He also uses a spin attack that allow him to move from one side to another side of the screen. The key to win him is try to keep a distance with him. Face to face (if you are not a very good player) you will lose so you have to retreat and use your flying kick. A very good attack against this opponent is the Ko Ou Ken as you can deal him a lot of damage and he can't reach you. In addition, when he uses his spin is an easy target for your attack. If you can do this, you'll se that Lee is a weak opponent and you can defeat him easily. After his defeat, he'll tell you to go to L'Amor.
 
 ![Stage 3](https://user-images.githubusercontent.com/47535763/54309697-f8ba8c00-45d0-11e9-989c-41a5e68ad657.png)
 
