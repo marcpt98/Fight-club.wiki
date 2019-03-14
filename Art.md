@@ -7,7 +7,7 @@
 
 * [Level art](#Level-art)
   * [Stage 1](##Stage-1)
-  * [Stage 2](#Stage-2)
+  * [Stage 2](##Stage-2)
 
 # Mood analysis
 
@@ -44,7 +44,7 @@ In this part of the story it is noticed that the action is more focused on dark 
 
 <img src="http://brutalgamer.com/wp-content/uploads/2011/03/138.jpg" width="500">
 
-##Stage 3
+## Stage 3
 
 Jack reveals Ryo the next place to look for Yuri: Chinatown. But before this, a bonus game can be played and, if it is passed successfully, the player obtains a combat advantage for the next fight. 
 When the challenge is finished and another car kinematics is shown, Ryo has to defeat Lee Pai Long, a master of chinese medicine and Chinese martial arts.
