@@ -59,6 +59,18 @@ List of effects that the game use and the events that fire them.
 
 ## Game SFX List
 
+* [Won](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/winlose/won.wav)
+* [Lost](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/winlose/lost.wav)
+* [Bonus Game](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Game/Bonus_Game.wav)
+* [Versus](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Game/Versus.wav)
+* [Perfect](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Game/perfect.wav)
+* [Fight](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Game/Fight.wav)
+* [Bonus Game Scream](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Game/UUUUUUUUUUR.wav)
+* [Bonus Game Scream 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Game/ADOED.wav)
+* [Bonus Game 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Game/Chotsidadari.wav)
+* [Bonus Game 3](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Game/Hirudinguiri.wav)
+* [Bonus Game 4](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Game/Xositsatsataradensu.wav)
+
 ## Characters SFX List
 | Character  | SFX |
 | -----------| ------| 
