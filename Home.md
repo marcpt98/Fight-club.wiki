@@ -15,7 +15,7 @@ Pol Camacho Banal.
 Responsible of Art and UI and 1 character sprite.
 
 
-* [polcamacho](https://github.com/polcamacho)
+* [polcamacho](https://github.com/polcamacho)<br/>
 
 
 Macià Dalmau Roig. 
@@ -23,21 +23,21 @@ Macià Dalmau Roig.
 Responsible of Welcome page, Audio, UI and 1 character sprite. 
 
 
-* [maciadalmau](https://github.com/maciadalmau)
+* [maciadalmau](https://github.com/maciadalmau)<br/>
 
 
 Pol de la Torre Solé. 
 
 Responsible of General Analysis, Design and 1 character sprite.
 
-* [polf780](https://github.com/polf780)
+* [polf780](https://github.com/polf780)<br/>
 
 
 Marc Palma Turón. 
 
 Responsible of Design and 1 character sprite.
 
-* [marcpt98](https://github.com/marcpt98)
+* [marcpt98](https://github.com/marcpt98)<br/>
 
 
 # Index of Sections
