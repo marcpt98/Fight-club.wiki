@@ -6,7 +6,7 @@
   * [Scenes SFX List](#Scenes-SFX-List)
   * [Game SFX List](#Game-SFX-List)
   * [Characters SFX List](#Characters-SFX-List)
-  * [Punches, Kicks, Combos, Skills and other game SFX](#Punches,-Kicks,-Combos,-Skills-and-other-game-SFX)
+  * [Punches, Kicks, Combos, Skills and other game SFX](#Punches-Kicks-Combos-Skills-and-other-game-SFX)
 
 * [Individual links](#Individual-links)
 
