@@ -78,3 +78,13 @@ In this case the most important thing to stand out is the background, which has 
 <img src="http://pixelmaniacos.com/wp-content/uploads/2017/12/artoffighting_2.png" width="500">
 
 ## Stage 4
+
+After beating Lee, Ryo drives towards l'Amour, an elegant restaurant located in the city centre. The bouncer (King) is the next enemie Ryo has to beat.
+
+You can have a look of the map by clicking [here]
+(https://vignette.wikia.nocookie.net/snk/images/f/f2/L%27Amor.gif/revision/latest/scale-to-width-down/640?cb=20180214231812)
+
+In contrast with previous stages, which are very recharged in detail, l'amour background is quite simple, with restaurant chairs and tables and a piano at the centre of the scene. This contrast of backgrounds makes the player feel more relaxed and foccused on the combat more than the details. And as with Mac's bar stage, l'amour background has no much color saturation to transmit this sense of mystery and warning feeling. 
+
+
+
