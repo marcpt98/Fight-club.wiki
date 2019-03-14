@@ -9,7 +9,7 @@ https://www.giantbomb.com/art-of-fighting/3030-2760/
 https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up
 
 ### Neogeo:
-Neogeo wiki: https://wiki.neogeodev.org/index.php?title=Main_Page
+Neogeo wiki: https://wiki.neogeodev.org/index.php?title=Main_Page and https://en.wikipedia.org/wiki/Neo_Geo_(system)
 Framerate:https://wiki.neogeodev.org/index.php?title=Framerate
 
 Audio library: https://vgmrips.net/packs/pack/art-of-fighting-ryuko-no-ken-neo-geo
