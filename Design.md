@@ -40,7 +40,7 @@ You face against Todoh, a martial arts teacher. The first fight is made in order
 
 
 ## Scene 2: Mac's bar
-This scene is where the game starts to become a challenge. This time you have to fight against Jack, a man stronger and bigger. He might seem slow but he has other attributes like his strenght. He normally uses "dash" attacks that allow him to move faster towards you like a flying kick. He also know how to combo, if you are paralyzed due to the damage that he had made to you, he may grab you to inflict more damage. You have to fight carefully because one of his strong attacks takes away a lot of life. In this scene, if you want to complete it easier, you have to avoid his attacks jumping around him and retreating when he uses his flying kick. You can also use some of your combos like the Ko Ou Ken (explained in the [Combos](#Combos) section). After you defeat him he makes you go to Chinatown.
+This scene is where the game starts to become a challenge. This time you have to fight against Jack, a man stronger and bigger. He might seem slow but he has other attributes like his strenght. He normally uses "dash" attacks that allow him to move faster towards you like a flying kick. He also know how to combo, if you are paralyzed due to the damage that he had made to you, he may grab you to inflict more damage. You have to fight carefully because one of his strong attacks takes away a lot of life. In this scene, if you want to complete it easier, you have to avoid his attacks jumping around him and retreating when he uses his flying kick. You can also use some of your combos like the Ko Ou Ken (explained in the [Combos](#Combos) section). After you defeat him, you have to play a bonus game() he makes you go to Chinatown.
 
 ![Stage 2](https://user-images.githubusercontent.com/47535763/54309689-f48e6e80-45d0-11e9-91b2-26ebfc85df4c.png)
 
@@ -61,6 +61,8 @@ In this scene you have to fight against Micky, an ex-professional boxer. Having 
 ![Stage 5](https://user-images.githubusercontent.com/47535763/54309710-fd7f4000-45d0-11e9-9a60-15ff73d8a068.png)
 
 ## Scene 6: The Guardian
+This time you fight against John, a former Martial arts instructor for the US Navy. He is a though enemy but if you know his movements you can predict and defeat him. He plays a lot with air movements and also knows when to defend himself. Jack, like King, is one of the characters that if you give him space will use his fireball attack (for John is called called Mega-Smash). If you want to win, you have to try to avoid his stronger attack: the Flying Attack. This technique let the enemy jump on you and he makes like a drill, hitting you multiple times and taking away almost the half of your life if you not defend yourself. In order to defeat him, you must avoid, block or cancel this attack by punching or kicking him within the frames before he starts dealing damage with his attack. The best option is attack him face to face because he doesn't have a strong short distance combo and use your air kick to approach so he can't use his Flying Attack. If you can do all this advices, you'll win. After this scene, 
+
 ![Stage 6](https://user-images.githubusercontent.com/47535763/54309716-ff490380-45d0-11e9-817e-c83f4becb70f.png)
 
 ## Scene 7: The Factory
