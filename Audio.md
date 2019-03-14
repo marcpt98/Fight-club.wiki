@@ -45,6 +45,10 @@ List of each music track with a screenshot of the area where it plays.
 
 List of effects that the game use and the events that fire them.
 
+# Scenes SFX's List
+
+
+# Characters SFX's List
 | Character  | SFX's |
 | -----------| ------| 
 |<img src="https://vignette.wikia.nocookie.net/snk/images/0/01/Ryoaof2.gif/revision/latest?cb=20100411130547" width="200">|[Presentation](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_Presentation.wav), [Enemy](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_Enemy.wav), [Aosokoken](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_aosokoken.wav), [Charge](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_charge.wav), [Die](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_die.wav), [Kick](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_kick.wav), [Kick 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_kick2.wav), [Kienshipukak](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_kienshipukak.wav), [Kooken](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_kooken.wav), [Lose](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_lose.wav), [Punch](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_punch.wav), [Tandesken](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_tandesken.wav), [Scream](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_ugh.wav), [Scream](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_uoh.wav), [Win](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_win.wav), [Win 2](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Ryo/Ryo_win2.wav) | 
