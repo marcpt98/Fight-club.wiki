@@ -20,3 +20,5 @@ All game levels: https://www.youtube.com/watch?v=_QL8-tk5sO4
 
 Marketing positioning: 
 https://blog.es.playstation.com/2017/08/29/cmo-naci-art-of-fighting-el-clsico-juego-de-lucha-de-snk/
+Arto of fighting game manual:
+https://www.gamesdatabase.org/Media/SYSTEM/Sega_Genesis/manual/Formated/Art_of_Fighting_-_Ryuuko_no_Ken_-_1994_-_Sega.pdf
