@@ -3,7 +3,16 @@
   * [Game art mood](#Game-art-mood)
 
 * [Sprites](#Sprites)
-  * [hola a](#hola-a)
+  * [Ryo Sakazaki](#Ryo-Sakazaki)
+  * [Robert Garcia](#Robert-Garcia)
+  * [Ryuhaku Todoh](#Ryuhaku-Todoh)
+  * [Jack Turner](#Jack-Turner)
+  * [Lee Pai Long](#Lee-Pai-Long)
+  * [King](#King)
+  * [Mickey Rogers](#Mickey-Rogers)
+  * [John Crawley](#John-Crawley)
+  * [Mr. Big](#Mr.-Big)
+  * [Mr. Karate](#Mr.-Karate)
 
 * [Level art](#Level-art)
   * [Stage 1](#Stage-1)
