@@ -29,4 +29,10 @@ Each level is based on a Southtown place where Ryo has to fight against his enem
 
 You can have a look of the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/19/Karuta.gif/revision/latest?cb=20180214231017)
 
+This level has very vived colours (or very saturated), which means that level difficulty is not hard and the enemie does not have much power. In contrast, we can see that columns and railings are red coloured, which provoque a sense of violence and rage to the player that helps to push him to fight.
+
 <img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="500">
+
+##Stage 2
+
+When Todoh is defeated and a car cinematic is shown, Ryo goes to the next place where his sister can be: Mac's bar, where Jack, the second enemie, is waiting for. 
