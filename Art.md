@@ -85,5 +85,5 @@ You can have a look of the map by clicking [here](https://vignette.wikia.nocooki
 
 In contrast with previous stages, which are very recharged in detail, l'amour background is quite simple, with restaurant chairs and tables and a piano at the centre of the scene. This contrast of backgrounds makes the player feel more relaxed and foccused on the combat more than the details. And as with Mac's bar stage, l'amour background has no much color saturation to transmit this sense of mystery and warning feeling. 
 
-<img src="https://oldgamesftw.files.wordpress.com/2009/04/aof91.gif?w=620" width="500">
+<img src="https://oldgamesftw.files.wordpress.com/2009/04/aof91.gif?w=620"width="500">
 
