@@ -41,3 +41,5 @@ When Todoh is defeated and a car cinematic is shown, Ryo goes to the next place 
 You can have a look of the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/13/Mac%27s_Bar.gif/revision/latest/scale-to-width-down/640?cb=20180214231608)
 
 In this part of the story it is noticed that the action is more focused on dark environments and less satured colours. This fact creates a sense of mystery and alertness in player's mind.
+
+<img src="http://brutalgamer.com/wp-content/uploads/2011/03/138.jpg" width="500">
