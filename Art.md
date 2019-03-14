@@ -34,6 +34,17 @@ As it is shown, both city map and fight scenes graphics are based in a random mo
 <img src="https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png" width="500">
 
 # Sprites
+## Ryo Sakazaki
+## Robert Garcia
+## Ryuhaku Todoh
+## Jack Turner
+## Lee Pai Long
+## King
+## Mickey Rogers
+## John Crawley
+## Mr. Big
+## Mr. Karate
+
 # Level art
 ## Stage 1
 
