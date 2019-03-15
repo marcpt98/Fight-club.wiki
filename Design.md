@@ -33,8 +33,8 @@ You need to pick between Ryo or Robert to go and find Yuri, the first enemy that
 
 
 # Analysis of each level
-The game is structured in two modes: story mode and [Versus mode](#Versus-mode).
-The game is structured in eight scenes and three bonus games, each scene have an enemy that you must defeat in order to go to the next one. Between scenes, there are three times in the whole game that the character have to play a bonus game.
+The game is structured in two modes: story mode and [Versus mode](#Versus-mode). In story mode you can only play as Ryo or Robert. They both have the same abilities and movements and the story doesn't change if you choose one character or another so it's only a visual change.
+The strory mode is structured in eight scenes and three bonus games, each scene have an enemy that you must defeat in order to go to the next one. Between scenes, there are three times in the whole game where the character have to play a bonus game.
 
 
 ## Scene 1: Karuta
