@@ -93,7 +93,7 @@ In this game you have to cut five beer bottles in half with your hands in order 
 ![bottle cut](https://user-images.githubusercontent.com/47535763/54309817-37e8dd00-45d1-11e9-83df-b78f410b9740.png)
 
 ### Ice pillar smash
-In this game you have to break four ice blocks with your hands in order to increase your strength. Like the bottle cut game, will appear a bar that goes from min to max but, this time, you have to fill by yourself. The game consist that, in nine seconds, you have to press the "a" button as fast as you can in order to fill the bar. To break all the ice blocks, you need to fill the bar more than the 90% (aproximate number) before time runs out. If you dont break all the ice blocks, you won't get extra strength. The number of times that you have to press the "a" button to fill the bar depends of the difficulty that you've chosen.
+In this game you have to break four ice blocks with your hands in order to increase your strength. Like the bottle cut game, will appear a bar that goes from min to max but, this time, you have to fill it by yourself. The game consist that, in nine seconds, you have to press the "a" button as fast as you can in order to fill the bar. To break all the ice blocks, you need to fill the bar more than the 90% (aproximate number) before time runs out. If you dont break all the ice blocks, you won't get extra strength. The number of times that you have to press the "a" button to fill the bar depends of the difficulty that you've chosen.
 
 ![Ice pilar smash](https://user-images.githubusercontent.com/47535763/54309737-0a9c2f00-45d1-11e9-9dc6-01f289087477.png)
 
