@@ -70,7 +70,7 @@ Now we will talk about the Neogeo MVS (Multi Video System) the arcade version, a
 As we can see there are few diferences betwen the MVS and the AES, there is just the frame rate diference between both models and nothing else.
 ![Neogeo AES](http://24sevenpro.com/wp-content/uploads/2017/02/Neo-Geo-MVS-SNK.png)
 
-The Neogeo MVS was one of the most powerfull consoles on the market more even than some computers, it was much superior than the other present-day home consoles at that time Neogeo's graphics and sound were mostly remarkable
+The Neogeo MVS was one of the most powerfull consoles on the market more even than some computers, it was much superior than the other present-day home consoles at that time Neogeo's graphics and sound were mostly remarkable.
 
 Here we can see the main difference between the Neogeo AES and the MVS,in the MVS there were multiple slots, until 6 slots variations to put diferents games:
 
