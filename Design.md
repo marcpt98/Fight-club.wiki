@@ -76,12 +76,15 @@ Mr. Karate is the final enemy and the toughest of all. He's like a better versio
 ![Stage 8](https://user-images.githubusercontent.com/47535763/54309726-053ee480-45d1-11e9-8ed4-22cd4ad130e9.png)
 
 ## Bonus area
-The bonus area is a part of the game
-player have the change to improve one of his skills: the strength, the spirit or learn a better version of Ko Ou Ken. In order to have this improvement, you have to execute the requeriments of the game perfectly or you won't have that improvement (explained with more detail in each game).
+The bonus area is a part of the game that only happens three times during the history (every time the player defeats two opponents): the fist one is between the second scene and the third scene, the second one is between the fourth scene and the fifth scene and the last one is between the sixth scene and the seventh scene.
+In this games, the player have the change to improve one of his skills: the strength, the spirit or learn a better version of Ko Ou Ken. In order to have this improvement, you have to execute the requeriments of the game perfectly or you won't have that improvement (explained with more detail in each game).
+The [Bottle cut](#Bottle-cut) and the [Ice pillar smash](#Ice-pillar-smash) games can be repeated the three times that you have the change to play a bonus game so the player can improve the strength and the spirit like they want. However, [Initiate super death blow](#Initiate-super-death-blow) can be only played one time (the next bonus games you won't be able to choose this one again) because once you learn the new attack, you can't improve it more.
 
 ![Bonus Game](https://user-images.githubusercontent.com/47535763/54309733-07a13e80-45d1-11e9-86e0-2665e4710abe.png)
 
 ### Initiate super death blow
+In this game you have to perform an amount of Haoh Shoko Ken (misspelled as "Haow-Ken" in the game) in thirty seconds. The amount of Haoh Shoko Ken that you have to perform are determined by the difficulty of the game that you have chosen. In easy mode, you have to perform it five times. In normal mode, you have to perform it six times and in difficult mode you have to perform it eight times. If you can perform this ability the amount of times that the game required, you'll be able to use this movement during the rest of the scenes.
+
 ![Initiate super death blow](https://user-images.githubusercontent.com/47535763/54310155-0290bf00-45d2-11e9-9f83-66c97ef5e4b2.png)
 
 ### Bottle cut
