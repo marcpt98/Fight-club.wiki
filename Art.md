@@ -122,6 +122,12 @@ The Factory map is an open place which is abandoned. Its dark textures combined 
 ## Stage 8
 
 And finally, the last map location is revealed. Mr Big confesses that the final boss can be found in the Karate Gym.
-Mr karate will be the last mystery enemy to beat.
+Mr Karate will be the last mystery enemy to beat.
 
 You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/7/79/The_Karate_Gym.gif/revision/latest/scale-to-width-down/593?cb=20180214232240)
+
+Apart from statues and torches, that produce a sense of majestuosity and discomfort, the blood in stairs is clearly shown and provoques bad vibrations on the player, who is been thinking that something wrong has happened to Yuri, and then he will ask for revenge.
+
+## Final scene
+
+This scene is very important because Yuri is about to tell the identity of Mr.Karate. And for this reason, the background stays completely grey in all dialogues, to make sure that player is foccused on the characters and their conversations.
