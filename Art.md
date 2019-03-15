@@ -110,3 +110,7 @@ In this story point, there are no many enemies to beat, so the combat against fi
 <img src="https://user-images.githubusercontent.com/47743832/54454229-48c45a80-4759-11e9-855d-d0821b798687.jpg" width="500">
 
 ## Stage 7
+
+When John is defeated, he gives his boss location to Ryo. Then, after the third bonus game, it's time to beat Mr Big, the first boss, in factory. Now, in this part of the story, is when the fight becomes really important.
+
+You can have a look on the map by clicking [here] (https://vignette.wikia.nocookie.net/snk/images/8/8c/The_Factory.gif/revision/latest/scale-to-width-down/640?cb=20180214232150)
