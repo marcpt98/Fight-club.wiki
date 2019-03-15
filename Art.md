@@ -26,7 +26,7 @@
 
 The videogame Art of fighting correspod to the martial art games cathegory. His art is inspired on games like Street Fighter II, whose success inspired SNK workers to create the first videogame of the Art of Fighting trilogy.
 
-<img src="https://www.culturaneogeo.com/reviews/aof/map.jpg" width="500"><br/><img src="https://www.culturaneogeo.com/reviews/aof/art_of_fighting_02.jpg" width="500">
+<img src="https://www.culturaneogeo.com/reviews/aof/map.jpg" width="300"><br/><img src="https://www.culturaneogeo.com/reviews/aof/art_of_fighting_02.jpg" width="300">
 
 As it is shown, both city map and fight scenes graphics are based in a random modern city from the  late 80s, whose name is Southtown in the game. What makes Art Of Fighting different from other martial art games is the hight detail level of the characters and the background (which contains also spectator animations), a fact that provoque more realistic sense when the player is in-game. Another aspect to remark from the art mood is the appearance of the characters during the fight. If they are hitted, some blood stains or bruises can appear in their bodies, apart from ripped shirts or broken glasses (in case of playing with Micky Rogers). It is only a detail but it gives power and confidence to the player, who feels that he can win the combat.
 
@@ -80,11 +80,11 @@ In this case the most important thing to stand out is the background, which has 
 
 ## Stage 4
 
-After beating Lee, Ryo drives towards l'Amour, an elegant restaurant located in the city centre. The bouncer (King) is the next enemie Ryo has to beat.
+After beating Lee, Ryo drives towards l'Amor, an elegant restaurant located in the city centre. The bouncer (King) is the next enemie Ryo has to beat.
 
 You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/f/f2/L%27Amor.gif/revision/latest/scale-to-width-down/640?cb=20180214231812)
 
-In contrast with previous stages, which are very recharged in detail, l'amour background is quite simple, with restaurant chairs and tables and a piano at the centre of the scene. This contrast of backgrounds makes the player feel more relaxed and foccused on the combat more than the details. And as with Mac's bar stage, l'amour background has no much color saturation to transmit this sense of mystery and warning feeling. 
+In contrast with previous stages, which are very recharged in detail, l'amour background is quite simple, with restaurant chairs and tables and a piano at the centre of the scene. This background contrast makes the player feel more relaxed and foccused on the combat more than the details. And as with Mac's bar stage, l'Amor background has no much color saturation to transmit this sense of mystery and warning feeling. 
 
 <img src="http://criticsight.com/wp-content/uploads/2012/06/Art-of-Fighting-criticsight-imagen-19.png" width="500">
 
