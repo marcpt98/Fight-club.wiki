@@ -88,9 +88,13 @@ In this game you have to perform an amount of Haoh Shoko Ken (misspelled as "Hao
 ![Initiate super death blow](https://user-images.githubusercontent.com/47535763/54310155-0290bf00-45d2-11e9-9f83-66c97ef5e4b2.png)
 
 ### Bottle cut
+In this game you have to cut five beer bottles in half with your hands in order to increase your spirit. In the screen, will appear a bar that increases from min (minimum) to max (maximum). When the bar is filled, it resets and starts again from min to max. The game consist in that you have to press the "a" button as close as you can from the max in order to cut all the bottles. If you only cut four, three, two, one or none you'll fail the training and you won't get extra spirit. You have nine second to perform the cut and the movement velocity of the bar from min to max will depend of the difficulty of the game that you've chosen.
+
 ![bottle cut](https://user-images.githubusercontent.com/47535763/54309817-37e8dd00-45d1-11e9-83df-b78f410b9740.png)
 
 ### Ice pillar smash
+
+
 ![Ice pilar smash](https://user-images.githubusercontent.com/47535763/54309737-0a9c2f00-45d1-11e9-9dc6-01f289087477.png)
 
 # Gameplay
