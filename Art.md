@@ -31,7 +31,7 @@ The videogame Art of fighting correspod to the martial art games cathegory. His 
 
 As it is shown, both city map and fight scenes graphics are based in a random modern city from the  late 80s, whose name is Southtown in the game. What makes Art Of Fighting different from other martial art games is the hight detail level of the characters and the background (which contains also spectator animations), a fact that provoque more realistic sense when the player is in-game. Another aspect to remark from the art mood is the appearance of the characters during the fight. If they are hitted, some blood stains or bruises can appear in their bodies, apart from ripped shirts or broken glasses (in case of playing with Micky Rogers). It is only a detail but it gives power and confidence to the player, who feels that he can win the combat.
 
-The game backgrounds are designed depending on the characters and their personality. As an example, we can see that l'amour map is designed as an elegant restaurant, very cleaned and with luxury elements such as the piano. This is related clearly to King's personality, who uses more refinate martial techniques. In contrast, the Down Town map is inspired on poor neighbourhoods and it's dirty and poorly conserved, because Mickey is an agressive person, ex-boxer, with a ruined career and broken personality, as the background.
+The game backgrounds are designed depending on the characters and their personality. As an example, we can see that l'amour map is designed as an elegant restaurant, very cleaned and with luxury elements such as the piano. This is related clearly to King's personality, who uses more refinate martial techniques. In contrast, the Down Town map is inspired on poor neighbourhoods and sinister alleys, and it's dirty and bad conserved, because Mickey is an agressive person, ex-boxer, with a ruined career and broken personality, as the background.
 
 <img src="https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png" width="500">
 
@@ -94,3 +94,7 @@ In contrast with previous stages, which are very recharged in detail, l'amour ba
 King reveals a new clue to find Ryo's sister when she loses the fight. And after another bonus game to get some advantage, Ryo goes towards his next goal: Down Town. There he meets Mickey, an ex-boxer retired from rings because he killed a man.
 
 You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/e/e8/Downtown.gif/revision/latest/scale-to-width-down/640?cb=20180214231959)
+
+As it is said before, Down Town is dirty and bad looking, a place where is not pleasant to fight. The fogg, the homeless man and graffitis provoque to the player a sense of discomfort and reforce the idea of a not taken care of place.
+
+## Stage 6
