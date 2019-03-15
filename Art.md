@@ -128,6 +128,8 @@ You can have a look on the map by clicking [here](https://vignette.wikia.nocooki
 
 Apart from statues and torches, that produce a sense of majestuosity and discomfort, the blood in stairs is clearly shown and provoques bad vibrations on the player, who is been thinking that something wrong has happened to Yuri, and then he will ask for revenge.
 
+<img src="https://user-images.githubusercontent.com/47743832/54458064-5383ed00-4763-11e9-820c-2a8a849745ae.jpg" width="500">
+
 ## Final scene
 
 This scene is very important because Yuri is about to tell the identity of Mr.Karate. And for this reason, the background stays completely grey in all dialogues, to make sure that player is foccused on the characters and their conversations.
