@@ -1,6 +1,7 @@
 # Page content
 * [Mood analysis](#Mood-analysis)
   * [Game art mood](#Game-art-mood)
+  * [Concept art](#Concept-art)
 
 * [Sprites](#Sprites)
   * [Ryo Sakazaki](#Ryo-Sakazaki)
@@ -19,6 +20,11 @@
   * [Stage 2](#Stage-2)
   * [Stage 3](#Stage-3)
   * [Stage 4](#Stage-4)
+  * [Stage 5](#Stage-5)
+  * [Stage 6](#Stage-6)
+  * [Stage 7](#Stage-7)
+  * [Stage 8](#Stage-8)
+  * [Final scene](#Final-scene)
 
 # Mood analysis
 
@@ -33,6 +39,10 @@ As it is shown, both city map and fight scenes graphics are based in a random mo
 The game backgrounds are designed depending on the characters and their personality. As an example, we can see that l'amour map is designed as an elegant restaurant, very cleaned and with luxury elements such as the piano. This is related clearly to King's personality, who uses more refinate martial techniques. In contrast, the Down Town map is inspired on poor neighbourhoods and sinister alleys, and it's dirty and bad conserved, because Mickey is an agressive person, ex-boxer, with a ruined career and broken personality, as the background.
 
 <img src="https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png" width="500">
+##Concept art
+Here we have some interesting ilustrations from the Art of Fighting manual.
+
+
 
 # Sprites
 ## Ryo Sakazaki
