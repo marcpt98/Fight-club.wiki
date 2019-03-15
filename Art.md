@@ -104,3 +104,9 @@ As it is said before, Down Town is dirty and bad looking, a place where is not p
 Now the story line is well advanced, and so the level increase. When Ryo arrives at Guardian, a military base, he has to fight against John Crawley, an ex militar also affiliated in mr big's syndicate.
 
 You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/5/5f/The_Guardian.gif/revision/latest/scale-to-width-down/640?cb=20180214232043)
+
+In this story point, there are no many enemies to beat, so the combat against final boss is close. Therefor, Guardian map imposes respect and also a sense of discomfort, because of the helicopter size and some army soldiers watching the combat.
+
+<img src="https://user-images.githubusercontent.com/47743832/54454229-48c45a80-4759-11e9-855d-d0821b798687.jpg" width="500">
+
+## Stage 7
