@@ -1,6 +1,7 @@
 # Page content
 * [Workflow of menus](#Workflow-of-menus)
   * [Star and Main Menu](#Star-and-Main-Menu)
+  * [End game](#End-game)
 
 * [HUD Analysis](#HUD-Analysis)
   * [hola a](#hola-a)
