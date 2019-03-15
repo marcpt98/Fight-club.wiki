@@ -66,7 +66,7 @@ Here we have some interesting ilustrations from the Art of Fighting manual.
 ## Jack Turner
 ## Lee Pai Long
 ## King
-## Mickey Rogers
+## Micky Rogers
 ## John Crawley
 ## Mr. Big
 ## Mr. Karate
