@@ -10,7 +10,7 @@
   * [Jack Turner](#Jack-Turner)
   * [Lee Pai Long](#Lee-Pai-Long)
   * [King](#King)
-  * [Mickey Rogers](#Mickey-Rogers)
+  * [Micky Rogers](#Micky-Rogers)
   * [John Crawley](#John-Crawley)
   * [Mr. Big](#Mr.-Big)
   * [Mr. Karate](#Mr.-Karate)
@@ -36,23 +36,28 @@ The videogame Art of fighting correspod to the martial art games cathegory. His 
 
 As it is shown, both city map and fight scenes graphics are based in a random modern city from the  late 80s, whose name is Southtown in the game. What makes Art Of Fighting different from other martial art games is the hight detail level of the characters and the background (which contains also spectator animations), a fact that provoque more realistic sense when the player is in-game. Another aspect to remark from the art mood is the appearance of the characters during the fight. If they are hitted, some blood stains or bruises can appear in their bodies, apart from ripped shirts or broken glasses (in case of playing with Micky Rogers). It is only a detail but it gives power and confidence to the player, who feels that he can win the combat.
 
-The game backgrounds are designed depending on the characters and their personality. As an example, we can see that l'amour map is designed as an elegant restaurant, very cleaned and with luxury elements such as the piano. This is related clearly to King's personality, who uses more refinate martial techniques. In contrast, the Down Town map is inspired on poor neighbourhoods and sinister alleys, and it's dirty and bad conserved, because Mickey is an agressive person, ex-boxer, with a ruined career and broken personality, as the background.
+The game backgrounds are designed depending on the characters and their personality. As an example, we can see that l'amour map is designed as an elegant restaurant, very cleaned and with luxury elements such as the piano. This is related clearly to King's personality, who uses more refinate martial techniques. In contrast, the Down Town map is inspired on poor neighbourhoods and sinister alleys, and it's dirty and bad conserved, because Micky is an agressive person, ex-boxer, with a ruined career and broken personality, as the background.
 
 <img src="https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png" width="500">
 
-##Concept art
+## Concept art
 
 Here we have some interesting ilustrations from the Art of Fighting manual.
 
 ![main page art of fighting](https://user-images.githubusercontent.com/47743832/54459897-4b7a7c00-4768-11e9-9169-0a8b34dcd708.jpg)
 
+![begin story manual](https://user-images.githubusercontent.com/47743832/54460840-0146ca00-476b-11e9-98ef-dcbcc07c6501.jpg) ![begin story manual1 2](https://user-images.githubusercontent.com/47743832/54460902-38b57680-476b-11e9-85dc-9e2b61f301a7.jpg) 
 
-![begin story manual](https://user-images.githubusercontent.com/47743832/54460840-0146ca00-476b-11e9-98ef-dcbcc07c6501.jpg)
+![begin story manual 2](https://user-images.githubusercontent.com/47743832/54460748-c17fe280-476a-11e9-9b0d-830f317f4ab7.jpg) 
 
+![bonus stage manual 1](https://user-images.githubusercontent.com/47743832/54461001-8af69780-476b-11e9-9ed7-67ed28f60bda.jpg) ![bonus stage manual 2](https://user-images.githubusercontent.com/47743832/54461053-c2654400-476b-11e9-8bfb-fea2e5237a95.jpg)
 
-![begin story manual 2](https://user-images.githubusercontent.com/47743832/54460748-c17fe280-476a-11e9-9b0d-830f317f4ab7.jpg)
+![profiles ryo](https://user-images.githubusercontent.com/47743832/54461230-50d9c580-476c-11e9-8dc2-67173c5be54b.jpg) ![profiles robert](https://user-images.githubusercontent.com/47743832/54461291-76ff6580-476c-11e9-9bec-8c89aef6dbc7.jpg) 
 
+![profiles todoh](https://user-images.githubusercontent.com/47743832/54461424-ce9dd100-476c-11e9-81e2-f257a5dc3f08.jpg) ![profiles jack](https://user-images.githubusercontent.com/47743832/54461356-a6ae6d80-476c-11e9-96a5-dc67a95d864e.jpg)![profiles king lee](https://user-images.githubusercontent.com/47743832/54461488-fb51e880-476c-11e9-82d2-d970d58536a5.jpg) 
 
+![profiles mickey](https://user-images.githubusercontent.com/47743832/54461794-f2ade200-476d-11e9-850f-deaf13303bb3.jpg)
+![profiles john](https://user-images.githubusercontent.com/47743832/54461809-fa6d8680-476d-11e9-933a-cb1eae057bb4.jpg)
 
 # Sprites
 ## Ryo Sakazaki
@@ -110,7 +115,7 @@ In contrast with previous stages, which are very recharged in detail, l'amour ba
 
 ## Stage 5
 
-King reveals a new clue to find Ryo's sister when she loses the fight. And after another bonus game to get some advantage, Ryo goes towards his next goal: Down Town. There he meets Mickey, an ex-boxer retired from rings because he killed a man.
+King reveals a new clue to find Ryo's sister when she loses the fight. And after another bonus game to get some advantage, Ryo goes towards his next goal: Down Town. There he meets Micky Rogers, an ex-boxer retired from rings because he killed a man.
 
 You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/e/e8/Downtown.gif/revision/latest/scale-to-width-down/640?cb=20180214231959)
 
