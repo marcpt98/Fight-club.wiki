@@ -97,4 +97,7 @@ You can have a look on the map by clicking [here](https://vignette.wikia.nocooki
 
 As it is said before, Down Town is dirty and bad looking, a place where is not pleasant to fight. The fogg, the homeless man and graffitis provoque to the player a sense of discomfort and reforce the idea of a not taken care of place.
 
+<img src="https://user-images.githubusercontent.com/47743832/54451536-524ac400-4753-11e9-9477-07ac24e6201e.jpg" width="300">
+
 ## Stage 6
+
