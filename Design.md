@@ -26,7 +26,6 @@
 
 
 # Narrative structure
-The plot appears to be placed in the late 1980s, with Ryo Sakazaki and Robert Garcia as the main protagonist, both of them going out to find Yuri (Ryo is sister), because it has been kidnapped by Mr. Big.
 
 The plot appears to be placed in the late 1980s, with Ryo Sakazaki and Robert Garcia as the main protagonist, both of them going out to find Yuri (Ryo is sister), because it has been kidnapped by Mr. Big.
 
