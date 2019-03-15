@@ -39,8 +39,18 @@ As it is shown, both city map and fight scenes graphics are based in a random mo
 The game backgrounds are designed depending on the characters and their personality. As an example, we can see that l'amour map is designed as an elegant restaurant, very cleaned and with luxury elements such as the piano. This is related clearly to King's personality, who uses more refinate martial techniques. In contrast, the Down Town map is inspired on poor neighbourhoods and sinister alleys, and it's dirty and bad conserved, because Mickey is an agressive person, ex-boxer, with a ruined career and broken personality, as the background.
 
 <img src="https://bassemtodary.files.wordpress.com/2012/09/art-of-fighting-ryuuko-no-ken1.png" width="500">
+
 ##Concept art
+
 Here we have some interesting ilustrations from the Art of Fighting manual.
+
+![main page art of fighting](https://user-images.githubusercontent.com/47743832/54459897-4b7a7c00-4768-11e9-9169-0a8b34dcd708.jpg)
+
+
+![begin story manual](https://user-images.githubusercontent.com/47743832/54460840-0146ca00-476b-11e9-98ef-dcbcc07c6501.jpg)
+
+
+![begin story manual 2](https://user-images.githubusercontent.com/47743832/54460748-c17fe280-476a-11e9-9b0d-830f317f4ab7.jpg)
 
 
 
