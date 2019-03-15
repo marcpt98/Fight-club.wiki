@@ -1,6 +1,6 @@
 # Page Content
 
-https://snk.fandom.com/wiki/Mr._Karate
+https://snk.fandom.com/wiki/Art_of_Fighting
 
 http://www.arcade-fighter.com/af/guias/art-of-fighting/movimientos-aof-pagina-3.php#john
 
