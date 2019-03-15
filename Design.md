@@ -88,12 +88,12 @@ In this game you have to perform an amount of Haoh Shoko Ken (misspelled as "Hao
 ![Initiate super death blow](https://user-images.githubusercontent.com/47535763/54310155-0290bf00-45d2-11e9-9f83-66c97ef5e4b2.png)
 
 ### Bottle cut
-In this game you have to cut five beer bottles in half with your hands in order to increase your spirit. In the screen, will appear a bar that increases from min (minimum) to max (maximum). When the bar is filled, it resets and starts again from min to max. The game consist in that you have to press the "a" button as close as you can from the max in order to cut all the bottles. If you only cut four, three, two, one or none you'll fail the training and you won't get extra spirit. You have nine second to perform the cut and the movement velocity of the bar from min to max will depend of the difficulty of the game that you've chosen.
+In this game you have to cut five beer bottles in half with your hands in order to increase your spirit. In the screen, will appear a bar that increases from min (minimum) to max (maximum). When the bar is filled, it resets and starts again from min to max. The game consist in that you have to press the "a" button as close as you can from the max in order to cut all the bottles. If you only cut four, three, two, one or none you'll fail the training and you won't get extra spirit. In order to get the five bottles cut, you need to have your bar filled more than the 90% (aproximate number). You have nine second to perform the cut and the movement velocity of the bar from min to max will depend of the difficulty of the game that you've chosen.
 
 ![bottle cut](https://user-images.githubusercontent.com/47535763/54309817-37e8dd00-45d1-11e9-83df-b78f410b9740.png)
 
 ### Ice pillar smash
-
+In this game you have to break four ice blocks with your hands in order to increase your strength. Like the bottle cut game, will appear a bar that goes from min to max but, this time, you have to fill by yourself. The game consist that, in nine seconds, you have to press the "a" button as fast as you can in order to fill the bar. To break all the ice blocks, you need to fill the bar more than the 90% (aproximate number) before time runs out. If you dont break all the ice blocks, you won't get extra strength. The number of times that you have to press the "a" button to fill the bar depends of the difficulty that you've chosen.
 
 ![Ice pilar smash](https://user-images.githubusercontent.com/47535763/54309737-0a9c2f00-45d1-11e9-9dc6-01f289087477.png)
 
