@@ -84,3 +84,4 @@ The Neogeo AES was released on 1990 but esentially it was made to be rented by c
 
 
 # History of the game
+The original creator of the Art of fighting series was Hiroshi Matsumoto that also creator of the Fatal Fury series wich both are suposed to took place on the same 
