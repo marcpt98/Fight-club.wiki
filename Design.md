@@ -13,7 +13,6 @@
     * [Initiate super death blow](#Initiate-super-death-blow)
     * [Bottle cut](#Bottle-cut)
     * [Ice pillar smash](#Ice-pillar-smash)
-  * [Play as another character](#Play-as-another-character)
 * [Versus mode](#Versus-mode) 
 * [Gameplay](#Gameplay)
   * [Mechanics](#Mechanics)
@@ -34,6 +33,7 @@ You need to pick between Ryo or Robert to go and find Yuri, the first enemy that
 
 
 # Analysis of each level
+The game is structured in two modes: story mode and [Versus mode](#Versus-mode).
 The game is structured in eight scenes and three bonus games, each scene have an enemy that you must defeat in order to go to the next one. Between scenes, there are three times in the whole game that the character have to play a bonus game.
 
 
@@ -104,9 +104,6 @@ In this game you have to cut five beer bottles in half with your hands in order 
 In this game you have to break four ice blocks with your hands in order to increase your strength. Like the bottle cut game, will appear a bar that goes from min to max but, this time, you have to fill it by yourself. The game consist that, in nine seconds, you have to press the "a" button as fast as you can in order to fill the bar. To break all the ice blocks, you need to fill the bar more than the 90% (aproximate number) before time runs out. If you dont break all the ice blocks, you won't get extra strength. The number of times that you have to press the "a" button to fill the bar depends of the difficulty that you've chosen.
 
 ![Ice pilar smash](https://user-images.githubusercontent.com/47535763/54309737-0a9c2f00-45d1-11e9-9dc6-01f289087477.png)
-
-## Play as another character
-
 
 # Versus mode
 After you choose the difficulty of the game, there's another option apart from the story mode called "Vs mode". This mode is a player vs player fight. The two players have the eight characters unlocked: Todoh, Ryo, Robert, Jack, Lee, King, Micky and John. If you want to also unlock Mr. Big and Mr. Karate in the versus mode you have to follow some steps in the history mode. To unlock Mr. Big, in the story mode you have to purposefully lose the match. Then, restart the game, go to the versus mode and he'll be unlocked. To unlock Mr. Karate, you only have to follow the same steps as Mr. Big. You have to lose the fight against him and if you go to the versus mode he'll be unlocked. If two players choose the same character, the player two character will change the color of his clothes and his hair so the two players can quickly recognize their characters during the fight.
