@@ -134,4 +134,4 @@ Apart from statues and torches, that produce a sense of majestuosity and discomf
 
 This scene is very important because Yuri is about to tell the identity of Mr.Karate. And for this reason, the background stays completely grey in all dialogues, to make sure that player is foccused on the characters and their conversations.
 
-<img src="https://user-images.githubusercontent.com/47743832/54458349-e9b81300-4763-11e9-8e7d-4de3fb1bea03.jpg" width="500">
+<img src="https://user-images.githubusercontent.com/47743832/54458385-05bbb480-4764-11e9-9522-4b69e941c000.jpg" width="500">
