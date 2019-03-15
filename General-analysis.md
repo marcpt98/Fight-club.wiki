@@ -89,3 +89,6 @@ The original creator of the Art of Fighting series was Hiroshi Matsumoto that al
 Art of Fighting basically was used as a prequel to the Fatal Fury series, 2 years later Art of Fighting 2  was released (1994), new mechanics like "rage gauge" similar to the "Spirit" and characters were implemented, the game's story is set a year after the original and the reception for this release was as good as the first one.
 
 2 years  after this was realased Art of Fighting 3: The Path of the Warrior (1996) in wich the story focuses on the character Robert Garcia, the reception was different for the final game of this trilogy, one of the main reasons was the poor balance in the game, reviwers didn't liked very much the new atacks that were impossible to block.
+
+The trilogy of Art of Fighting has been adpatated to many diferent consoles:
+Arcade, Neo Geo AES, Neo-Geo CD, SNES, Mega Drive/Genesis, PC Engine CD, PlayStation 2, PlayStation 3, PlayStation4, Wii,Switch.
