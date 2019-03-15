@@ -47,4 +47,4 @@ Marc Palma Turón.
 
 # Team photo
 
-<img src="https://user-images.githubusercontent.com/47743853/54449488-840d5c00-474e-11e9-8dc9-a83923c02aed.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/47743853/54449488-840d5c00-474e-11e9-8dc9-a83923c02aed.jpg" width="600">
