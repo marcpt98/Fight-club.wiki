@@ -18,7 +18,7 @@ The first thing we see when we enter the game is the NEO-GEO start up, where his
 
 ![StarGame](https://user-images.githubusercontent.com/47743853/54454272-62fe3880-4759-11e9-9f8e-83990cf3e98e.png)
 
-
+## End Game
 
 
 # HUD Analysis
