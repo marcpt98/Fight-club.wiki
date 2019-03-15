@@ -116,3 +116,5 @@ When John is defeated, he gives his boss location to Ryo. Then, after the third 
 You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/8/8c/The_Factory.gif/revision/latest/scale-to-width-down/640?cb=20180214232150)
 
 The Factory map is an open place which is abandoned. Its dark textures combined with dirty objects provoques, like other stages, a sense of discomfort and mystery. 
+
+<img src="https://user-images.githubusercontent.com/47743832/54455794-f84efc00-475c-11e9-9630-184ddd91f105.jpg" width="500">
