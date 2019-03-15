@@ -50,7 +50,7 @@ As it is shown, both city map and fight scenes graphics are based in a random mo
 
 Each level is based on a Southtown place where Ryo has to fight against his enemies. The first stop is Karuta, a martial art school founded by Ryuhaku Todoh, who will be the first Ryo's rival.
 
-You can have a look of the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/19/Karuta.gif/revision/latest?cb=20180214231017)
+You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/19/Karuta.gif/revision/latest?cb=20180214231017)
 
 This level has very vived colours (or very saturated), which means that level difficulty is not hard and the enemie does not have much power. In contrast, we can see that columns and railings are red coloured, which provoque a sense of violence and rage to the player that helps to push him to fight.
 
@@ -60,7 +60,7 @@ This level has very vived colours (or very saturated), which means that level di
 
 When Todoh is defeated and a car kinematics is shown, Ryo goes to the next place where his sister can be: Mac's bar, where Jack Turner, the second enemie and member of mr big's syndicate, is waiting for. 
 
-You can have a look of the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/13/Mac%27s_Bar.gif/revision/latest/scale-to-width-down/640?cb=20180214231608)
+You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/13/Mac%27s_Bar.gif/revision/latest/scale-to-width-down/640?cb=20180214231608)
 
 In this part of the story it is noticed that the action is more focused on dark environments and less satured colours. This fact creates a sense of mystery and alertness in player's mind.
 
@@ -71,7 +71,7 @@ In this part of the story it is noticed that the action is more focused on dark 
 Jack reveals Ryo the next place to look for Yuri: Chinatown. But before this, a bonus game can be played and, if it is passed successfully, the player obtains a combat advantage for the next fight. 
 When the challenge is finished and another car kinematics is shown, Ryo has to defeat Lee Pai Long, a master of chinese medicine and Chinese martial arts.
 
-You can have a look of the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/d/dd/China_Town.gif/revision/latest/scale-to-width-down/640?cb=20180214231653)
+You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/d/dd/China_Town.gif/revision/latest/scale-to-width-down/640?cb=20180214231653)
 
 In this case the most important thing to stand out is the background, which has vivid colors as with Todoh, but with one particularity. In this case, the scene is very decorated, with many neon luminous posters and significant chinese objects, like the gong, to transport the player into a real chinese neighbourhood.
 
@@ -81,9 +81,12 @@ In this case the most important thing to stand out is the background, which has 
 
 After beating Lee, Ryo drives towards l'Amour, an elegant restaurant located in the city centre. The bouncer (King) is the next enemie Ryo has to beat.
 
-You can have a look of the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/f/f2/L%27Amor.gif/revision/latest/scale-to-width-down/640?cb=20180214231812)
+You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/f/f2/L%27Amor.gif/revision/latest/scale-to-width-down/640?cb=20180214231812)
 
 In contrast with previous stages, which are very recharged in detail, l'amour background is quite simple, with restaurant chairs and tables and a piano at the centre of the scene. This contrast of backgrounds makes the player feel more relaxed and foccused on the combat more than the details. And as with Mac's bar stage, l'amour background has no much color saturation to transmit this sense of mystery and warning feeling. 
 
 <img src="http://criticsight.com/wp-content/uploads/2012/06/Art-of-Fighting-criticsight-imagen-19.png" width="500">
 
+## Stage 5
+
+King reveals a new clue to find Ryo's sister when she loses the fight. And after another bonus game to get some advantage, Ryo goes towards his next goal
