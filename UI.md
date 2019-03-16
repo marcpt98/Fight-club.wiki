@@ -29,7 +29,7 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 
 # HUD Analysis
 
-![Sin título-3](https://user-images.githubusercontent.com/47743853/54480585-66152980-482a-11e9-847d-ef3add24467c.png)
+![Sin título-3](https://user-images.githubusercontent.com/47743853/54482220-a1baee00-4840-11e9-9302-eaa0fed8623b.png)
 
 | UI Element       | Description          
 | ------------- |:-------------:|
