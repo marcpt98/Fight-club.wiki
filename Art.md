@@ -16,14 +16,14 @@
   * [Mr. Karate](#Mr.-Karate)
 
 * [Level art](#Level-art)
-  * [Stage 1](#Stage-1)
-  * [Stage 2](#Stage-2)
-  * [Stage 3](#Stage-3)
-  * [Stage 4](#Stage-4)
-  * [Stage 5](#Stage-5)
-  * [Stage 6](#Stage-6)
-  * [Stage 7](#Stage-7)
-  * [Stage 8](#Stage-8)
+  * [Scene 1](#Scene-1)
+  * [Scene 2](#Scene-2)
+  * [Scene 3](#Scene-3)
+  * [Scene 4](#Scene-4)
+  * [Scene 5](#Scene-5)
+  * [Scene 6](#Scene-6)
+  * [Scene 7](#Scene-7)
+  * [Scene 8](#Scene-8)
   * [Final scene](#Final-scene)
 
 # Mood analysis
@@ -72,7 +72,7 @@ Here we have some interesting ilustrations from the Art of Fighting manual.
 ## Mr. Karate
 
 # Level art
-## Stage 1
+## Scene 1
 
 Each level is based on a Southtown place where Ryo has to fight against his enemies. The first stop is Karuta, a martial art school founded by Ryuhaku Todoh, who will be the first Ryo's rival.
 
@@ -82,7 +82,7 @@ This level has very vived colours (or very saturated), which means that level di
 
 <img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="500">
 
-## Stage 2
+## Scene 2
 
 When Todoh is defeated and a motorbike kinematics is shown, Ryo goes to the next place where his sister can be: Mac's bar, where Jack Turner, the second enemie and member of mr big's syndicate, is waiting for. 
 
@@ -92,7 +92,7 @@ In this part of the story it is noticed that the action is more focused on dark 
 
 <img src="http://brutalgamer.com/wp-content/uploads/2011/03/138.jpg" width="500">
 
-## Stage 3
+## Scene 3
 
 Jack reveals Ryo the next place to look for Yuri: Chinatown. But before this, a bonus game can be played and, if it is passed successfully, the player obtains a combat advantage for the next fight. 
 When the challenge is finished and another motorbike kinematics is shown, Ryo has to defeat Lee Pai Long, a master of chinese medicine and Chinese martial arts.
@@ -103,7 +103,7 @@ In this case the most important thing to stand out is the background, which has 
 
 <img src="http://pixelmaniacos.com/wp-content/uploads/2017/12/artoffighting_2.png" width="500">
 
-## Stage 4
+## Scene 4
 
 After beating Lee, Ryo drives towards l'Amor, an elegant restaurant located in the city centre. The bouncer (King) is the next enemie Ryo has to beat.
 
@@ -113,7 +113,7 @@ In contrast with previous stages, which are very recharged in detail, l'amour ba
 
 <img src="http://criticsight.com/wp-content/uploads/2012/06/Art-of-Fighting-criticsight-imagen-19.png" width="500">
 
-## Stage 5
+## Scene 5
 
 King reveals a new clue to find Ryo's sister when she loses the fight. And after another bonus game to get some advantage, Ryo goes towards his next goal: Down Town. There he meets Micky Rogers, an ex-boxer retired from rings because he killed a man.
 
@@ -123,7 +123,7 @@ As it is said before, Down Town is dirty and bad looking, a place where is not p
 
 <img src="https://user-images.githubusercontent.com/47743832/54451536-524ac400-4753-11e9-9477-07ac24e6201e.jpg" width="500">
 
-## Stage 6
+## Scene 6
 
 Now the story line is well advanced, and so the level increase. When Ryo arrives at Guardian, a military base, he has to fight against John Crawley, an ex militar also affiliated in mr big's syndicate.
 
@@ -133,7 +133,7 @@ In this story point, there are no many enemies to beat, so the combat against fi
 
 <img src="https://user-images.githubusercontent.com/47743832/54454229-48c45a80-4759-11e9-855d-d0821b798687.jpg" width="500">
 
-## Stage 7
+## Scene 7
 
 When John is defeated, he gives his boss location to Ryo. Then, after the third bonus game, it's time to beat Mr Big, the first boss, in factory. Now, in this part of the story, is when the fight becomes really important.
 
@@ -143,7 +143,7 @@ The Factory map is an open place which is abandoned. Its dark textures combined 
 
 <img src="https://user-images.githubusercontent.com/47743832/54455794-f84efc00-475c-11e9-9630-184ddd91f105.jpg" width="500">
 
-## Stage 8
+## Scene 8
 
 And finally, the last map location is revealed. Mr Big confesses that the final boss can be found in the Karate Gym.
 Mr Karate will be the last mystery enemy to beat.
