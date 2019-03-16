@@ -22,8 +22,8 @@
     * [Difficulty](#Difficulty)
     * [Combos](#Combos)
   * [Controls](#Controls)
-    * [Keyboard](#Keyboard)
-    * [Gamepad](#Gamepad)
+    * [Basic](#Basic)
+    * [Combos](#Combos)
 
 
 # Narrative structure
@@ -142,7 +142,6 @@ Before choosing [story mode](#Analysis-of-each-level) or [versus mode](#Versus-m
 
 ![Difficult](https://user-images.githubusercontent.com/47535763/54478340-43c2e200-4811-11e9-82a7-e20d80c43458.png)
 
-### Combos
 ## Controls
-### Keyboard
-### Gamepad
+### Basic
+### Combos
