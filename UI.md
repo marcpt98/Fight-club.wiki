@@ -24,7 +24,7 @@ The first thing we see when we enter the game is the NEO-GEO start up, where his
 
 When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him. Suddently, another kinematics appears, and it shows Yuri supplicating Ryo to not hurt anymore Mr Karate. Then three are 2 more scenes of Ryo and Robert worried about Yuri. After this, 2 more scenes of Yuri are showed: in the first one, she says she's fine, and in the second one she warns them about who Mr Karate is. Finally, after a transition, game credits appear.
 
-<img src="https://user-images.githubusercontent.com/47743832/54481112-f35b7c80-4830-11e9-8d0e-f3cc0de8193a.jpg"> width=1000
+<img src="https://user-images.githubusercontent.com/47743832/54481112-f35b7c80-4830-11e9-8d0e-f3cc0de8193a.jpg"> width="1000">
 
 
 # HUD Analysis
