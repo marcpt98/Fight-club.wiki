@@ -22,6 +22,7 @@ The first thing we see when we enter the game is the NEO-GEO start up, where his
 
 ## End Game
 
+![UI](https://user-images.githubusercontent.com/47743832/54480792-26037600-482d-11e9-84fc-43cd355757bd.jpg)
 
 # HUD Analysis
 
