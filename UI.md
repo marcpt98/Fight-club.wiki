@@ -1,6 +1,8 @@
 # Page content
 * [Workflow of menus](#Workflow-of-menus)
   * [Star and Main Menu](#Star-and-Main-Menu)
+  * [High scores](#High-scores)
+  * [Attract player](#High-scores)
   * [End game](#End-game)
 
 * [HUD Analysis](#HUD-Analysis)
