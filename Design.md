@@ -138,7 +138,7 @@ If we go more deep into this system, we can know that if any of the players loos
 ![Rounds](https://user-images.githubusercontent.com/47535763/54475291-f71adf00-47ef-11e9-95a7-576cc9f52baa.png)
 
 ### Difficulty
-
+Before choosing [story mode](#Analysis-of-each-level) or [versus mode](#Versus-mode), the game forces you to pick a game difficulty. Depending on which you choose, the enemies and the [bonus games](#Bonus-area) will be more more easy or difficult to complete. In the bonus games section are explained how the difficulty changes every game and in the story mode the enemies use more combos, play more smart and predict more movements. In all the difficulties the story will be the same.
 
 ![Difficult](https://user-images.githubusercontent.com/47535763/54478340-43c2e200-4811-11e9-82a7-e20d80c43458.png)
 
