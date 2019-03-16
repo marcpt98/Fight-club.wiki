@@ -124,6 +124,11 @@ The spirit bar is the green one. It shows you how much spirit you have left. Unl
 ![Life, spirit and time](https://user-images.githubusercontent.com/47535763/54474131-4ad1fc00-47e1-11e9-99ac-37dc6007504a.png)
 
 ### Time and score
+The time and score are in a different section because they are not a important part of the game.<br/>
+The time
+
+![Life, spirit and time](https://user-images.githubusercontent.com/47535763/54475101-c639aa80-47ed-11e9-88da-46250a71355b.png)
+
 ### Difficulty
 ### Combos
 ## Controls
