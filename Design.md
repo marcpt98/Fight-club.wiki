@@ -178,13 +178,13 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 ![Micky_Combos](https://user-images.githubusercontent.com/47535763/54480253-762b0a00-4826-11e9-8921-de25106f62bd.png)
 
 #### John
-
+![John_Combos](https://user-images.githubusercontent.com/47535763/54480369-f30ab380-4827-11e9-9bd1-bd3c887e2aea.png)
 
 #### Mr. Big
-
+![Mr  Big_Combos](https://user-images.githubusercontent.com/47535763/54480371-f736d100-4827-11e9-97df-575826c1a355.png)
 
 #### Mr. Karate
-
+![Mr  Karate](https://user-images.githubusercontent.com/47535763/54480372-fa31c180-4827-11e9-9adf-debd727d7108.png)
       
       
       
