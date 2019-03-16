@@ -30,7 +30,7 @@ The first thing we see when we enter the game is the NEO-GEO start up, where his
 
 | UI Element       | Description          
 | ------------- |:-------------:|
-| col 3 is      | right-aligned |
+| <img src="https://user-images.githubusercontent.com/47743853/54480886-821aca00-482e-11e9-8552-3a76fac749c1.png" width="150"> |
 | col 2 is      | centered      |
 | zebra stripes | are neat      |
 
