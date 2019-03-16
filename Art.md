@@ -82,6 +82,8 @@ This level has very vived colours (or very saturated), which means that level di
 
 <img src="https://user-images.githubusercontent.com/47743853/53878646-b9a69c80-400c-11e9-821b-a9204a0bc263.png" width="500">
 
+Click [here](#Page-content) to return to top
+
 ## Scene 2
 
 When Todoh is defeated and a motorbike kinematics is shown, Ryo goes to the next place where his sister can be: Mac's bar, where Jack Turner, the second enemie and member of mr big's syndicate, is waiting for. 
@@ -91,6 +93,8 @@ You can have a look on the map by clicking [here](https://vignette.wikia.nocooki
 In this part of the story it is noticed that the action is more focused on dark environments and less satured colours. This fact creates a sense of mystery and alertness in player's mind.
 
 <img src="http://brutalgamer.com/wp-content/uploads/2011/03/138.jpg" width="500">
+
+Click [here](#Page-content) to return to top
 
 ## Scene 3
 
@@ -103,6 +107,8 @@ In this case the most important thing to stand out is the background, which has 
 
 <img src="http://pixelmaniacos.com/wp-content/uploads/2017/12/artoffighting_2.png" width="500">
 
+Click [here](#Page-content) to return to top
+
 ## Scene 4
 
 After beating Lee, Ryo drives towards l'Amor, an elegant restaurant located in the city centre. The bouncer (King) is the next enemie Ryo has to beat.
@@ -112,6 +118,8 @@ You can have a look on the map by clicking [here](https://vignette.wikia.nocooki
 In contrast with previous stages, which are very recharged in detail, l'amour background is quite simple, with restaurant chairs and tables and a piano at the centre of the scene. This background contrast makes the player feel more relaxed and foccused on the combat more than the details. And as with Mac's bar stage, l'Amor background has no much color saturation to transmit this sense of mystery and warning feeling. 
 
 <img src="http://criticsight.com/wp-content/uploads/2012/06/Art-of-Fighting-criticsight-imagen-19.png" width="500">
+
+Click [here](#Page-content) to return to top
 
 ## Scene 5
 
@@ -123,6 +131,8 @@ As it is said before, Down Town is dirty and bad looking, a place where is not p
 
 <img src="https://user-images.githubusercontent.com/47743832/54451536-524ac400-4753-11e9-9477-07ac24e6201e.jpg" width="500">
 
+Click [here](#Page-content) to return to top
+
 ## Scene 6
 
 Now the story line is well advanced, and so the level increase. When Ryo arrives at Guardian, a military base, he has to fight against John Crawley, an ex militar also affiliated in mr big's syndicate.
@@ -132,6 +142,8 @@ You can have a look on the map by clicking [here](https://vignette.wikia.nocooki
 In this story point, there are no many enemies to beat, so the combat against final boss is close. Therefor, Guardian map imposes respect and also a sense of discomfort, because of the helicopter size and some army soldiers watching the combat.
 
 <img src="https://user-images.githubusercontent.com/47743832/54454229-48c45a80-4759-11e9-855d-d0821b798687.jpg" width="500">
+
+Click [here](#Page-content) to return to top
 
 ## Scene 7
 
@@ -143,6 +155,8 @@ The Factory map is an open place which is abandoned. Its dark textures combined 
 
 <img src="https://user-images.githubusercontent.com/47743832/54455794-f84efc00-475c-11e9-9630-184ddd91f105.jpg" width="500">
 
+Click [here](#Page-content) to return to top
+
 ## Scene 8
 
 And finally, the last map location is revealed. Mr Big confesses that the final boss can be found in the Karate Gym.
@@ -153,6 +167,8 @@ You can have a look on the map by clicking [here](https://vignette.wikia.nocooki
 Apart from statues and torches, that produce a sense of majestuosity and discomfort, the blood in stairs is clearly shown and provoques bad vibrations on the player, who is been thinking that something wrong has happened to Yuri, and then he will ask for revenge.
 
 <img src="https://user-images.githubusercontent.com/47743832/54458064-5383ed00-4763-11e9-820c-2a8a849745ae.jpg" width="500">
+
+Click [here](#Page-content) to return to top
 
 ## Final scene
 
