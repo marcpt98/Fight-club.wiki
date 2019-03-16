@@ -160,4 +160,4 @@ This scene is very important because Yuri is about to tell the identity of Mr.Ka
 
 <img src="https://user-images.githubusercontent.com/47743832/54458385-05bbb480-4764-11e9-9522-4b69e941c000.jpg" width="500">
 
-Click [here](# Page content) to return to top
+Click [here](#Page content) to return to top
