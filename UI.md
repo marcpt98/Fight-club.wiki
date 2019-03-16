@@ -34,7 +34,7 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 | UI Element       | Description          
 | ------------- |:-------------:|
 | <img src="https://user-images.githubusercontent.com/47743853/54480886-821aca00-482e-11e9-8552-3a76fac749c1.png" width="150"> |
-| <img src="https://user-images.githubusercontent.com/47743853/54481047-2ea97b80-4830-11e9-8bac-814af0dd9d89.png" width="150">      | centered      |
+| <img src="https://user-images.githubusercontent.com/47743853/54481137-4c2b1500-4831-11e9-9952-33f53c6337bd.png" width="150">      | centered      |
 | zebra stripes | are neat      |
 
 # Spritesheet of all the UI elements
