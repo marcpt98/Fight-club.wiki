@@ -16,7 +16,7 @@
 * [Versus mode](#Versus-mode) 
 * [Gameplay](#Gameplay)
   * [Mechanics](#Mechanics)
-    * [Life bar and energy bar](#Life-bar-and-energy-bar)
+    * [Life bar and spirit bar](#Life-bar-and-spirit-bar)
     * [Time and score](#Time-and-score)
     * [Difficulty](#Difficulty)
     * [Combos](#Combos)
@@ -114,7 +114,8 @@ The versus mode is very simple, you have the same abilities with each character 
 
 # Gameplay
 ## Mechanics
-### Life bar and energy bar
+In this game, the mechanics are when you fight against another character ([bonus game mechanics](#Bonus-area) are explained in their sections) so in this section are explained all the elements that take part of it.
+### Life bar and spirit bar
 ### Time and score
 ### Difficulty
 ### Combos
