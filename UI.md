@@ -35,6 +35,6 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 | ------------- |:-------------:|
 | ![Beatby](https://user-images.githubusercontent.com/47743853/54481579-d2962580-4836-11e9-8885-a70421e0956d.png)||
 | ![RYO](https://user-images.githubusercontent.com/47743853/54481483-8eeeec00-4835-11e9-8f30-8e544b8d0d46.png)||
-| ![tiempo](https://user-images.githubusercontent.com/47743853/54481534-34a25b00-4836-11e9-8ca5-893684b86cf9.png) ||
+| ![vida](https://user-images.githubusercontent.com/47743853/54482152-3fadb900-483f-11e9-8739-58b98038d0e9.png) ||
 
 # Spritesheet of all the UI elements
