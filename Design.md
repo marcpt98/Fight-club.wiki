@@ -144,4 +144,13 @@ Before choosing [story mode](#Analysis-of-each-level) or [versus mode](#Versus-m
 
 ## Controls
 ### Basic
+Apart from the character movement (keyboard arrows or joystick lever) here are some basic movements that you need to know to play the game:
+
+![Basic moves](https://user-images.githubusercontent.com/47535763/54479432-de74ee00-481c-11e9-8f3b-c862f4be9a74.png)
+
 ### Combos
+If you want to become more good at this game and defeat the enemies more easily, you have to learn the combos, a combination of buttons and arrows movements that let you perform abilities that deal a lot of damage. Except a few ones, all combos consume a different percentage of spirit.<br/>
+In order to understand all the symbols, here is a table that explains them:
+
+![Legend](https://user-images.githubusercontent.com/47535763/54479525-e5e8c700-481d-11e9-9e2c-94bb8d71a81e.png)
+
