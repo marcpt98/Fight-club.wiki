@@ -127,11 +127,16 @@ The spirit bar is the green one. It shows you how much spirit you have left. Unl
 ### Time and score
 The time and score are in a different section because they are not a important part of the game.<br/>
 The time is set to sixty seconds at the start of each round and if you run out of time, the character with more life remaining will win the round. This parameter is not important because the game is designed that in sixty seconds one of the two characters would have won.<br/>
-The score is shown in the story mode at the end of the
+The score is shown in the story mode when you defeat an opponent. The score that you receive depends on the life that remains you and the time that you used defeating your opponent. More life remaining and less time used will be more points to the final score. At the end of the game, you'll have to introduce three characters that will define your name and you'll appear on a scoreboard with all the other people that have completed the game, all ordered from lowest to highest score.
 
 ![Life, spirit and time](https://user-images.githubusercontent.com/47535763/54475101-c639aa80-47ed-11e9-88da-46250a71355b.png)
 
 ### Rounds
+The rounds are the system that the game uses to determine which character wins the fight. When a character reduces all the life from another character or have more life than the other when the round finishes, the round is reseted and the player who has won get a "check" mark in a ball below the spirit bar. If a player gets two checks, he'll win the fight.<br/>
+If we go more deep into this system, we can know that if any of the players loose life, the enemy will always win.
+
+![Rounds](https://user-images.githubusercontent.com/47535763/54475291-f71adf00-47ef-11e9-95a7-576cc9f52baa.png)
+
 ### Difficulty
 ### Combos
 ## Controls
