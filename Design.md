@@ -154,3 +154,42 @@ In order to understand all the symbols, here is a table that explains them:
 
 ![Legend](https://user-images.githubusercontent.com/47535763/54479525-e5e8c700-481d-11e9-9e2c-94bb8d71a81e.png)
 
+Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [Todoh](#Todoh), [Jack](#Jack), [Lee](#Lee), [King](#King), [Micky](#Micky), [John](#John), [Mr. Big](#Mr-Big) and [Mr. Karate](#Mr-Karate).
+
+#### Ryo
+![Ryo_Combos](https://user-images.githubusercontent.com/47535763/54479926-bbe5d380-4822-11e9-9ff4-cfedfccd14e6.png)
+
+#### Robert 
+![Robert_Combos](https://user-images.githubusercontent.com/47535763/54479986-63fb9c80-4823-11e9-94bb-46593a5ed9a7.png)
+
+#### Todoh
+![Todoh_Combos](https://user-images.githubusercontent.com/47535763/54480034-159acd80-4824-11e9-9dc5-f518cefb13de.png)
+
+#### Jack
+![Jack_Combos](https://user-images.githubusercontent.com/47535763/54480141-36175780-4825-11e9-923b-497e8a51b262.png)
+
+#### Lee
+![Lee_Combos](https://user-images.githubusercontent.com/47535763/54480250-70352900-4826-11e9-8e96-56904a787d9f.png)
+
+#### King
+![King_Combos](https://user-images.githubusercontent.com/47535763/54480251-73c8b000-4826-11e9-9d7b-585f3d2206e8.png)
+
+#### Micky
+![Micky_Combos](https://user-images.githubusercontent.com/47535763/54480253-762b0a00-4826-11e9-8921-de25106f62bd.png)
+
+#### John
+
+
+#### Mr. Big
+
+
+#### Mr. Karate
+
+      
+      
+      
+      
+      
+      
+      
+      
