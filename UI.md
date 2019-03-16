@@ -25,5 +25,6 @@ The first thing we see when we enter the game is the NEO-GEO start up, where his
 
 # HUD Analysis
 
-![Sin título-3](https://user-images.githubusercontent.com/47743853/54480517-d53e4e00-4829-11e9-81fc-bca8f633d5b9.png)
+![Sin título-3](https://user-images.githubusercontent.com/47743853/54480585-66152980-482a-11e9-847d-ef3add24467c.png)
+
 # Spritesheet of all the UI elements
