@@ -133,11 +133,15 @@ The score is shown in the story mode when you defeat an opponent. The score that
 
 ### Rounds
 The rounds are the system that the game uses to determine which character wins the fight. When a character reduces all the life from another character or have more life than the other when the round finishes, the round is reseted and the player who has won get a "check" mark in a ball below the spirit bar. If a player gets two checks, he'll win the fight.<br/>
-If we go more deep into this system, we can know that if any of the players loose life, the enemy will always win.
+If we go more deep into this system, we can know that if any of the players loose life, the enemy will always win when the time runs out.
 
 ![Rounds](https://user-images.githubusercontent.com/47535763/54475291-f71adf00-47ef-11e9-95a7-576cc9f52baa.png)
 
 ### Difficulty
+
+
+![Difficult](https://user-images.githubusercontent.com/47535763/54478340-43c2e200-4811-11e9-82a7-e20d80c43458.png)
+
 ### Combos
 ## Controls
 ### Keyboard
