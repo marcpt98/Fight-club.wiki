@@ -18,6 +18,7 @@
   * [Mechanics](#Mechanics)
     * [Life bar and spirit bar](#Life-bar-and-spirit-bar)
     * [Time and score](#Time-and-score)
+    * [Rounds](#Rounds)
     * [Difficulty](#Difficulty)
     * [Combos](#Combos)
   * [Controls](#Controls)
@@ -125,10 +126,12 @@ The spirit bar is the green one. It shows you how much spirit you have left. Unl
 
 ### Time and score
 The time and score are in a different section because they are not a important part of the game.<br/>
-The time
+The time is set to sixty seconds at the start of each round and if you run out of time, the character with more life remaining will win the round. This parameter is not important because the game is designed that in sixty seconds one of the two characters would have won.<br/>
+The score is shown in the story mode at the end of the
 
 ![Life, spirit and time](https://user-images.githubusercontent.com/47535763/54475101-c639aa80-47ed-11e9-88da-46250a71355b.png)
 
+### Rounds
 ### Difficulty
 ### Combos
 ## Controls
