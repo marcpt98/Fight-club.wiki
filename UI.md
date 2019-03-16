@@ -38,6 +38,7 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 | ![combos](https://user-images.githubusercontent.com/47743853/54482175-c793c300-483f-11e9-992a-f190ec283166.png) ||
 | ![RYO](https://user-images.githubusercontent.com/47743853/54481483-8eeeec00-4835-11e9-8f30-8e544b8d0d46.png)||
 | ![ryoicon](https://user-images.githubusercontent.com/47743853/54482252-ec3c6a80-4840-11e9-95a0-8249c56d93fd.png)||
+| ![ball](https://user-images.githubusercontent.com/47743853/54482319-e2673700-4841-11e9-88cb-4d6818bd9963.png)||
 
 
 # Spritesheet of all the UI elements
