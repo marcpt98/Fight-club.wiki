@@ -27,4 +27,10 @@ The first thing we see when we enter the game is the NEO-GEO start up, where his
 
 ![Sin título-3](https://user-images.githubusercontent.com/47743853/54480585-66152980-482a-11e9-847d-ef3add24467c.png)
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 # Spritesheet of all the UI elements
