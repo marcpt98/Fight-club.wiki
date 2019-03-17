@@ -56,6 +56,7 @@ Here we have some interesting ilustrations from the Art of Fighting manual.
 ## Backgrounds
 
 All background sprites are shown [here](https://github.com/marcpt98/Fight-club/tree/master/Art_of_fighting_Sprites/Backgrounds).
+
 Also, you can have a look on Southtown map right [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/City%20map/map.png).
 
 ## Bonus games
@@ -65,7 +66,17 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 ## Characters
 
 [Ryo Sakazaki]
+
+[Ryo Sakazaki/Mr Karate]
+
 [Robert Garcia](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/robert_sprites.png)
+
+[Jack Turner]
+
+
+
+
+
 
 # Level art
 ## Scene 1
