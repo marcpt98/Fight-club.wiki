@@ -81,7 +81,7 @@ All sprite backgrounds are shown [here]
 
 Each level is based on a Southtown place where Ryo has to fight against his enemies. The first stop is Karuta, a martial art school founded by Ryuhaku Todoh, who will be the first Ryo's rival.
 
-You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/1/19/Karuta.gif/revision/latest?cb=20180214231017)
+You can have a look on the map by clicking [here]()
 
 This level has very vived colours (or very saturated), which means that level difficulty is not hard and the enemie does not have much power. In contrast, we can see that columns and railings are red coloured, which provoque a sense of violence and rage to the player that helps to push him to fight.
 
