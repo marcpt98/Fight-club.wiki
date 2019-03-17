@@ -49,4 +49,6 @@ Many people consider the difficulty on this arcade favorite to be unrealisticall
 
 6. [Art](Art)
 
+7. [External links](External-links)
+
 
