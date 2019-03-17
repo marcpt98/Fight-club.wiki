@@ -87,6 +87,12 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 In addition, you can have a look on [character portraits](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/portraits.png).
 
+# How we did it
+
+We used Winkawaks, an emulator that let us separate the layers between sprites.
+
+Firstly, you must to go to [tools-> shot factory] where you can activate / desactivate the layers you want. When choosing the layer, you can extract images frame by frame with the option [screen shot] and [step frame] for move to next frame.  It's recommended go to the option [video-> set background color-> pink].  (Change the color to pink because afterwards at photoshop will be easier to cut the frame). 
+
 # Level art
 ## Scene 1
 
