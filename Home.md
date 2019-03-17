@@ -23,6 +23,10 @@ Marc Palma Turón.
 * Responsible of Design and 1 character sprite.
 * [marcpt98](https://github.com/marcpt98)<br/>
 
+# Team photo
+
+<img src="https://user-images.githubusercontent.com/47743853/54449488-840d5c00-474e-11e9-8dc9-a83923c02aed.jpg" width="600">
+
 # Art of fighting
 
 Art of fighting is a fighting video game created by SNK Corporation released for Neo Geo in 1992, followed by two sequels: Art of Fighting 2 in 1994 and Art of Fighting 3 in 1996.
@@ -45,6 +49,4 @@ Many consider the difficulty on this arcade favorite to be unrealistically high.
 
 6. [Art](Art)
 
-# Team photo
 
-<img src="https://user-images.githubusercontent.com/47743853/54449488-840d5c00-474e-11e9-8dc9-a83923c02aed.jpg" width="600">
