@@ -7,14 +7,6 @@
   * [Backgrounds](#Backgrounds)
   * [Bonus games](#Bonus-games)
   * [Characters](#Characters)
-  * [Ryuhaku Todoh](#Ryuhaku-Todoh)
-  * [Jack Turner](#Jack-Turner)
-  * [Lee Pai Long](#Lee-Pai-Long)
-  * [King](#King)
-  * [Micky Rogers](#Micky-Rogers)
-  * [John Crawley](#John-Crawley)
-  * [Mr. Big](#Mr.-Big)
-  * [Mr. Karate](#Mr.-Karate)
 
 * [Level art](#Level-art)
   * [Scene 1](#Scene-1)
@@ -66,7 +58,13 @@ Here we have some interesting ilustrations from the Art of Fighting manual.
 All background sprites are shown [here](https://github.com/marcpt98/Fight-club/tree/master/Art_of_fighting_Sprites/Backgrounds).
 Also, you can have a look on Southtown map right [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/City%20map/map.png).
 
+## Bonus games
+
 All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/tree/master/Art_of_fighting_Sprites/Bonus%20games).
+
+## Characters
+
+[Ryo Sakazaki]
 
 # Level art
 ## Scene 1
