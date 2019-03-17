@@ -14,7 +14,7 @@
 
 
 # Genre
- [Art of Fighting](https://en.wikipedia.org/wiki/Art_of_Fighting) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this implies that the player controls an on-screen character and has to struggle with multiple and differents contenders through various levels, each one of them with their own attacks and personalities, there is the possibility where the opponent can be either an AI(Artificial Intelligence) or can be controlled by another player.
+ [Art of Fighting](https://en.wikipedia.org/wiki/Art_of_Fighting) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this implies that the player controls an on-screen character and has to struggle with multiple and differents contenders through various levels, each one of them with their own attacks and personalities, there is the possibility where the opponent can be either an AI (Artificial Intelligence) or can be controlled by another player.
 
 The first game of this genre was [Heavyweight Champ](https://en.wikipedia.org/wiki/Heavyweight_Champ) in 1976 but it was not until [Karate Champ](https://es.wikipedia.org/wiki/Karate_Champ) popularized martial arts games in arcades in 1984.
 
