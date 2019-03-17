@@ -168,29 +168,90 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 #### Robert 
 ![Robert_Combos](https://user-images.githubusercontent.com/47535763/54479986-63fb9c80-4823-11e9-94bb-46593a5ed9a7.png)
 
+* Robert hitbox:
+
+| Hit box | Hurt box |
+| ----------------- | ------------- |
+|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+
 #### Todoh
 ![Todoh_Combos](https://user-images.githubusercontent.com/47535763/54480034-159acd80-4824-11e9-9dc5-f518cefb13de.png)
+
+* Todoh hitbox:
+
+| Hit box | Hurt box |
+| ----------------- | ------------- |
+|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
 
 #### Jack
 ![Jack_Combos](https://user-images.githubusercontent.com/47535763/54480141-36175780-4825-11e9-923b-497e8a51b262.png)
 
+* Jack hitbox:
+
+| Hit box | Hurt box |
+| ----------------- | ------------- |
+|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+
+
 #### Lee
 ![Lee_Combos](https://user-images.githubusercontent.com/47535763/54480250-70352900-4826-11e9-8e96-56904a787d9f.png)
+
+* Lee hitbox:
+
+| Hit box | Hurt box |
+| ----------------- | ------------- |
+|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+
 
 #### King
 ![King_Combos](https://user-images.githubusercontent.com/47535763/54480251-73c8b000-4826-11e9-9d7b-585f3d2206e8.png)
 
+* King hitbox:
+
+| Hit box | Hurt box |
+| ----------------- | ------------- |
+|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+
+
 #### Micky
 ![Micky_Combos](https://user-images.githubusercontent.com/47535763/54480253-762b0a00-4826-11e9-8921-de25106f62bd.png)
+
+* Micky hitbox:
+
+| Hit box | Hurt box |
+| ----------------- | ------------- |
+|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+
 
 #### John
 ![John_Combos](https://user-images.githubusercontent.com/47535763/54480369-f30ab380-4827-11e9-9bd1-bd3c887e2aea.png)
 
+* John hitbox:
+
+| Hit box | Hurt box |
+| ----------------- | ------------- |
+|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+
+
 #### Mr. Big
 ![Mr  Big_Combos](https://user-images.githubusercontent.com/47535763/54480371-f736d100-4827-11e9-97df-575826c1a355.png)
 
+* Mr. Big hitbox:
+
+| Hit box | Hurt box |
+| ----------------- | ------------- |
+|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+
+
 #### Mr. Karate
 ![Mr  Karate](https://user-images.githubusercontent.com/47535763/54480372-fa31c180-4827-11e9-9adf-debd727d7108.png)
+
+* Mr.Karate hitbox:
+
+| Hit box | Hurt box |
+| ----------------- | ------------- |
+|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+
       
       
       
