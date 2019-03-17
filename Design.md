@@ -220,7 +220,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ------------- | ------------- |
-|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556931830918545412/Mickey_hitbox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556931830918545412/Mickey_hitbox.png)|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556932802441117723/Mickey_hurtbox.png)|
 
 
 #### John
