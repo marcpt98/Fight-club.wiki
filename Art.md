@@ -81,7 +81,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 [Micky Rogers]
 
-[John Crawley]
+[John Crawley](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/john_sprites.png)
 
 [Mr Big]
 
