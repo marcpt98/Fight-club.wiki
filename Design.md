@@ -250,7 +250,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ----------------- | ------------- |
-|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556922256316694528/mr_karate_hitbox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
 
       
       
