@@ -85,7 +85,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 [Mr Big]
 
-[Mr Karate](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/MR.Karate.png)
+[Mr Karate]
 
 # Level art
 ## Scene 1
