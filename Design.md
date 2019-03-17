@@ -114,7 +114,7 @@ After you choose the difficulty of the game, there's another option apart from t
 
 The versus mode is very simple, you have the same abilities with each character as if you were playing story mode. You also have the same time, life and spirit. The only difference is that you are fighting against another person. The stage where you fight depends on which character the second player choose. If he chooses Todoh, Ryo or Robert you'll fight in Karuta, if he chooses Jack you'll fight in Mac's bar, if he chooses Lee you'll fight in Chinatown, if he chooses King you'll fight in L'Amor, if he chooses Micky you'll fight in Down Town, if he chooses John you'll fight in The Guardian, if he chooses Mr. Big you'll fight in The Factory and if he chooses Mr. Karato you'll fight in The Karate GYM. If one of them wins, you can choose to fight again but if you let the time runs out the game will lead you automatically to the character selection of the story mode to start a new one.
 
-#Hitbox
+# Hitbox
 
 # Gameplay
 ## Mechanics
