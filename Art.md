@@ -92,7 +92,17 @@ In addition, you can have a look on [character portraits](https://github.com/mar
 We used Winkawaks, an emulator that let us separate the layers between sprites.
 
 Firstly, you have to go to [video->disable->disbale8x8player] to desactivate the HUD.
-Secondly, you must to go to [tools-> shot factory] where you can activate / desactivate the layers you want. When choosing the layer, you can extract images frame by frame with the option [screen shot], and [step frame] for move to the next frame.  It's recommended go to the option [video-> set background color-> pink].  (Change the color to pink because afterwards at photoshop will be easier to cut the image). 
+
+![Captura de pantalla (243)](https://user-images.githubusercontent.com/47743853/54498848-35a5bc00-490c-11e9-96a6-36283f9aa32b.png)
+
+Secondly, you must to go to [tools->shot factory] where you can activate / desactivate the layers you want. When choosing the layer, you can extract images form your object frame by frame with the option [screen shot], and [step frame] for move to the next frame.  It's recommended go to the option [video-> set background color-> pink].  (Change the color to pink because afterwards at photoshop will be easier to cut the image). 
+
+Now you have to create a PSD where will save and put in order all the sprites. Save the PSD and close it. Once we have all the images we want, we go to photoshop and open one of them. We create an action to automate the process. Basically this action follow this steps: 1. Selection/ColorsGamma/ and choose the magenta option 2. Selection/Invert 3. Control+x(cut) 5. Control+ v 6. Close the document saving it. 
+
+We want to thank de RedPill Studios video tutorial of how ripple sprites. 
+
+![shotfactory](https://user-images.githubusercontent.com/47743853/54498925-ea3fdd80-490c-11e9-8cd0-2aa6bf28a35a.JPG)
+
 
 # Level art
 ## Scene 1
