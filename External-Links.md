@@ -22,6 +22,7 @@ https://vgmrips.net/packs/pack/art-of-fighting-ryuko-no-ken-neo-geo
 https://www.youtube.com/watch?v=nZe4jv7wGt0
 https://www.youtube.com/watch?v=_QL8-tk5sO4
 https://www.youtube.com/watch?v=jlMRlU6CaAM
+https://www.youtube.com/watch?v=fO7TOa2TIl0&t=573s
 https://www.culturaneogeo.com/reviews/aof
 https://help.github.com/en/articles/organizing-information-with-tables
 
