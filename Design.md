@@ -200,7 +200,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ----------------- | ------------- |
-|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+|![lee_hitbox1](https://user-images.githubusercontent.com/47535763/54497268-e4d89800-48f8-11e9-9031-11d5c05776cb.png)|![lee_hitbox2](https://user-images.githubusercontent.com/47535763/54497271-e7d38880-48f8-11e9-97aa-b2318395be6a.png)|
 
 
 #### King
