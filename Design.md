@@ -219,7 +219,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 * Micky hitbox:
 
 | Hit box | Hurt box |
-| ----------------- | ------------- |
+| https://cdn.discordapp.com/attachments/548549591990009879/556931830918545412/Mickey_hitbox.png | ------------- |
 |![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
 
 
