@@ -91,7 +91,8 @@ In addition, you can have a look on [character portraits](https://github.com/mar
 
 We used Winkawaks, an emulator that let us separate the layers between sprites.
 
-Firstly, you must to go to [tools-> shot factory] where you can activate / desactivate the layers you want. When choosing the layer, you can extract images frame by frame with the option [screen shot] and [step frame] for move to next frame.  It's recommended go to the option [video-> set background color-> pink].  (Change the color to pink because afterwards at photoshop will be easier to cut the frame). 
+Firstly, you have to go to [video->disable->disbale8x8player] for desactivate the HUD.
+Secondly, you must to go to [tools-> shot factory] where you can activate / desactivate the layers you want. When choosing the layer, you can extract images frame by frame with the option [screen shot], and [step frame] for move to the next frame.  It's recommended go to the option [video-> set background color-> pink].  (Change the color to pink because afterwards at photoshop will be easier to cut the image). 
 
 # Level art
 ## Scene 1
