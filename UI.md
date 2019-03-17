@@ -22,6 +22,10 @@ The first thing we see when we enter the game is the NEO-GEO start up, where his
 
 ## High scores
 
+When a combat is won, it appears a HUD element that indicates all player's score. It is divided in three parts: An score for the amount of life left, another score for the time the player takes to beat his enemie, an the last one that calculates the total score.
+
+![High score](https://user-images.githubusercontent.com/47743832/54496938-32530600-48f5-11e9-9358-5431d1d79db2.jpg)
+
 ## End Game
 
 When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him. Suddently, another kinematics appears, and it shows Yuri supplicating Ryo to not hurt anymore Mr Karate. Then three are 2 more scenes of Ryo and Robert worried about Yuri. After this, 2 more scenes of Yuri are showed: in the first one, she says she's fine, and in the second one she warns them about who Mr Karate is. Finally, after a transition, game credits appear.
