@@ -142,7 +142,7 @@ Click [here](#Page-content) to return to top
 
 Now the story line is well advanced, and so the level increase. When Ryo arrives at Guardian, a military base, he has to fight against John Crawley, an ex militar also affiliated in mr big's syndicate.
 
-You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/5/5f/The_Guardian.gif/revision/latest/scale-to-width-down/640?cb=20180214232043)
+You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_6.png)
 
 In this story point, there are no many enemies to beat, so the combat against final boss is close. Therefor, Guardian map imposes respect and also a sense of discomfort, because of the helicopter size and some army soldiers watching the combat.
 
