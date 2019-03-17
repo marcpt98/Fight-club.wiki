@@ -27,6 +27,7 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 
 ![endgame](https://user-images.githubusercontent.com/47743853/54481264-dcb62500-4832-11e9-84c5-40590660ddc9.png)
 
+Click [here](#Page-content) to return to top
 
 # HUD Analysis
 
@@ -45,3 +46,5 @@ Each area of the ingame explained:
 | ![ryoicon](https://user-images.githubusercontent.com/47743853/54482252-ec3c6a80-4840-11e9-95a0-8249c56d93fd.png)|This little photo is a picture of the character selected.|
 | ![tiempo](https://user-images.githubusercontent.com/47743853/54482341-23f7e200-4842-11e9-8825-aabc50025f0d.png)|This counter is useful to show the total amount of time before the round is over. It starts from 60 to 0.|
 | ![ball](https://user-images.githubusercontent.com/47743853/54482319-e2673700-4841-11e9-88cb-4d6818bd9963.png)|This UI element represents the rounds won by the player. If he has 2 of these symbols, it means he have won the combat.|
+
+Click [here](#Page-content) to return to top
