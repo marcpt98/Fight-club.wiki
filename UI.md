@@ -6,11 +6,7 @@
   * [End game](#End-game)
 
 * [HUD Analysis](#HUD-Analysis)
-  * [hola a](#hola-a)
-
-* [Spritesheet of all the UI elements](#Spritesheet-of-all-the-UI-elements)
-  * [hola a](#hola-a)
-
+  * [UI elements](#UI-elements)
 
 # Workflow of menus
 
@@ -37,9 +33,7 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 
 ![Sin título-3](https://user-images.githubusercontent.com/47743853/54482220-a1baee00-4840-11e9-9302-eaa0fed8623b.png)
 
-
-
-# Spritesheet of all the UI elements
+## UI elements
 
 | UI Element       | Description          
 | ------------- |:-------------:|
