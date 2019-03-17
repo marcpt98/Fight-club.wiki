@@ -33,7 +33,7 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 
 | UI Element       | Description          
 | ------------- |:-------------:|
-| ![Beatby](https://user-images.githubusercontent.com/47743853/54481579-d2962580-4836-11e9-8885-a70421e0956d.png)||
+| ![Beatby](https://user-images.githubusercontent.com/47743853/54481579-d2962580-4836-11e9-8885-a70421e0956d.png)| This element shows the player's lifebar, which is yelow-coloured. When a character is hitted, the lifebar decreases his yellow colour and increases the red colour.|
 | ![vida](https://user-images.githubusercontent.com/47743853/54482152-3fadb900-483f-11e9-8739-58b98038d0e9.png) ||
 | ![combos](https://user-images.githubusercontent.com/47743853/54482175-c793c300-483f-11e9-992a-f190ec283166.png) ||
 | ![RYO](https://user-images.githubusercontent.com/47743853/54481483-8eeeec00-4835-11e9-8f30-8e544b8d0d46.png)||
