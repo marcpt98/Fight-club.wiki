@@ -167,7 +167,7 @@ Click [here](#Page-content) to return to top
 And finally, the last map location is revealed. Mr Big confesses that the final boss can be found in the Karate Gym.
 Mr Karate will be the last mystery enemy to beat.
 
-You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/7/79/The_Karate_Gym.gif/revision/latest/scale-to-width-down/593?cb=20180214232240)
+You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_8.png)
 
 Apart from statues and torches, that produce a sense of majestuosity and discomfort, the blood in stairs is clearly shown and provoques bad vibrations on the player, who is been thinking that something wrong has happened to Yuri, and then he will ask for revenge.
 
