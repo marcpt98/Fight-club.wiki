@@ -4,8 +4,11 @@
 Fight Club is formed by 4 members: 
 
 Marc Palma Turón //Github User: @Kansas94 //Responsibility: Art 
+
 Pol de la Torre Solé //Github User: @BernatCasanas //Responsibility: Design & UI 
+
 Pol Camacho Banal //Github User: @MayKoder //Responsibility: God Coder 
+
 Macià Dalmau Roig  //Github User: @Hevne //Responsibility: Audio, General Analysis & Wiki Polisher
 
 # Art of fighting
