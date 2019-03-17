@@ -63,18 +63,8 @@ Here we have some interesting ilustrations from the Art of Fighting manual.
 # Sprites
 ## Backgrounds
 
-All sprite backgrounds are shown [here]
+All sprite backgrounds are shown [here](https://github.com/marcpt98/Fight-club/tree/master/Art_of_fighting_Sprites)
 
-## Ryo Sakazaki
-## Robert Garcia
-## Ryuhaku Todoh
-## Jack Turner
-## Lee Pai Long
-## King
-## Micky Rogers
-## John Crawley
-## Mr. Big
-## Mr. Karate
 
 # Level art
 ## Scene 1
