@@ -181,7 +181,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ----------------- | ------------- |
-|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556934352559276057/Todoh_hitbox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
 
 #### Jack
 ![Jack_Combos](https://user-images.githubusercontent.com/47535763/54480141-36175780-4825-11e9-923b-497e8a51b262.png)
