@@ -93,3 +93,6 @@ Art of Fighting basically was used as a prequel to the Fatal Fury series, 2 year
 The trilogy of Art of Fighting has been adpatated to many diferent consoles:
 
 Arcade, Neo Geo AES, Neo-Geo CD, SNES, Mega Drive/Genesis, PC Engine CD, PlayStation 2, PlayStation 3, PlayStation4, Wii,Switch.
+
+
+Click [here](#Page-content) to return to top
