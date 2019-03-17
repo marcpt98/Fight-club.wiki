@@ -42,6 +42,7 @@ List of each music track with a screenshot of the area where it plays.
 | Scene 8: Ryo fight Mr.Karate at Karate Gym | [The Tengu Show](https://raw.githubusercontent.com/marcpt98/Fight-club/master/Music/040xThe%20Tengu%20Show.ogg) |<img src="https://user-images.githubusercontent.com/47743853/54154028-443e3000-4441-11e9-94df-2e4eda3c48df.png" width="300">|
 | Credits  | [Sono hito-wa watashitachi-no](https://raw.githubusercontent.com/marcpt98/Fight-club/master/Music/042xSono%20hito-wa%20watashitachi-no%20kodomo%20kana.ogg) |<img src="https://user-images.githubusercontent.com/47743853/54154596-87e56980-4442-11e9-9123-e3b3be880e31.png" width="300">|
 
+Click [here](#Page-content) to return to top
 
 # FX
 
@@ -153,5 +154,6 @@ Punches, Kicks, Combos, Skills and other game SFX:
 * [Unknown 11](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Attacks/Unknown%2011.wav)
 * [Unknown 12](https://raw.githubusercontent.com/marcpt98/Fight-club/master/SFX/Attacks/Unknown%2012.wav)
 
+Click [here](#Page-content) to return to top
 
 # Individual links
