@@ -77,7 +77,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 [Lee Pai Long]
 
-[King]
+[King](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/king.png)
 
 [Micky Rogers]
 
