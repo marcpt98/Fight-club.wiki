@@ -17,9 +17,13 @@ https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#pa
 Neogeo wiki: https://wiki.neogeodev.org/index.php?title=Main_Page and https://en.wikipedia.org/wiki/Neo_Geo_(system)
 Framerate:https://wiki.neogeodev.org/index.php?title=Framerate
 
-Audio library: https://vgmrips.net/packs/pack/art-of-fighting-ryuko-no-ken-neo-geo
-
+Audio library: 
+https://vgmrips.net/packs/pack/art-of-fighting-ryuko-no-ken-neo-geo
+https://www.youtube.com/watch?v=nZe4jv7wGt0
+https://www.youtube.com/watch?v=_QL8-tk5sO4
+https://www.youtube.com/watch?v=jlMRlU6CaAM
 https://www.culturaneogeo.com/reviews/aof
+https://help.github.com/en/articles/organizing-information-with-tables
 
 All game levels: https://www.youtube.com/watch?v=_QL8-tk5sO4
 
