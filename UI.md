@@ -20,6 +20,8 @@ The first thing we see when we enter the game is the NEO-GEO start up, where his
 
 ![StarGame](https://user-images.githubusercontent.com/47743853/54454272-62fe3880-4759-11e9-9f8e-83990cf3e98e.png)
 
+## High scores
+
 ## End Game
 
 When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him. Suddently, another kinematics appears, and it shows Yuri supplicating Ryo to not hurt anymore Mr Karate. Then three are 2 more scenes of Ryo and Robert worried about Yuri. After this, 2 more scenes of Yuri are showed: in the first one, she says she's fine, and in the second one she warns them about who Mr Karate is. Finally, after a transition, game credits appear.
@@ -31,6 +33,10 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 
 ![Sin título-3](https://user-images.githubusercontent.com/47743853/54482220-a1baee00-4840-11e9-9302-eaa0fed8623b.png)
 
+
+
+# Spritesheet of all the UI elements
+
 | UI Element       | Description          
 | ------------- |:-------------:|
 | ![Beatby](https://user-images.githubusercontent.com/47743853/54481579-d2962580-4836-11e9-8885-a70421e0956d.png) |This element indicates how many times the player was defeated.|
@@ -40,6 +46,3 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 | ![ryoicon](https://user-images.githubusercontent.com/47743853/54482252-ec3c6a80-4840-11e9-95a0-8249c56d93fd.png)|This little photo is a picture of the character selected.|
 | ![tiempo](https://user-images.githubusercontent.com/47743853/54482341-23f7e200-4842-11e9-8825-aabc50025f0d.png)|This counter is useful to show the total amount of time before the round is over.|
 | ![ball](https://user-images.githubusercontent.com/47743853/54482319-e2673700-4841-11e9-88cb-4d6818bd9963.png)|This UI element represents the rounds won by the player.|
-
-
-# Spritesheet of all the UI elements
