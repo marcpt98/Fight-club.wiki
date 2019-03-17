@@ -130,7 +130,7 @@ Click [here](#Page-content) to return to top
 
 King reveals a new clue to find Ryo's sister when she loses the fight. And after another bonus game to get some advantage, Ryo goes towards his next goal: Down Town. There he meets Micky Rogers, an ex-boxer retired from rings because he killed a man.
 
-You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/e/e8/Downtown.gif/revision/latest/scale-to-width-down/640?cb=20180214231959)
+You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_5.png)
 
 As it is said before, Down Town is dirty and bad looking, a place where is not pleasant to fight. The fogg, the homeless man and graffitis provoque to the player a sense of discomfort and reforce the idea of a not taken care of place.
 
