@@ -75,7 +75,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 [Jack Turner](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/jack_sprites.png)
 
-[Lee Pai Long]
+[Lee Pai Long](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/lee_sprites.png)
 
 [King](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/king.png)
 
