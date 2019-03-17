@@ -165,7 +165,8 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 * Ryo hitbox:
 
 | Hit box | Hurt box |
-| --------| ------------- |
+| ----------------- | ------------- |
+|||
 
 #### Robert 
 ![Robert_Combos](https://user-images.githubusercontent.com/47535763/54479986-63fb9c80-4823-11e9-94bb-46593a5ed9a7.png)
