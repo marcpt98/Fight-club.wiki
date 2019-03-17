@@ -1,6 +1,6 @@
 # Page Content
 
-### Design
+Design:
 https://snk.fandom.com/wiki/Art_of_Fighting
 
 http://www.arcade-fighter.com/af/guias/art-of-fighting/movimientos-aof-pagina-3.php#john
@@ -13,8 +13,9 @@ https://www.giantbomb.com/art-of-fighting/3030-2760/
 
 https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up
 
-### Neogeo
-Neogeo wiki: https://wiki.neogeodev.org/index.php?title=Main_Page and https://en.wikipedia.org/wiki/Neo_Geo_(system)
+
+Neogeo wiki: 
+https://wiki.neogeodev.org/index.php?title=Main_Page and https://en.wikipedia.org/wiki/Neo_Geo_(system)
 Framerate:https://wiki.neogeodev.org/index.php?title=Framerate
 
 Audio library: 
