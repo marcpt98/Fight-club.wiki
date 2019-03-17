@@ -73,7 +73,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 Each level is based on a Southtown place where Ryo has to fight against his enemies. The first stop is Karuta, a martial art school founded by Ryuhaku Todoh, who will be the first Ryo's rival.
 
-You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_1.png)
+You can have a look on the scene by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_1.png)
 
 This level has very vived colours (or very saturated), which means that level difficulty is not hard and the enemie does not have much power. In contrast, we can see that columns and railings are red coloured, which provoque a sense of violence and rage to the player that helps to push him to fight.
 
@@ -85,7 +85,7 @@ Click [here](#Page-content) to return to top
 
 When Todoh is defeated and a motorbike kinematics is shown, Ryo goes to the next place where his sister can be: Mac's bar, where Jack Turner, the second enemie and member of mr big's syndicate, is waiting for. 
 
-You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_2.png)
+You can have a look on the scene by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_2.png)
 
 In this part of the story it is noticed that the action is more focused on dark environments and less satured colours. This fact creates a sense of mystery and alertness in player's mind.
 
@@ -98,7 +98,7 @@ Click [here](#Page-content) to return to top
 Jack reveals Ryo the next place to look for Yuri: Chinatown. But before this, a bonus game can be played and, if it is passed successfully, the player obtains a combat advantage for the next fight. 
 When the challenge is finished and another motorbike kinematics is shown, Ryo has to defeat Lee Pai Long, a master of chinese medicine and Chinese martial arts.
 
-You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_3.png)
+You can have a look on the scene by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_3.png)
 
 In this case the most important thing to stand out is the background, which has vivid colors as with Todoh, but with one particularity. In this case, the scene is very decorated, with many neon luminous posters and significant chinese objects, like the gong, to transport the player into a real chinese neighbourhood.
 
@@ -110,7 +110,7 @@ Click [here](#Page-content) to return to top
 
 After beating Lee, Ryo drives towards l'Amor, an elegant restaurant located in the city centre. The bouncer (King) is the next enemie Ryo has to beat.
 
-You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_4.png)
+You can have a look on the scene by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_4.png)
 
 In contrast with previous stages, which are very recharged in detail, l'amour background is quite simple, with restaurant chairs and tables and a piano at the centre of the scene. This background contrast makes the player feel more relaxed and foccused on the combat more than the details. And as with Mac's bar stage, l'Amor background has no much color saturation to transmit this sense of mystery and warning feeling. 
 
@@ -122,7 +122,7 @@ Click [here](#Page-content) to return to top
 
 King reveals a new clue to find Ryo's sister when she loses the fight. And after another bonus game to get some advantage, Ryo goes towards his next goal: Down Town. There he meets Micky Rogers, an ex-boxer retired from rings because he killed a man.
 
-You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_5.png)
+You can have a look on the scene by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_5.png)
 
 As it is said before, Down Town is dirty and bad looking, a place where is not pleasant to fight. The fogg, the homeless man and graffitis provoque to the player a sense of discomfort and reforce the idea of a not taken care of place.
 
@@ -134,7 +134,7 @@ Click [here](#Page-content) to return to top
 
 Now the story line is well advanced, and so the level increase. When Ryo arrives at Guardian, a military base, he has to fight against John Crawley, an ex militar also affiliated in mr big's syndicate.
 
-You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_6.png)
+You can have a look on the scene by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_6.png)
 
 In this story point, there are no many enemies to beat, so the combat against final boss is close. Therefor, Guardian map imposes respect and also a sense of discomfort, because of the helicopter size and some army soldiers watching the combat.
 
@@ -146,7 +146,7 @@ Click [here](#Page-content) to return to top
 
 When John is defeated, he gives his boss location to Ryo. Then, after the third bonus game, it's time to beat Mr Big, the first boss, in factory. Now, in this part of the story, is when the fight becomes really important.
 
-You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_7.png)
+You can have a look on the scene by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_7.png)
 
 The Factory map is an open place which is abandoned. Its dark textures combined with dirty objects provoques, like other stages, a sense of discomfort and mystery. 
 
@@ -159,7 +159,7 @@ Click [here](#Page-content) to return to top
 And finally, the last map location is revealed. Mr Big confesses that the final boss can be found in the Karate Gym.
 Mr Karate will be the last mystery enemy to beat.
 
-You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_8.png)
+You can have a look on the scene by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_8.png)
 
 Apart from statues and torches, that produce a sense of majestuosity and discomfort, the blood in stairs is clearly shown and provoques bad vibrations on the player, who is been thinking that something wrong has happened to Yuri, and then he will ask for revenge.
 
