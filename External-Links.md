@@ -11,8 +11,9 @@ https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#pa
 
 ### Neogeo wiki: 
 
-https://wiki.neogeodev.org/index.php?title=Main_Page and https://en.wikipedia.org/wiki/Neo_Geo_(system)
-Framerate:https://wiki.neogeodev.org/index.php?title=Framerate
+https://wiki.neogeodev.org/index.php?title=Main_Page
+https://en.wikipedia.org/wiki/Neo_Geo_(system)
+https://wiki.neogeodev.org/index.php?title=Framerate
 
 ### Audio library: 
 
