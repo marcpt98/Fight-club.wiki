@@ -33,9 +33,8 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 
 | UI Element       | Description          
 | ------------- |:-------------:|
-| ![Beatby](https://user-images.githubusercontent.com/47743853/54481579-d2962580-4836-11e9-8885-a70421e0956d.png)|This element indicates how many times the player was defeated.|
-| ![vida](https://user-images.githubusercontent.com/47743853/54482152-3fadb900-483f-11e9-8739-58b98038d0e9.png)
-![health bar](https://user-images.githubusercontent.com/47743832/54496616-af7c7c00-48f1-11e9-8864-ed69a8e05a4b.jpg) |This shows the player's health bar, which is yelow-coloured. When a character is hitted, the lifebar decreases his yellow colour and increases the red colour.|
+| ![Beatby](https://user-images.githubusercontent.com/47743853/54481579-d2962580-4836-11e9-8885-a70421e0956d.png) |This element indicates how many times the player was defeated.|
+| ![vida](https://user-images.githubusercontent.com/47743853/54482152-3fadb900-483f-11e9-8739-58b98038d0e9.png) |This shows the player's health bar, which is yelow-coloured. When a character is hitted, the lifebar decreases his yellow colour and increases the red colour.|
 | ![combos](https://user-images.githubusercontent.com/47743853/54482175-c793c300-483f-11e9-992a-f190ec283166.png) |This green bar is called spirit bar, which is important for powerful attacks. When the spirit bar decreases, it means that the player is charging energy to inflict a lot of damage to the enemie. Both health and spirit bar have different colours to make it easier to differenciate.|
 | ![RYO](https://user-images.githubusercontent.com/47743853/54481483-8eeeec00-4835-11e9-8f30-8e544b8d0d46.png)|This element shows the name of the character.|
 | ![ryoicon](https://user-images.githubusercontent.com/47743853/54482252-ec3c6a80-4840-11e9-95a0-8249c56d93fd.png)|This little photo is a picture of the character selected.|
