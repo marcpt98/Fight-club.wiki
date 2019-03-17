@@ -71,12 +71,21 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 [Robert Garcia](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/robert_sprites.png)
 
+[Ryuhaku Todoh]
+
 [Jack Turner]
 
+[Lee Pai Long]
 
+[King]
 
+[Micky Rogers]
 
+[John Crawley]
 
+[Mr Big]
+
+[Mr Karate]
 
 # Level art
 ## Scene 1
