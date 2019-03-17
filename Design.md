@@ -163,7 +163,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ----------------- | ------------- |
-|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556936578979725314/ryo_hitbox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556936578979725314/ryo_hitbox.png)|![Ryo_hitbox2](https://user-images.githubusercontent.com/47535763/54497531-0edf8980-48fc-11e9-8c53-9c3b6e688d99.png)|
 
 #### Robert 
 ![Robert_Combos](https://user-images.githubusercontent.com/47535763/54479986-63fb9c80-4823-11e9-94bb-46593a5ed9a7.png)
