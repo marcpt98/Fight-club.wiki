@@ -190,7 +190,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ----------------- | ------------- |
-|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+|![jack_hitbox1](https://user-images.githubusercontent.com/47535763/54497348-db9bfb00-48f9-11e9-910b-9ed5a63c419d.png)|![jack_hitbox2](https://user-images.githubusercontent.com/47535763/54497350-dd65be80-48f9-11e9-91b2-4633962e3e54.png)|
 
 
 #### Lee
