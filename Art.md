@@ -81,7 +81,7 @@ All sprite backgrounds are shown [here]
 
 Each level is based on a Southtown place where Ryo has to fight against his enemies. The first stop is Karuta, a martial art school founded by Ryuhaku Todoh, who will be the first Ryo's rival.
 
-You can have a look on the map by clicking [here]()
+You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_1.png)
 
 This level has very vived colours (or very saturated), which means that level difficulty is not hard and the enemie does not have much power. In contrast, we can see that columns and railings are red coloured, which provoque a sense of violence and rage to the player that helps to push him to fight.
 
