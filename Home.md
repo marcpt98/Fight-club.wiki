@@ -1,5 +1,5 @@
                                                                         
-![Logotipo](https://cdn.discordapp.com/attachments/548549591990009879/556164161323925505/Logo.png)
+           ![Logotipo](https://cdn.discordapp.com/attachments/548549591990009879/556164161323925505/Logo.png)
 
 
                     Fight Club is formed by 4 members: 
