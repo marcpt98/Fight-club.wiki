@@ -19,9 +19,8 @@
     * [Life bar and spirit bar](#Life-bar-and-spirit-bar)
     * [Time and score](#Time-and-score)
     * [Rounds](#Rounds)
-    * [Hitbox](#Hitbox)
     * [Difficulty](#Difficulty)
-    * [Combos](#Combos)
+    * [Combos and Hitbox/Hurtbox](#Combos-and-HitboxHurtbox)
   * [Controls](#Controls)
     * [Basic](#Basic)
     * [Combos](#Combos)
@@ -138,8 +137,6 @@ If we go more deep into this system, we can know that if any of the players loos
 
 ![Rounds](https://user-images.githubusercontent.com/47535763/54475291-f71adf00-47ef-11e9-95a7-576cc9f52baa.png)
 
-### Hitbox
-
 ### Difficulty
 Before choosing [story mode](#Analysis-of-each-level) or [versus mode](#Versus-mode), the game forces you to pick a game difficulty. Depending on which you choose, the enemies and the [bonus games](#Bonus-area) will be more more easy or difficult to complete. In the bonus games section are explained how the difficulty changes every game and in the story mode the enemies use more combos, play more smart and predict more movements. In all the difficulties the story will be the same.
 
@@ -151,7 +148,7 @@ Apart from the character movement (keyboard arrows or joystick lever) here are s
 
 ![Basic moves](https://user-images.githubusercontent.com/47535763/54479432-de74ee00-481c-11e9-8f3b-c862f4be9a74.png)
 
-### Combos
+### Combos and Hitbox/Hurtbox
 If you want to become more good at this game and defeat the enemies more easily, you have to learn the combos, a combination of buttons and arrows movements that let you perform abilities that deal a lot of damage. Except a few ones, all combos consume a different percentage of spirit.<br/>
 In order to understand all the symbols, here is a table that explains them:
 
