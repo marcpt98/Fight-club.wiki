@@ -154,7 +154,7 @@ Click [here](#Page-content) to return to top
 
 When John is defeated, he gives his boss location to Ryo. Then, after the third bonus game, it's time to beat Mr Big, the first boss, in factory. Now, in this part of the story, is when the fight becomes really important.
 
-You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/8/8c/The_Factory.gif/revision/latest/scale-to-width-down/640?cb=20180214232150)
+You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_7.png)
 
 The Factory map is an open place which is abandoned. Its dark textures combined with dirty objects provoques, like other stages, a sense of discomfort and mystery. 
 
