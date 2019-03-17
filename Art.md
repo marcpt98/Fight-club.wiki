@@ -71,7 +71,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 [Robert Garcia](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/robert_sprites.png)
 
-[Ryuhaku Todoh]
+[Ryuhaku Todoh](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/TODO_SPRITES.png)
 
 [Jack Turner]
 
