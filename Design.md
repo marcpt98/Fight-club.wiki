@@ -230,7 +230,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ----------------- | ------------- |
-|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+|![John_hitbox1](https://user-images.githubusercontent.com/47535763/54497208-0f762100-48f8-11e9-97cd-0ece467a30b2.png)|![John_hitbox2](https://user-images.githubusercontent.com/47535763/54497210-11d87b00-48f8-11e9-9f09-9dc34d04d3bc.png)|
 
 
 #### Mr. Big
