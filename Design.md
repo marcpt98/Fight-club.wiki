@@ -32,6 +32,8 @@ The plot appears to be placed in the late 1980s, with Ryo Sakazaki and Robert Ga
 
 You need to pick between Ryo or Robert to go and find Yuri, the first enemy that will appear is the dojo owner and main teacher of Todoh style Kobudo named Ryuhaku Todoh. After defiting him to interrogate him Todoh tells you to go to Mac’s bar, then you need to fight versus Jack who is a member of Mr.Big’s syndicate and the highest-ranking subordinate, after deafiting Jack he will claim that he saw Yuri was taken to Chinatown, you will go to Chinatown and fight versus Lee, after wining he will tell you to meet with “the bouncer” to get some information in the restaurant L’Amor. In the resteurant you will meet with King who works for Mr.Big as the (male) bouncer of the restaurant , after defeating King her secret is exposed(she wants to cover her gender to be able to enter Mr.Big’s mafia), after that, King agrees to help you to save Yuri and guides you to Mr.Big’s refuge, you are sent by King to the military base were she said Yuri was, but you will be surprised by Micky an exprofesional boxer in search of oponents to vent his fury and frustation. After defiting him , Micky takes you to the port and you will need to fight with John, also known as “Mad dog” that is an ex navy, after defiting him John tells you to meet Mr.Big in the factory. After geting to the factory and defeating Mr.Big he will confess that the real Boss (Mr.Karate) can be found on the Karate Gym, you will go to find and fight him but he will look and move exactly like Ryo and be even faster than him, after defeating Mr.Karate Yuri appears to tell you to stop, and there it ends the game but we can supouse that the oponent Mr.Karate is really the father of Ryo who is testing his strengh. 
 
+Click [here](#Page-content) to return to top
+
 
 # Analysis of each level
 The game is structured in two modes: story mode and [Versus mode](#Versus-mode). In story mode you can only play as Ryo or Robert. They both have the same abilities and movements and the story doesn't change if you choose one character or another so it's only a visual change.<br/>
@@ -91,6 +93,8 @@ The [Bottle cut](#Bottle-cut) and the [Ice pillar smash](#Ice-pillar-smash) game
 
 ![Bonus Game](https://user-images.githubusercontent.com/47535763/54309733-07a13e80-45d1-11e9-86e0-2665e4710abe.png)
 
+Click [here](#Page-content) to return to top
+
 ### Initiate super death blow
 In this game you have to perform an amount of Haoh Shoko Ken (misspelled as "Haow-Ken" in the game) in thirty seconds. The amount of Haoh Shoko Ken that you have to perform are determined by the difficulty of the game that you have chosen. In easy mode, you have to perform it five times. In normal mode, you have to perform it six times and in difficult mode you have to perform it eight times. If you can perform this ability the amount of times that the game required, you'll be able to use this movement during the rest of the scenes.
 
@@ -106,12 +110,16 @@ In this game you have to break four ice blocks with your hands in order to incre
 
 ![Ice pilar smash](https://user-images.githubusercontent.com/47535763/54309737-0a9c2f00-45d1-11e9-9dc6-01f289087477.png)
 
+Click [here](#Page-content) to return to top
+
 # Versus mode
 After you choose the difficulty of the game, there's another option apart from the story mode called "Vs mode". This mode is a player vs player fight. The two players have the eight characters unlocked: Todoh, Ryo, Robert, Jack, Lee, King, Micky and John. If you want to also unlock Mr. Big and Mr. Karate in the versus mode you have to follow some steps in the history mode. To unlock Mr. Big, in the story mode you have to purposefully lose the match. Then, restart the game, go to the versus mode and he'll be unlocked. To unlock Mr. Karate, you only have to follow the same steps as Mr. Big. You have to lose the fight against him and if you go to the versus mode he'll be unlocked. If two players choose the same character, the player two character will change the color of his clothes and his hair so the two players can quickly recognize their characters during the fight.
 
 ![Character selection](https://user-images.githubusercontent.com/47535763/54466328-8b992900-477f-11e9-937d-c9f879eb951b.png)
 
 The versus mode is very simple, you have the same abilities with each character as if you were playing story mode. You also have the same time, life and spirit. The only difference is that you are fighting against another person. The stage where you fight depends on which character the second player choose. If he chooses Todoh, Ryo or Robert you'll fight in Karuta, if he chooses Jack you'll fight in Mac's bar, if he chooses Lee you'll fight in Chinatown, if he chooses King you'll fight in L'Amor, if he chooses Micky you'll fight in Down Town, if he chooses John you'll fight in The Guardian, if he chooses Mr. Big you'll fight in The Factory and if he chooses Mr. Karato you'll fight in The Karate GYM. If one of them wins, you can choose to fight again but if you let the time runs out the game will lead you automatically to the character selection of the story mode to start a new one.
+
+Click [here](#Page-content) to return to top
 
 # Gameplay
 ## Mechanics
@@ -141,6 +149,8 @@ If we go more deep into this system, we can know that if any of the players loos
 Before choosing [story mode](#Analysis-of-each-level) or [versus mode](#Versus-mode), the game forces you to pick a game difficulty. Depending on which you choose, the enemies and the [bonus games](#Bonus-area) will be more more easy or difficult to complete. In the bonus games section are explained how the difficulty changes every game and in the story mode the enemies use more combos, play more smart and predict more movements. In all the difficulties the story will be the same.
 
 ![Difficult](https://user-images.githubusercontent.com/47535763/54478340-43c2e200-4811-11e9-82a7-e20d80c43458.png)
+
+Click [here](#Page-content) to return to top
 
 ## Controls
 ### Basic
@@ -252,8 +262,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 | ----------------- | ------------- |
 |![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556922715861418004/mr_karate_hitbox_v2.png)|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556923571071352855/mr_karate_hurtbox.png)|
 
-      
-      
+Click [here](#Page-content) to return to top
       
       
       
