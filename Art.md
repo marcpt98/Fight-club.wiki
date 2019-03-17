@@ -4,6 +4,7 @@
   * [Concept art](#Concept-art)
 
 * [Sprites](#Sprites)
+  * [Backgrounds](#Backgrounds)
   * [Ryo Sakazaki](#Ryo-Sakazaki)
   * [Robert Garcia](#Robert-Garcia)
   * [Ryuhaku Todoh](#Ryuhaku-Todoh)
@@ -60,6 +61,10 @@ Here we have some interesting ilustrations from the Art of Fighting manual.
 ![profiles john](https://user-images.githubusercontent.com/47743832/54461809-fa6d8680-476d-11e9-933a-cb1eae057bb4.jpg)
 
 # Sprites
+## Backgrounds
+
+All sprite backgrounds are shown [here]
+
 ## Ryo Sakazaki
 ## Robert Garcia
 ## Ryuhaku Todoh
