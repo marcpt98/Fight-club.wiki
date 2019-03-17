@@ -240,7 +240,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ----------------- | ------------- |
-|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556928936458584065/Mr.Big_hitbox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556928936458584065/Mr.Big_hitbox.png)|![hitbox](https://cdn.discordapp.com/attachments/548549591990009879/556930352074194945/Mr.Big_hurtbox.png)|
 
 
 #### Mr. Karate
