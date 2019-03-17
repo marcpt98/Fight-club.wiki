@@ -87,7 +87,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 In addition, you can have a look on [character portraits](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/portraits.png).
 
-# How we did it
+### How we did it
 
 We used Winkawaks, an emulator that let us separate the layers between sprites.
 
