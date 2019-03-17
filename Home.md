@@ -1,5 +1,14 @@
                                                                         
 ![Logotipo](https://cdn.discordapp.com/attachments/548549591990009879/556164161323925505/Logo.png)
+
+
+                    Fight Club is formed by 4 members: 
+
+Marc Palma Turón //Github User: @Kansas94 //Responsibility: Art 
+Pol de la Torre Solé //Github User: @BernatCasanas //Responsibility: Design & UI 
+Pol Camacho Banal //Github User: @MayKoder //Responsibility: God Coder 
+Macià Dalmau Roig  //Github User: @Hevne //Responsibility: Audio, General Analysis & Wiki Polisher
+
 # Art of fighting
 
 Art of fighting is a fighting video game created by SNK Corporation released for Neo Geo in 1992, followed by two sequels: Art of Fighting 2 in 1994 and Art of Fighting 3 in 1996.
