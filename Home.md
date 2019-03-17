@@ -1,8 +1,7 @@
                                                                         
-           ![Logotipo](https://cdn.discordapp.com/attachments/548549591990009879/556164161323925505/Logo.png)
+![Logotipo](https://cdn.discordapp.com/attachments/548549591990009879/556164161323925505/Logo.png)
 
-
-                    Fight Club is formed by 4 members: 
+Fight Club is formed by 4 members: 
 
 Marc Palma Turón //Github User: @Kansas94 //Responsibility: Art 
 Pol de la Torre Solé //Github User: @BernatCasanas //Responsibility: Design & UI 
