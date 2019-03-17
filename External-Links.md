@@ -13,7 +13,7 @@ https://www.giantbomb.com/art-of-fighting/3030-2760/
 
 https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up
 
-### Neogeo:
+### Neogeo
 Neogeo wiki: https://wiki.neogeodev.org/index.php?title=Main_Page and https://en.wikipedia.org/wiki/Neo_Geo_(system)
 Framerate:https://wiki.neogeodev.org/index.php?title=Framerate
 
@@ -23,7 +23,7 @@ https://www.culturaneogeo.com/reviews/aof
 
 All game levels: https://www.youtube.com/watch?v=_QL8-tk5sO4
 
-Marketing positioning: 
+Marketing positioning:
 https://blog.es.playstation.com/2017/08/29/cmo-naci-art-of-fighting-el-clsico-juego-de-lucha-de-snk/
 
 Art of fighting game manual:
