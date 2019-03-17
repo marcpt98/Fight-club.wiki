@@ -65,6 +65,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 ## Characters
 
 [Ryo Sakazaki]
+[Robert Garcia](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/robert_sprites.png)
 
 # Level art
 ## Scene 1
