@@ -65,7 +65,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 ## Characters
 
-[Ryo Sakazaki]
+[Ryo Sakazaki](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/Ryo_SpriteSheet.png)
 
 [Ryo Sakazaki/Mr Karate](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/Ryo_MR_Karate_SpriteSheet.png)
 
