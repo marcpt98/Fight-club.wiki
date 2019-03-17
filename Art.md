@@ -67,7 +67,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 [Ryo Sakazaki]
 
-[Ryo Sakazaki/Mr Karate]
+[Ryo Sakazaki/Mr Karate](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/Ryo_MR_Karate_SpriteSheet.png)
 
 [Robert Garcia](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/robert_sprites.png)
 
@@ -84,8 +84,6 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 [John Crawley](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/john_sprites.png)
 
 [Mr Big]
-
-[Mr Karate]
 
 # Level art
 ## Scene 1
