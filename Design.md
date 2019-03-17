@@ -172,7 +172,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ----------------- | ------------- |
-|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|![hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
+|![robert_hitbox1](https://user-images.githubusercontent.com/47535763/54497398-9926ee00-48fa-11e9-861c-115aca369a43.png)|![robert_hitbox2](https://user-images.githubusercontent.com/47535763/54497400-9b894800-48fa-11e9-98c2-6d228cbb00c6.png)|
 
 #### Todoh
 ![Todoh_Combos](https://user-images.githubusercontent.com/47535763/54480034-159acd80-4824-11e9-9dc5-f518cefb13de.png)
