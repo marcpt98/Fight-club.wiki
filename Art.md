@@ -97,7 +97,7 @@ Firstly, you have to go to [video->disable->disbale8x8player] to desactivate the
 
 Secondly, you must to go to [tools->shot factory] where you can activate / desactivate the layers you want. When choosing the layer, you can extract images form your object frame by frame with the option [screen shot], and [step frame] for move to the next frame.  It's recommended go to the option [video-> set background color-> pink].  (Change the color to pink because afterwards at photoshop will be easier to cut the image). 
 
-Now you have to create a PSD where will save and put in order all the sprites. Save the PSD and close it. Once we have all the images we want, we go to photoshop and open one of them. We create an action to automate the process. Basically this action follow this steps: 1. Selection/ColorsGamma/ and choose the magenta option 2. Selection/Invert 3. Control+x(cut) 5. Control+ v 6. Close the document saving it. 
+Now you have to create a PSD where will save and put in order all the sprites. Save the PSD and close it. Once we have all the images we want, we go to photoshop and open one of them. We create an action to automate the process. Basically this action follow this steps: 1. Selection/ColorsGamma/ and choose the magenta option 2. Selection/Invert 3. Control+x(cut) 4. Control+ v 6. Close the document saving it. 
 
 We want to thank de RedPill Studios video tutorial of how ripple sprites. 
 
