@@ -73,7 +73,7 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 [Ryuhaku Todoh](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/TODO_SPRITES.png)
 
-[Jack Turner]
+[Jack Turner](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/jack_sprites.png)
 
 [Lee Pai Long]
 
