@@ -34,6 +34,8 @@ When Mr Karate is at least defeated, it appears a kinematics of Ryo hitting him.
 
 ## UI elements
 
+Each area of the ingame explained:
+
 | UI Element       | Description          
 | ------------- |:-------------:|
 | ![Beatby](https://user-images.githubusercontent.com/47743853/54481579-d2962580-4836-11e9-8885-a70421e0956d.png) |This element indicates how many times the player was defeated by the enemie.|
