@@ -106,7 +106,7 @@ Click [here](#Page-content) to return to top
 Jack reveals Ryo the next place to look for Yuri: Chinatown. But before this, a bonus game can be played and, if it is passed successfully, the player obtains a combat advantage for the next fight. 
 When the challenge is finished and another motorbike kinematics is shown, Ryo has to defeat Lee Pai Long, a master of chinese medicine and Chinese martial arts.
 
-You can have a look on the map by clicking [here](https://vignette.wikia.nocookie.net/snk/images/d/dd/China_Town.gif/revision/latest/scale-to-width-down/640?cb=20180214231653)
+You can have a look on the map by clicking [here](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Backgrounds/Stage_3.png)
 
 In this case the most important thing to stand out is the background, which has vivid colors as with Todoh, but with one particularity. In this case, the scene is very decorated, with many neon luminous posters and significant chinese objects, like the gong, to transport the player into a real chinese neighbourhood.
 
