@@ -83,7 +83,9 @@ All bonus games sprites are shown [here](https://github.com/marcpt98/Fight-club/
 
 [John Crawley](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/john_sprites.png)
 
-[Mr Big]
+[Mr Big](https://github.com/marcpt98/Fight-club/blob/master/Art_of_fighting_Sprites/Characters/mrbig_sprites.png)
+
+In addition, you can have a look on [character portraits].
 
 # Level art
 ## Scene 1
