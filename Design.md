@@ -166,7 +166,7 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 
 | Hit box | Hurt box |
 | ----------------- | ------------- |
-|||
+|[hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|[hitbox](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/collisions/Ryo%20HurtBox.png)|
 
 #### Robert 
 ![Robert_Combos](https://user-images.githubusercontent.com/47535763/54479986-63fb9c80-4823-11e9-94bb-46593a5ed9a7.png)
