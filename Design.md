@@ -163,7 +163,8 @@ Here are all the characters and their combos: [Ryo](#Ryo), [Robert](#Robert), [T
 ![Ryo_Combos](https://user-images.githubusercontent.com/47535763/54479926-bbe5d380-4822-11e9-9ff4-cfedfccd14e6.png)
 
 * Ryo hitbox:
-|aa|aaaa|
+| Hit box | Hurt box |
+| -------------------------------------- | ------------- |
 
 #### Robert 
 ![Robert_Combos](https://user-images.githubusercontent.com/47535763/54479986-63fb9c80-4823-11e9-94bb-46593a5ed9a7.png)
